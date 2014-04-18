@@ -1,1 +1,1 @@
-Welcome to the AppImageKit wiki. Click on the "pages" tab above to see the wiki pages.
+Welcome to the AppImageKit wiki. Click on the "Pages" tab above to see the wiki pages.
