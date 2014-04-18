@@ -45,4 +45,5 @@ else
 fi
 
 # Cleaning up the link to gstplugins
-rm ${PLUGINS_SYMLINK}```
+rm ${PLUGINS_SYMLINK}
+```
