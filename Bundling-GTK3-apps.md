@@ -1,6 +1,7 @@
 Pitivi uses the following AppRun script to run a bundle consisting of Pitivi and the entire GTK stack:
 
-`#!/bin/sh
+```
+#!/bin/sh
 
 # Base environment variables
 export LD_LIBRARY_PATH=${APPDIR}/lib:${LD_LIBRARY_PATH}
@@ -44,4 +45,4 @@ else
 fi
 
 # Cleaning up the link to gstplugins
-rm ${PLUGINS_SYMLINK}`
+rm ${PLUGINS_SYMLINK}```
