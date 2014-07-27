@@ -1,0 +1,53 @@
+This is the script I use to bundle OpenOffice.
+
+```
+#!/bin/bash
+
+OOODOWNLOADLINK="$1"
+
+if [ "x$OOODOWNLOADLINK" ==  "x" ] ; then
+  echo "Usage: $0 http://downloads.sourceforge.net/project/openofficeorg.mirror/4.1.0/binaries/en-US/Apache_OpenOffice_4.1.0_Linux_x86-64_install-deb_en-US.tar.gz"
+  exit 1
+fi
+
+if [ -e ./ooo ] ; then
+  echo "./ooo exists; exiting"
+  exit 1
+fi
+
+mkdir -p ./ooo/ooo.AppDir
+cd ./ooo
+
+wget -c "$OOODOWNLOADLINK"
+
+tar xfvz *.tar.gz
+# rm *.tar.gz
+
+cd ooo.AppDir/
+
+find ../ -name *.deb -exec dpkg -x \{\} . \;
+
+find . -name startcenter.desktop -exec cp \{\} . \;
+
+find -name *startcenter.png -path *hicolor*48x48* -exec cp \{\} . \;
+
+BINARY=$(cat *.desktop | grep "Exec=" | cut -d "=" -f 2 | cut -d " " -f 1)
+
+sed -i -e 's|/opt|../opt|g' ./usr/bin/$BINARY
+
+wget "https://downloads.sourceforge.net/project/portable/64bit/AppRun"
+
+chmod a+x ./AppRun
+
+# Try to run ./AppRun
+
+cd ..
+
+wget "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
+
+sudo mount -o loop "AppImageAssistant 0.9.3-64bit" /opt/
+
+/opt/package ./ooo.AppDir/ ooo.AppImage
+
+sudo umount /opt
+```
