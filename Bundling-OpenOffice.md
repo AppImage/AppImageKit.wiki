@@ -56,8 +56,7 @@ cd ..
 wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
 
 sudo mount -o loop "AppImageAssistant 0.9.3-64bit" /opt/
+chmod a+x "AppImageAssistant 0.9.3-64bit"
+./"AppImageAssistant 0.9.3-64bit" ./ooo.AppDir/ ooo.AppImage
 
-/opt/package ./ooo.AppDir/ ooo.AppImage
-
-sudo umount /opt
 ```
