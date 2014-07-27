@@ -35,9 +35,7 @@ cd ..
 
 wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
 
-sudo mount -o loop "AppImageAssistant 0.9.3-64bit" /opt/
-
-/opt/package ./chrome.AppDir/ chrome.AppImage
+./"AppImageAssistant 0.9.3-64bit" ./chrome.AppDir/ ./chrome.AppImage
 
 sudo umount /opt
 ```
