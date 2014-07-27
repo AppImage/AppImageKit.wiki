@@ -1,6 +1,8 @@
-This is the script I use to bundle OpenOffice.
+This is the script I use to bundle OpenOffice and LibreOffice.
 
 ./doit.sh http://downloads.sourceforge.net/project/openofficeorg.mirror/4.1.0/binaries/en-US/Apache_OpenOffice_4.1.0_Linux_x86-64_install-deb_en-US.tar.gz
+
+./doit.sh http://download.documentfoundation.org/libreoffice/stable/4.2.5/deb/x86_64/LibreOffice_4.2.5_Linux_x86-64_deb.tar.gz
 
 ```
 #!/bin/bash -x
