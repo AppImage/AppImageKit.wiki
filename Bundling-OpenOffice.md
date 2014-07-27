@@ -3,7 +3,9 @@ This is the script I use to bundle OpenOffice.
 ./doit.sh http://downloads.sourceforge.net/project/openofficeorg.mirror/4.1.0/binaries/en-US/Apache_OpenOffice_4.1.0_Linux_x86-64_install-deb_en-US.tar.gz
 
 ```
-#!/bin/bash
+#!/bin/bash -x
+
+set +e
 
 OOODOWNLOADLINK="$1"
 
@@ -12,10 +14,10 @@ if [ "x$OOODOWNLOADLINK" ==  "x" ] ; then
   exit 1
 fi
 
-if [ -e ./ooo ] ; then
-  echo "./ooo exists; exiting"
-  exit 1
-fi
+# if [ -e ./ooo ] ; then
+  # echo "./ooo exists; exiting"
+  # exit 1
+# fi
 
 mkdir -p ./ooo/ooo.AppDir
 cd ./ooo
@@ -33,11 +35,15 @@ find . -name startcenter.desktop -exec cp \{\} . \;
 
 find -name *startcenter.png -path *hicolor*48x48* -exec cp \{\} . \;
 
-BINARY=$(cat *.desktop | grep "Exec=" | cut -d "=" -f 2 | cut -d " " -f 1)
+BINARY=$(cat *.desktop | grep "Exec=" | head -n 1 | cut -d "=" -f 2 | cut -d " " -f 1)
 
-sed -i -e 's|/opt|../opt|g' ./usr/bin/$BINARY
+# sed -i -e 's|/opt|../opt|g' ./usr/bin/$BINARY
+cd usr/bin/
+rm ./$BINARY
+find ../../opt -name soffice -path *program* -exec ln -s \{\} ./$BINARY \;
+cd ../../
 
-wget "https://downloads.sourceforge.net/project/portable/64bit/AppRun"
+wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppRun"
 
 chmod a+x ./AppRun
 
@@ -45,7 +51,7 @@ chmod a+x ./AppRun
 
 cd ..
 
-wget "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
+wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
 
 sudo mount -o loop "AppImageAssistant 0.9.3-64bit" /opt/
 
