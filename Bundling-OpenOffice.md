@@ -1,10 +1,12 @@
 This is the script I use to bundle OpenOffice and LibreOffice.
 
+```
 VERSION=$(wget http://www.openoffice.org/download/globalvars.js -O - | grep -e "DL.VERSION" | head -n 1 | cut -d '"' -f 2)
 ./doit.sh http://downloads.sourceforge.net/project/openofficeorg.mirror/4.1.0/binaries/en-US/Apache_OpenOffice_$VERSION_Linux_x86-64_install-deb_en-US.tar.gz
 
 VERSION=$(wget "http://www.libreoffice.org/download/libreoffice-fresh/" -O - | grep -o -e "/dl/src/.*/all/" | cut -d "/" -f 4 | head -n 1)
 ./doit.sh http://download.documentfoundation.org/libreoffice/stable/4.2.5/deb/x86_64/LibreOffice_$VERSION_Linux_x86-64_deb.tar.gz
+```
 
 ```
 #!/bin/bash -x
