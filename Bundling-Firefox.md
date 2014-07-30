@@ -28,7 +28,7 @@ MimeType=text/html;text/xml;application/xhtml+xml;application/xml;application/rs
 StartupNotify=true
 EOF
 
-cat > AppRun <<EOF
+cat > AppRun <<\EOF
 #!/bin/bash
 HERE="$(dirname "$(readlink -f "${0}")")"
 "$HERE"/usr/bin/firefox $@
