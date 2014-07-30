@@ -45,7 +45,10 @@ rm ./$BINARY
 find ../../opt -name soffice -path *program* -exec ln -s \{\} ./$BINARY \;
 cd ../../
 
+# (64-bit)
 wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppRun"
+# or (32-bit)
+wget -c "https://downloads.sourceforge.net/project/portable/AppRun"
 
 chmod a+x ./AppRun
 
@@ -53,10 +56,12 @@ chmod a+x ./AppRun
 
 cd ..
 
+# (64-bit)
 wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
+# or (32-bit)
+wget -c "http://downloads.sourceforge.net/project/portable/AppImageAssistant%200.9.3"
 
-sudo mount -o loop "AppImageAssistant 0.9.3-64bit" /opt/
-chmod a+x "AppImageAssistant 0.9.3-64bit"
-./"AppImageAssistant 0.9.3-64bit" ./ooo.AppDir/ ooo.AppImage
+chmod a+x ./AppImageAssistant*
+./AppImageAssistant* ./ooo.AppDir/ ooo.AppImage
 
 ```
