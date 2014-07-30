@@ -31,6 +31,8 @@ EOF
 
 chmod a+x ./AppRun
 
+strip ./chrome-linux/chrome
+
 cat > ./chromium.desktop <<\EOF
 [Desktop Entry]
 Name=Chromium
