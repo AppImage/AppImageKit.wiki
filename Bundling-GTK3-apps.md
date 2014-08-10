@@ -7,7 +7,7 @@ function make_dirs {
   mkdir -p "${1}"/"${1}.AppDir" || echo ""
 }
 
-function extract_rpms {
+function extract_packages {
   FILES=$(find ../ -name *rpm)
   for FILE in $FILES ; do
     rpm2cpio "${FILE}" | cpio -i --make-directories
@@ -40,7 +40,7 @@ function get_assistant {
 }
 
 function make_appdir {
-  ./AppImageAssistant* "${1}.AppDir" "${1}.AppImage"
+  ./AppImageAssistant* "${1}.AppDir" "${1}_${2}.AppImage"
 }
 
 APPNAME=Transmission
@@ -48,15 +48,16 @@ make_dirs "${APPNAME}"
 cd "${APPNAME}"
 wget -c -r -l1 -np "http://dl.fedoraproject.org/pub/epel/beta/7/x86_64/" -A transmission-*.rpm -P download
 find ./download/ -name *qt* -exec rm {} \;
+VERSION=$(find download/ -name transmission-gtk* | grep -Poe transmission-.*?.el7 | sed -e 's|.el7||g' | sed -e 's|transmission-gtk-||g')
 cd "${APPNAME}.AppDir"
-extract_rpms
+extract_packages
 patch_usr
 copy_desktop
 make_apprun_skel
 echo "./bin/transmission-gtk $@" >> AppRun
 cd -
 get_assistant
-make_appdir "${APPNAME}"
+make_appdir "${APPNAME}" "${VERSION}"
 ```
 
 The following is likely outdated.
