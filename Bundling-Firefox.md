@@ -3,12 +3,12 @@
 
 set +e
 
-VERSION=$(wget "https://www.mozilla.org/en-US/firefox/all/" -O - | grep "en-US" | grep Linux | grep -o -e "product=firefox-31.0-" | cut -d "-" -f 2 | head -n 1)
+VERSION=$(wget -q http://download-installer.cdn.mozilla.net/pub/firefox/releases/latest/linux-x86_64/en-US/ -O - | grep -o -e "firefox-.*bz2" | cut -d '"' -f 1)
 
 mkdir -p ./Firefox/Firefox.AppDir
 cd ./Firefox
 
-wget -c "http://download-installer.cdn.mozilla.net/pub/firefox/releases/$VERSION/linux-i686/en-US/firefox-$VERSION.tar.bz2"
+wget -c "http://download-installer.cdn.mozilla.net/pub/firefox/releases/latest/linux-x86_64/en-US/$VERSION"
 
 cd ./Firefox.AppDir
 tar xfj ../*.tar.bz2
@@ -40,8 +40,8 @@ chmod a+x AppRun
 
 cd ..
 
-wget -c "http://downloads.sourceforge.net/project/portable/AppImageAssistant%200.9.3"
+wget -c "https://github.com/probonopd/AppImageKit/releases/download/1/AppImageAssistant"
 
-chmod a+x ./AppImageAssistant*
-./AppImageAssistant* ./Firefox.AppDir/ Firefox.AppImage
+chmod a+x ./AppImageAssistant
+./AppImageAssistant ./Firefox.AppDir/ Firefox.AppImage
 ```
