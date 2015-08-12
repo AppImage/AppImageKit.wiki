@@ -5,8 +5,8 @@ set +e
 
 mkdir chromium/chromium.AppDir
 cd chromium/
-wget -c "https://download-chromium.appspot.com/dl/Linux"
-wget -c http://mirrors.kernel.org/ubuntu/pool/main/u/udev/libudev0_151-12_i386.deb
+wget -c "https://download-chromium.appspot.com/dl/Linux_x64"
+wget -c http://mirrors.kernel.org/ubuntu/pool/main/u/udev/libudev0_151-12.3_amd64.deb
 
 cd chromium.AppDir/
 
@@ -44,8 +44,8 @@ EOF
 
 cd ..
 
-wget -c "http://downloads.sourceforge.net/project/portable/AppImageAssistant%200.9.3"
+wget -c "https://github.com/probonopd/AppImageKit/releases/download/1/AppImageAssistant"
 
-chmod a+x ./AppImageAssistant*
-./AppImageAssistant* ./chromium.AppDir/ ./chromium.AppImage
+chmod a+x ./AppImageAssistant
+./AppImageAssistant ./chromium.AppDir/ ./chromium.AppImage
 ```
