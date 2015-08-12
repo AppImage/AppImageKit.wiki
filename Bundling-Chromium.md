@@ -3,14 +3,14 @@
 
 set +e
 
-mkdir chromium/chromium.AppDir
+mkdir -p chromium/chromium.AppDir
 cd chromium/
 wget -c "https://download-chromium.appspot.com/dl/Linux_x64"
 wget -c http://mirrors.kernel.org/ubuntu/pool/main/u/udev/libudev0_151-12.3_amd64.deb
 
 cd chromium.AppDir/
 
-unzip ../Linux
+unzip ../Linux_x64
 find ../ -name *.deb -exec dpkg -x \{\} . \;
 mv lib/ usr/lib
 
