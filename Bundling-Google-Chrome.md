@@ -25,7 +25,7 @@ cat > ./AppRun <<\EOF
 #!/bin/sh
 HERE=$(dirname $(readlink -f "${0}"))
 export LD_LIBRARY_PATH="${HERE}"/usr/lib:$PATH
-"${HERE}"/usr/bin/google-chrome-stable --no-sandbox $@
+"${HERE}"/usr/bin/google-chrome-stable $@
 EOF
 chmod a+x ./AppRun
 
