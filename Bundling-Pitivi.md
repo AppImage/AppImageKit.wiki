@@ -3,4 +3,4 @@ Pitivi is a Free video editor with a beautiful and intuitive user interface, a c
 http://pitivi.ecchi.ca/bundles/
 
 If you haven't realized by now, the "universal bundle" is actually an AppImage!
-Thanks to the Pitivi team for being the first substantial upstream app to release AppImages directly from the upstream project, which means we can get our software directly from the upstream rather than having to wait for a distribution to package it. Awesome!
+Thanks to the Pitivi team for being the first substantial upstream app to provide daily snapshot AppImages directly from the upstream project, which means we can get our software directly from the upstream rather than having to wait for a distribution to package it. Awesome!
