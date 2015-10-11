@@ -26,6 +26,6 @@ apt-get install pax-utils
 # ALL libraries needed by this binary
 lddtree 5.5/gcc_64/bin/designer | grep "=>" | awk '{print $3}'
 
-# All libraries needed by this binary that are NOT part of the build system
-lddtree 5.5/gcc_64/bin/designer | grep "=>" | awk '{print $3}' | grep -ve "^/usr\|^/lib"
+# All libraries needed by this binary that are NOT part of /lib of the build system
+lddtree 5.5/gcc_64/bin/designer | grep "=>" | awk '{print $3}' | grep -ve "^/lib"
 ```
