@@ -2,6 +2,8 @@
 
 Download Qt from http://download.qt.io/online/qtsdkrepository - apparently it is built in a distro-agnostic way, which is good. This can be used both for building (e.g., on travis-ci) and for bundling.
 
+You would think that there is an **easy** way to install Qt binaries from upstream without the need for a GUI, but so far I have not found an easy way yet. Hence the somewhat harder way below.
+
 Assuming that we want to unpack Qt to `/home/me/5.5`, we can use:
 
 ```
