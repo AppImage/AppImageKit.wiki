@@ -1,4 +1,9 @@
-# FUSE
+AppImages require FUSE to run. Filesystem in Userspace (FUSE) is a system that lets non-root users mount filesystems.
+
+Many distributions have a working FUSE setup out-of-the-box. However if it is not working for you, you may need to install and configure FUSE manually.
+
+For example, on Ubuntu:
+
 ```
 # sudo modprobe fuse
 # sudo apt-get install fuse
