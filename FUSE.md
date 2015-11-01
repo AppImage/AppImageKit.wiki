@@ -9,3 +9,9 @@ sudo apt-get install fuse
 sudo modprobe fuse
 sudo usermod -a -G fuse $USER
 ```
+
+For example, on openSUSE:
+
+```
+sudo zypper install fuse
+```
