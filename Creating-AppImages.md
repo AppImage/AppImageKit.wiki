@@ -116,7 +116,11 @@ For an AppImage to run on most systems, the following conditions need to be met:
 The ingredients used in your AppImage should not be built on a more recent base system than the oldest base system your AppImage is intended to run on. Some core libaries, such as glibc, tend to break compatibility with older base systems quite frequently, which means that binaries will run on newer, but not on older base systems than the one the binaries were compiled on.
 
 If you run into errors like this
-`failed to initialize: /lib/tls/i686/cmov/libc.so.6: version `GLIBC_2.11' not found`
+
+```
+failed to initialize: /lib/tls/i686/cmov/libc.so.6: version `GLIBC_2.11' not found
+```
+
 then the binary is compiled on a newer system than the one you are trying to run it on. You should use a binary that has been compiled on an older system. Unfortunately, the complication is that distributions usually compile the latest versions of applications only on the latest systems, which means that you will have a hard time finding binaries of bleeding-edge softwares that run on older systems. A way around this is to compile dependencies yourself on a not too recent base system, and/or to use [LibcWrapGenerator](https://github.com/probonopd/AppImageKit/tree/master/LibcWrapGenerator).
 
 ### Testing
