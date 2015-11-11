@@ -1,3 +1,5 @@
+## Creating portable AppImages
+
 For an AppImage to run on most systems, the following conditions need to be met:
  1. The AppImage needs to include all libraries and other dependencies that are not part of all of the base systems that the AppImage is intended to run on
  2. The binaries contained in the AppImage need to be compiled on a system not newer than the oldest base system that the AppImage is intended to run on
