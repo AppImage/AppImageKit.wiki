@@ -4,3 +4,4 @@ This page lists AppImages available for download from upstream projects. Upstrea
 
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/)
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/)
+ * **btsync-app** [releases](https://github.com/ifireball/btsync-app)
