@@ -50,15 +50,21 @@ And unlike AppImages, regular packages are uses that must be installed.
 
  > which works on all Linux distributions and provide tools to make your application-binaries work on every distro.
 
-This sounds simmilar to AppImageKit [LibcWrapGenerator](https://github.com/probonopd/AppImageKit/tree/master/LibcWrapGenerator) - more investigation is needed. How tightly is this tied into Listaller?
+Listaller's [ligcc](http://listaller.tenstral.net/docs/sect-Listaller-App-Development-Ligcc.html) is similar to AppImageKit's [LibcWrapGenerator](https://github.com/probonopd/AppImageKit/tree/master/LibcWrapGenerator) - more investigation is needed. Probably nothing prevents you from using ligcc for building your application and then packaging it as an AppImage.
+
+Unlike LibcWrapGenerator, ligcc also can enforce static linking for some or all libraries. This sounds interesting and should be further investigated.
+
+ > Listaller supports relocation. (...)  However, most applications are not relocatable. The paths where in they search for data files are usually hardcoded at compile time. 
+
+Listaller uses [BinReloc](http://listaller.tenstral.net/docs/chap-Listaller-App-Development.html) (a component that was originally developed for Autopackage), an API that uses dynamic linker and kernel magic to find out the full path of an application or library. This means that the upstream application author has to specifically change the source code. While this is a clean solution, it is also additional work and mandates patching and recompiling the source code, which might not be an option, e.g., for closed source applications. ApppImageKit uses binary patching instead to replace hardcoded references to `/usr` in the binary with the bundled equivalent inside AppImage. Nothing prevents you from using BinReloc in your application and then packaging it as an AppImage.
 
  > The package format is based on AppStream metadata.
 
 AppImageKit is not yet using AppStream metadata but considering to do so.
 
- > Listaller supports relocation. (...)  However, most applications are not relocatable. The paths where in they search for data files are usually hardcoded at compile time. 
+ > You can publish your (signed) package anywhere on the web and have users install it using Listaller. Later, you might want to set-up and update-source for your software, so all users stay up-to-date. 
 
-Listaller uses BinReloc (a component that was originally developed for Autopackage), an API that uses dynamic linker and kernel magic to find out the full path of an application or library. This means that the upstream application author has to specifically change the source code. While this is a clean solution, it is also additional work and mandates patching and recompiling the source code, which might not be an option, e.g., for closed source applications. ApppImageKit uses binary patching instead to replace hardcoded references to `/usr` in the binary with the bundled equivalent inside AppImage. Nothing prevents you from using BinReloc in your application and then packaging it as an AppImage.
+Like AppImages, upstream application authors can host their apps for download without a central instance. But unlike AppImages, Listaller packages cannot simply be downloaded and run by end users; instead, end users have to install the Listaller runtime first.
 
  > http://listaller.tenstral.net/packages.html
 
