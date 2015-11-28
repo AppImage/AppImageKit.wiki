@@ -146,3 +146,18 @@ Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
  > http://0install.de/catalog/
 
 There is a software catalog of roughly 70 applications packaged using 0install. The applications are not packaged by the upstream application authors.
+
+## Nix
+
+ > Nix is a purely functional package manager.
+
+I have no clue what that means. 
+
+> This means that it treats packages like values in purely functional programming languages such as Haskell 
+
+The description reads like it is made by computer scientists for computer scientists. I still can't figure it out.
+But unlike AppImage, it is a package manager. And AppImage is made for end users and for application developers.
+
+ > It provides atomic upgrades and rollbacks, side-by-side installation of multiple versions of a package, multi-user package management and easy setup of build environments.
+
+That sounds good.
