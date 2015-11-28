@@ -1,8 +1,8 @@
-This pages compares various similar systems to AppImage. Of course, each system was build toward its own specific objectives. This is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
+This pages compares various similar systems to AppImage. Of course, each system was build toward its own specific objectives. This page is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
 
 ## [0install 2.0](http://0install.net/0install-2.0.html)
 
-[GitHub](https://github.com/0install/0install)
+[GitHub](https://github.com/0install/0install) (Thomas Leonhard, Bastian Eicher et al.)
 
  > Zero Install is a decentralised cross-distribution software installation system.
 
@@ -35,3 +35,27 @@ Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
  > http://0install.de/catalog/
 
 There is a software catalog of roughly 70 applications packaged using 0install. The applications are not packaged by the upstream application authors.
+
+## Listaller
+
+[http://listaller.tenstral.net/](http://listaller.tenstral.net/) (Matthias Klumpp)
+
+ > Listaller unifies the way you manage software on your Linux distribution, by providing an user-friendly application-centered software manager GUI.
+
+So unlike AppImage, this is a package manager.
+
+ > We also provide a software setup package format (IPK-packages)
+
+And unlike AppImages, regular packages are uses that must be installed.
+
+ > which works on all Linux distributions and provide tools to make your application-binaries work on every distro.
+
+This sounds simmilar to AppImageKit [LibcWrapGenerator](https://github.com/probonopd/AppImageKit/tree/master/LibcWrapGenerator) - more investigation is needed. How tightly is this tied into Listaller?
+
+ > The package format is based on AppStream metadata.
+
+AppImageKit is not yet using AppStream metadata but considering to do so.
+
+ > http://listaller.tenstral.net/packages.html
+
+There are 2 sample applications available for download. The applications are not packaged by the upstream application authors.
