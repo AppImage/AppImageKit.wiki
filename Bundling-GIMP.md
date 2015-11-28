@@ -18,8 +18,9 @@ APP=gimp
 
 cd $APP.AppDir/
 
-# Need to patch etc, otherwise it does not find its defaults
-sed -i -e 's|/etc|./et|g' ./usr/bin/gimp-2.9
+# Need to patch etc, otherwise it does not find its defaults; found with "grep -r /etc/gimp"
+sed -i -e 's|/etc/gimp|./et/gimp|g' ./usr/bin/gimp-2.9
+sed -i -e 's|/etc/gimp|./et/gimp|g' ./usr/lib64/libgimpbase-*
 sudo mv etc/ usr/et
 
 cat > ./AppRun <<\EOF
