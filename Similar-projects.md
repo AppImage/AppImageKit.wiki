@@ -16,6 +16,10 @@ Like AppImageKit, it does not magically solve backward binary compatibility of s
 
 Unlike AppImageKit, 0install allows applications to have dependencies to other 0install packages. That creates the need for package management. So with 0install, you end up with 2 package managers: one in the base operating system and one provided by 0install. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
 
+ > As well as being able to download and manage 0install packages, 0install also allows programs to depend on native packages from the user's distribution.
+
+This means that unlike with AppImages, 0install packages are installed very specific to a given host system, and hence cannot be easily copied from one machine to another running a slightly different host system.
+
  > 0install is written in OCaml
 
 This choice of programming language makes it hard for contributors, since not many people are skilled in OCaml. AppImage is written in C with some surrounding code in bash and python, languages many more people understand.
