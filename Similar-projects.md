@@ -44,6 +44,8 @@ There is a software catalog of roughly 70 applications packaged using 0install. 
 
 So unlike AppImage, Limba tailors software installations to the base operating system. In contrast to Limba, AppImage totally "bypasses the distribution itself, instead of working together with it". 
 
+Unlike AppImageKit, Limba allows applications to have dependencies to other packages. That creates the need for package management. So with Limba, you end up with 2 package managers: one in the base operating system and one provided by Limba. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
+
  > Limba uses OverlayFS to combine an application with its dependencies before running it, as well as mount namespaces and shared subtrees. 
 
 As cool as this is, it is not available and will not be for a while in mature distributions such as CentOS 6 and 7.
@@ -60,7 +62,7 @@ According to [this announcement from 2014](https://launchpad.net/listaller/) "Th
 
  > Listaller unifies the way you manage software on your Linux distribution, by providing an user-friendly application-centered software manager GUI.
 
-So unlike AppImage, this is a package manager.
+So unlike AppImage, this is a package manager. Unlike AppImageKit, Listaller allows applications to have dependencies to other packages. That creates the need for package management. So with Listaller, you end up with 2 package managers: one in the base operating system and one provided by Listaller. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
 
  > We also provide a software setup package format (IPK-packages)
 
