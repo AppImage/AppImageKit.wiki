@@ -3,6 +3,10 @@ This pages compares various similar systems to AppImage. Of course, each system 
 ## xdg-app
 [GitHub](https://github.com/alexlarsson/xdg-app) (Alexander Larsson)
 
+ > There are two main goals with this project. 1. We want to make it possible for 3rd parties to create and distribute applications that works on multiple distributions. 2. We want to run the applications with as little access as possible to the host. (For example user files or network access)
+
+AppImageKit shares (and cares deeply about) #1, and is beginning to consider #2 as the infrastructure provided by the kernel and other parts of the system (like overlayfs, systemd, cgroups, namespaces, kdbus, etc.) fall into place.
+
  > Application deployment framework for desktop apps
 
 While the name implies a cross desktop environment solution, current work seems to be mostly focused on GNOME as evidenced by the fact that its homepage seems to be https://wiki.gnome.org/Projects/SandboxedApps. 
@@ -14,42 +18,6 @@ This means that in addition to the base operating system, a Yocto-generated runt
  > ostree
 
 Downloads the individual parts of the apps (each file separately). While this is efficient, it creates the need for, well, not package but file-level management. So with xdg-app, you end up with 2 managers: one package manager in the base operating system and one "ostree manager" provided by xdg-app. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need additional software to download and run them.
-
-## 0install
-
-[0install homepage](http://0install.net/0install-2.0.html) | [GitHub](https://github.com/0install/0install) (Thomas Leonhard, Bastian Eicher et al.)
-
- > Zero Install is a decentralised cross-distribution software installation system.
-
-Applications must be __installed__ when using 0install. Also you need to install 0install on the target system before you can run applications distributed with 0install (i.e., installing a runtime is required). In contrast, you can just download and run AppImages.
-
- > 0install does not define a new packaging format; unmodified tarballs or zip archives can be used. Instead, it defines an XML metadata format (...) A single metadata file can be used on multiple platforms (e.g. Ubuntu, Debian, Fedora, openSUSE, Mac OS X and Windows), assuming binary or source archives are available that work on those systems.
-
-Like AppImageKit, it does not magically solve backward binary compatibility of shared libraries. 
-
- > The XML file describing the program's requirements can also be included in a source-code repository, allowing full dependency handling for unreleased developer versions.
-
-Unlike AppImageKit, 0install allows applications to have dependencies to other 0install packages. That creates the need for package management. So with 0install, you end up with 2 package managers: one in the base operating system and one provided by 0install. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
-
- > As well as being able to download and manage 0install packages, 0install also allows programs to depend on native packages from the user's distribution.
-
-This means that unlike with AppImages, 0install packages are installed very specific to a given host system, and hence cannot be easily copied from one machine to another running a slightly different host system.
-
- > 0install is written in OCaml
-
-This choice of programming language makes it hard for contributors, since not many people are skilled in OCaml. AppImage is written in C with some surrounding code in bash and python, languages many more people understand.
-
- > Roadmap: Sandboxing - Provide better integration with sandboxing systems such as Rainbow, Plash or LXC. 
-
-Like AppImageKit, Sandboxing is not the default in 0install yet but is on the roadmap.
-
- > OS X, Windows
-
-Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
-
- > http://0install.de/catalog/
-
-There is a software catalog of roughly 70 applications packaged using 0install. The applications are not packaged by the upstream application authors.
 
 ## Limba
 
@@ -112,3 +80,39 @@ There are 2 sample applications available for download. The applications are not
 (Mike Hearn, Jan Niklas Hasse)
 
 According to [this announcement from 2010](https://launchpad.net/listaller/+announcement/6593/) "Listaller and the Autopackage project will merge. Autopackage will be integrated into Listaller and we work with distributors on improving the IPK package format."
+
+## 0install
+
+[0install homepage](http://0install.net/0install-2.0.html) | [GitHub](https://github.com/0install/0install) (Thomas Leonhard, Bastian Eicher et al.)
+
+ > Zero Install is a decentralised cross-distribution software installation system.
+
+Applications must be __installed__ when using 0install. Also you need to install 0install on the target system before you can run applications distributed with 0install (i.e., installing a runtime is required). In contrast, you can just download and run AppImages.
+
+ > 0install does not define a new packaging format; unmodified tarballs or zip archives can be used. Instead, it defines an XML metadata format (...) A single metadata file can be used on multiple platforms (e.g. Ubuntu, Debian, Fedora, openSUSE, Mac OS X and Windows), assuming binary or source archives are available that work on those systems.
+
+Like AppImageKit, it does not magically solve backward binary compatibility of shared libraries. 
+
+ > The XML file describing the program's requirements can also be included in a source-code repository, allowing full dependency handling for unreleased developer versions.
+
+Unlike AppImageKit, 0install allows applications to have dependencies to other 0install packages. That creates the need for package management. So with 0install, you end up with 2 package managers: one in the base operating system and one provided by 0install. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
+
+ > As well as being able to download and manage 0install packages, 0install also allows programs to depend on native packages from the user's distribution.
+
+This means that unlike with AppImages, 0install packages are installed very specific to a given host system, and hence cannot be easily copied from one machine to another running a slightly different host system.
+
+ > 0install is written in OCaml
+
+This choice of programming language makes it hard for contributors, since not many people are skilled in OCaml. AppImage is written in C with some surrounding code in bash and python, languages many more people understand.
+
+ > Roadmap: Sandboxing - Provide better integration with sandboxing systems such as Rainbow, Plash or LXC. 
+
+Like AppImageKit, Sandboxing is not the default in 0install yet but is on the roadmap.
+
+ > OS X, Windows
+
+Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
+
+ > http://0install.de/catalog/
+
+There is a software catalog of roughly 70 applications packaged using 0install. The applications are not packaged by the upstream application authors.
