@@ -31,3 +31,7 @@ Like AppImageKit, Sandboxing is not the default in 0install yet but is on the ro
  > OS X, Windows
 
 Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
+
+ > http://0install.de/catalog/
+
+There is a software catalog of roughly 70 applications packaged using 0install. The applications are not packaged by the upstream application authors.
