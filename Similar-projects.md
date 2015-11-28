@@ -59,3 +59,9 @@ AppImageKit is not yet using AppStream metadata but considering to do so.
  > http://listaller.tenstral.net/packages.html
 
 There are 2 sample applications available for download. The applications are not packaged by the upstream application authors.
+
+# Autopackage
+
+(Mike Hearn, Jan Niklas Hasse)
+
+According to [this announcement from 2010](https://launchpad.net/listaller/+announcement/6593/) "Listaller and the Autopackage project will merge. Autopackage will be integrated into Listaller and we work with distributors on improving the IPK package format."
