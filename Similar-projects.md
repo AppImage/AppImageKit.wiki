@@ -161,3 +161,7 @@ But unlike AppImage, it is a package manager. And AppImage is made for end users
  > It provides atomic upgrades and rollbacks, side-by-side installation of multiple versions of a package, multi-user package management and easy setup of build environments.
 
 That sounds good.
+
+# https://nixos.org/nixos/packages.html
+
+Lists 11,000 packages that are supposed to be easy to build. Possibly this can be used on CentOS 6 or older machines to create builds that run everywhere?
