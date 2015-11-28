@@ -1,5 +1,12 @@
 This pages compares various similar systems to AppImage. Of course, each system was build toward its own specific objectives. This page is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
 
+## xdg-app
+[GitHub](https://github.com/alexlarsson/xdg-app) (Alexander Larsson)
+
+ > ostree
+
+Downloads the individual parts of the apps (each file separately). While this is efficient, it creates the need for management. So with xdg-app, you end up with 2 managers: one package manager in the base operating system and one "ostree manager" provided by xdg-app. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need additional software to download and run them.
+
 ## 0install
 
 [0install homepage](http://0install.net/0install-2.0.html) | [GitHub](https://github.com/0install/0install) (Thomas Leonhard, Bastian Eicher et al.)
