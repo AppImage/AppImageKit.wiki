@@ -164,4 +164,4 @@ That sounds good. Seems like it is a package manager that deals with source code
 
  > https://nixos.org/nixos/packages.html
 
-Lists 11,000 packages that are supposed to be easy to build. Possibly this can be used on CentOS 6 or older machines to create builds that run everywhere?
+Lists 11,000 packages that are supposed to be easy to build. Possibly this can be used on CentOS 6 or older machines to create builds that run everywhere? But hey, even this impressive repository doesn't list the Subsurface app. How likely is it that it will ever be added? Could upstream do that on their own? Doesn't seem so. 
