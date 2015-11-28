@@ -160,7 +160,7 @@ But unlike AppImage, it is a package manager. And AppImage is made for end users
 
  > It provides atomic upgrades and rollbacks, side-by-side installation of multiple versions of a package, multi-user package management and easy setup of build environments.
 
-That sounds good.
+That sounds good. Seems like it is a package manager that deals with source code. Similar to a compile environment like Yocto?
 
  > https://nixos.org/nixos/packages.html
 
