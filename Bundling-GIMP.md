@@ -1,3 +1,7 @@
+This is an example of using pre-compiled Fedora binaries (because, honestly, I was too lazy to properly compile the GIMP from svn on CentOS 6 which would of course be the proper way.)
+
+Note that using Fedora 23 packages as the source for the AppImage prevents the AppImage from running on (much) older distributions. It would be better if there was a repo that has the latest GIMP development binaries built on CentOS 6 EPEL or something like that.
+
 ```
 # Fedora 23
 
@@ -26,7 +30,7 @@ sudo mv etc/ usr/et
 cat > ./AppRun <<\EOF
 #!/bin/sh
 cd "$(dirname "${0}")/usr"
-GEGL_PATH=./lib32/gegl-0.3/:./lib64/gegl-0.3/ LD_LIBRARY_PATH="./lib:./lib32:./lib64:${LD_LIBRARY_PATH}" PATH="./bin/:./sbin/:./games/:../bin/:../sbin/:${PATH}" exec gimp-2.9 $@
+BABL_PATH=./lib32/babl-0.1/:./lib64/babl-0.1/ GEGL_PATH=./lib32/gegl-0.3/:./lib64/gegl-0.3/ LD_LIBRARY_PATH="./lib:./lib32:./lib64:${LD_LIBRARY_PATH}" PATH="./bin/:./sbin/:./games/:../bin/:../sbin/:${PATH}" exec gimp-2.9 $@
 EOF
 chmod a+x ./AppRun
 
@@ -74,6 +78,12 @@ for MISSINGLIB in $MISSINGLIBS ; do
     echo ln -s $BASESYSTEMLIB ./$APP.AppDir/usr/lib/$MISSINGLIB 
   fi
 done
+
+Based on the recommendation I act... i't s a bit an art rather than a science?
+
+Through trial and error, I still get "babl_format("cairo-ARGB32"): not found" and a crash. It took a while for me to realize that I needed to do
+
+cp -r /usr/lib64/babl-0.1 gimp.AppDir/usr/lib64/
 
 # Finally, build the AppImage
 ./AppImageKit/AppImageAssistant.AppDir/package ./$APP.AppDir/ ./$APP.AppImage
