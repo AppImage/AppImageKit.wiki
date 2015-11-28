@@ -4,9 +4,11 @@ This pages compares various similar systems to AppImage. Of course, each system 
 
 [Revisiting How We Put Together Linux Systems](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) (Lennart Poettering)
 
+In this frequently cited post, Lennart outlines the conceptual framework for a new way of distributing software, both in the system and the application layers.
+
  > We want an efficient way that allows vendors to package their software (regardless if just an app, or the whole OS) directly for the end user, and know the precise combination of libraries and packages it will operate with.
 
-AppImage, in contrast, has a less more confined scope: it is only concerned with add-on, third-party applications intended to run on top of various base operating systems. In this regard, the AppImage concept resembles other successful desktop operating systems like Windows and OS X where there is a clear separation between a fixed set of what comes with the base operating system, and everything else that comes from third parties and runs on top of it. As of today, this model is still "owning" the desktop by far in terms of market share.
+AppImage, in contrast, has a less more confined scope: it is only concerned with (mainly add-on, third-party) applications intended to run on top of various base operating systems. In this regard, the AppImage concept resembles other successful desktop operating systems like Windows and OS X where there is a clear separation between a fixed set of what comes with the base operating system (system layer), and everything else that comes from third parties and runs on top of it (application layer). As of today, this model is still "owning" the desktop by far in terms of market share.
 
  > We want to allow end users and administrators to install these packages on their systems, regardless which distribution they have installed on it.
 
@@ -14,7 +16,7 @@ AppImages are also designed to run on top of various distributions, but they do 
 
  > We want a unified solution that ultimately can cover updates for full systems, OS containers, end user apps, programming ABIs, and more.
 
-These are ambitious goals which significantly exceed the scope of AppImages. The AppImage format does not try to reinvent the world, but rather provide a simple solution for directly distributing upstream applications to as many end users as possible easily. (Although there is a sister project, [SystemImageKit](https://github.com/probonopd/SystemImageKit/), that adds toward a "unified solution" also covering the base operating system that works today, albeit in a completely different way.
+These are ambitious goals which significantly exceed the scope of AppImages. The AppImage format does not try to reinvent the world, but rather provide a simple solution for directly distributing upstream applications to as many end users as possible easily. (Although there is a sister project, [SystemImageKit](https://github.com/probonopd/SystemImageKit/), that adds toward a "unified solution" (covering the system layer) which works today, albeit in a completely different way.
 
  > We want our images to be trustable (i.e. signed)
 
