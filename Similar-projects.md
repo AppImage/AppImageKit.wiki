@@ -4,6 +4,10 @@ This pages compares various similar systems to AppImage. Of course, each system 
 
 [Revisiting How We Put Together Linux Systems](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) (Lennart Poettering)
 
+> Of course, we are developers of the systemd project. Implementing this scheme is not just a job for the systemd developers. This is a reinvention how distributions work, and hence needs great support from the distributions.
+
+While technically way more sophisticated than AppImage in several ways, it is the "great support from the distributions" that would be required for this to happen which makes it interesting to see whether this will catch on.
+
 ## xdg-app
 [GitHub](https://github.com/alexlarsson/xdg-app) (Alexander Larsson)
 
