@@ -38,6 +38,8 @@ There is a software catalog of roughly 70 applications packaged using 0install. 
 
 ## Limba
 
+[GitHub](https://github.com/ximion/limba) (Matthias Klumpp)
+
 > Limba provides developers with a way to easily create software bundles for their applications which run on multiple Linux distributions. It provides atomic upgrades of software, simultaneous installation of multiple software versions and a simple way to obtain and upgrade software. Limba is based on ideas of Glick2 and Listaller, and uses modern Linux kernel features to allow applications to share libraries and other components, reducing the amount of duplicate software components running on a Linux system.
 
 > Motivation: "Many of you know Lennart’s [famous blogpost](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) on how we put together Linux distributions. (...) The proposed solution, however, is not something which I am very excited about, at least not for the use-case of installing a simple application (...) the solution outlined by Lennart basically bypasses the distribution itself, instead of working together with it. This results in a duplication of installed libraries, making it harder to overview which versions of which software component are actually running on the system. (...) I wanted to explore a different approach of managing 3rd-party applications on Linux systems, which allows sharing as much code as possible between applications.
