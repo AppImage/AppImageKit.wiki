@@ -56,6 +56,10 @@ This sounds simmilar to AppImageKit [LibcWrapGenerator](https://github.com/probo
 
 AppImageKit is not yet using AppStream metadata but considering to do so.
 
+ > Listaller supports relocation. (...)  However, most applications are not relocatable. The paths where in they search for data files are usually hardcoded at compile time. 
+
+Listaller uses BinReloc (a component that was originally developed for Autopackage), an API that uses dynamic linker and kernel magic to find out the full path of an application or library. This means that the upstream application author has to specifically change the source code. While this is a clean solution, it is also additional work and mandates patching and recompiling the source code, which might not be an option, e.g., for closed source applications. ApppImageKit uses binary patching instead to replace hardcoded references to `/usr` in the binary with the bundled equivalent inside AppImage. Nothing prevents you from using BinReloc in your application and then packaging it as an AppImage.
+
  > http://listaller.tenstral.net/packages.html
 
 There are 2 sample applications available for download. The applications are not packaged by the upstream application authors.
