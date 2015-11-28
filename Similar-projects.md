@@ -15,3 +15,15 @@ Like AppImageKit, it does not magically solve backward binary compatibility of s
  > The XML file describing the program's requirements can also be included in a source-code repository, allowing full dependency handling for unreleased developer versions.
 
 Unlike AppImageKit, 0install allows applications to have dependencies to other 0install packages. That creates the need for package management. So with 0install, you end up with 2 package managers: one in the base operating system and one provided by 0install. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
+
+ > 0install is written in OCaml
+
+This choice of programming language makes it hard for contributors, since not many people are skilled in OCaml. AppImage is written in C with some surrounding code in bash and python, languages many more people understand.
+
+ > Roadmap: Sandboxing - Provide better integration with sandboxing systems such as Rainbow, Plash or LXC. 
+
+Like AppImageKit, Sandboxing is not the default in 0install yet but is on the roadmap.
+
+ > OS X, Windows
+
+Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
