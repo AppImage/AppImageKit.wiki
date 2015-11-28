@@ -36,9 +36,19 @@ Unlinke AppImageKit, 0install also targets the OS X and Windows platforms.
 
 There is a software catalog of roughly 70 applications packaged using 0install. The applications are not packaged by the upstream application authors.
 
+## Limba
+
+> Limba provides developers with a way to easily create software bundles for their applications which run on multiple Linux distributions. It provides atomic upgrades of software, simultaneous installation of multiple software versions and a simple way to obtain and upgrade software. Limba is based on ideas of Glick2 and Listaller, and uses modern Linux kernel features to allow applications to share libraries and other components, reducing the amount of duplicate software components running on a Linux system.
+
+> Motivation: "Many of you know Lennart’s [famous blogpost](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) on how we put together Linux distributions. (...) The proposed solution, however, is not something which I am very excited about, at least not for the use-case of installing a simple application (...) the solution outlined by Lennart basically bypasses the distribution itself, instead of working together with it. This results in a duplication of installed libraries, making it harder to overview which versions of which software component are actually running on the system. (...) I wanted to explore a different approach of managing 3rd-party applications on Linux systems, which allows sharing as much code as possible between applications.
+
+So unlike AppImage, Limba tailors software installations to the base operating system. In contrast to Limba, AppImage totally "bypasses the distribution itself, instead of working together with it". 
+
 ## Listaller
 
 [http://listaller.tenstral.net/](http://listaller.tenstral.net/) (Matthias Klumpp)
+
+According to [this announcement from 2014](https://launchpad.net/listaller/) "This project has been superseded by Limba".
 
  > Listaller unifies the way you manage software on your Linux distribution, by providing an user-friendly application-centered software manager GUI.
 
