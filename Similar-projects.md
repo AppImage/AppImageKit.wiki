@@ -44,6 +44,14 @@ There is a software catalog of roughly 70 applications packaged using 0install. 
 
 So unlike AppImage, Limba tailors software installations to the base operating system. In contrast to Limba, AppImage totally "bypasses the distribution itself, instead of working together with it". 
 
+ > Limba uses OverlayFS to combine an application with its dependencies before running it, as well as mount namespaces and shared subtrees. 
+
+As cool as this is, it is not available and will not be for a while in mature distributions such as CentOS 6 and 7.
+
+ > Since the software components are located in separate directories under /opt/software, an application will not automatically find its dependencies, or be able to locate its own files. Therefore, each application has to be run by a special tool, which merges the directory trees of the main application and it’s dependencies together using OverlayFS.
+
+Unlike AppImages, application packaged for Limba cannot just be downloaded and run by the end user. Rather, the user has to install a runtime (the "special tool") first. 
+
 ## Listaller
 
 [http://listaller.tenstral.net/](http://listaller.tenstral.net/) (Matthias Klumpp)
