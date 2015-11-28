@@ -1,0 +1,17 @@
+This pages compares various similar systems to AppImage. Of course, each system was build toward its own specific objectives. This is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
+
+## [0install 2.0](http://0install.net/0install-2.0.html)
+
+[GitHub](https://github.com/0install/0install)
+
+ > Zero Install is a decentralised cross-distribution software installation system.
+
+Applications must be __installed__ when using 0install. Also you need to install 0install on the target system before you can run applications distributed with 0install (i.e., installing a runtime is required). In contrast, you can just download and run AppImages.
+
+ > 0install does not define a new packaging format; unmodified tarballs or zip archives can be used. Instead, it defines an XML metadata format (...) A single metadata file can be used on multiple platforms (e.g. Ubuntu, Debian, Fedora, openSUSE, Mac OS X and Windows), assuming binary or source archives are available that work on those systems.
+
+Like AppImageKit, it does not magically solve backward binary compatibility of shared libraries. 
+
+ > The XML file describing the program's requirements can also be included in a source-code repository, allowing full dependency handling for unreleased developer versions.
+
+Unlike AppImageKit, 0install allows applications to have dependencies to other 0install packages. That creates the need for package management. So with 0install, you end up with 2 package managers: one in the base operating system and one provided by 0install. In contrast, AppImages are designed to have no dependencies that are not part of the base operating system. So you do not need a package manager to download and run them.
