@@ -1,8 +1,8 @@
 This pages compares various similar systems to AppImage. Of course, each system was build toward its own specific objectives. This page is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
 
-## [0install 2.0](http://0install.net/0install-2.0.html)
+## 0install
 
-[GitHub](https://github.com/0install/0install) (Thomas Leonhard, Bastian Eicher et al.)
+[0install homepage](http://0install.net/0install-2.0.html) | [GitHub](https://github.com/0install/0install) (Thomas Leonhard, Bastian Eicher et al.)
 
  > Zero Install is a decentralised cross-distribution software installation system.
 
