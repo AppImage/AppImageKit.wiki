@@ -85,7 +85,7 @@ And unlike AppImages, regular packages are uses that must be installed.
 
  > which works on all Linux distributions and provide tools to make your application-binaries work on every distro.
 
-Listaller's [ligcc](http://listaller.tenstral.net/docs/sect-Listaller-App-Development-Ligcc.html) is similar to AppImageKit's [LibcWrapGenerator](https://github.com/probonopd/AppImageKit/tree/master/LibcWrapGenerator) - more investigation is needed. Probably nothing prevents you from using ligcc for building your application and then packaging it as an AppImage.
+[ligcc](http://listaller.tenstral.net/docs/sect-Listaller-App-Development-Ligcc.html) by Hongli Lai (also found in Ubuntu in the limba-licompile package) is similar to AppImageKit's [LibcWrapGenerator](https://github.com/probonopd/AppImageKit/tree/master/LibcWrapGenerator) - more investigation is needed. Probably nothing prevents you from using ligcc for building your application and then packaging it as an AppImage.
 
 Unlike LibcWrapGenerator, ligcc also can enforce static linking for some or all libraries. This sounds interesting and should be further investigated.
 
