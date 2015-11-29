@@ -6,8 +6,8 @@ set +e
 mkdir -p ./Firefox/Firefox.AppDir
 cd ./Firefox
 
-wget -c "https://download.mozilla.org/?product=firefox-latest&os=linux64"
-mv index* firefox-latest.tar.bz2
+wget -c --trust-server-names "https://download.mozilla.org/?product=firefox-latest&os=linux64"
+VERSION=$(ls firefox-*.tar.bz2 | cut -d "-" -f 2 | sed -e 's|.tar.bz2||g')
 
 cd ./Firefox.AppDir
 tar xfj ../*.tar.bz2
@@ -42,5 +42,5 @@ cd ..
 wget -c "https://github.com/probonopd/AppImageKit/releases/download/1/AppImageAssistant"
 
 chmod a+x ./AppImageAssistant
-./AppImageAssistant ./Firefox.AppDir/ Firefox.AppImage
+./AppImageAssistant ./Firefox.AppDir/ Firefox_$VERSION.AppImage
 ```
