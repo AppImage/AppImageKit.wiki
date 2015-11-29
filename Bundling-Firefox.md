@@ -3,12 +3,11 @@
 
 set +e
 
-VERSION=$(wget -q http://download-installer.cdn.mozilla.net/pub/firefox/releases/latest/linux-x86_64/en-US/ -O - | grep -o -e "firefox-.*bz2" | cut -d '"' -f 1)
-
 mkdir -p ./Firefox/Firefox.AppDir
 cd ./Firefox
 
-wget -c "http://download-installer.cdn.mozilla.net/pub/firefox/releases/latest/linux-x86_64/en-US/$VERSION"
+wget -c "https://download.mozilla.org/?product=firefox-latest&os=linux64"
+mv index* firefox-latest.tar.bz2
 
 cd ./Firefox.AppDir
 tar xfj ../*.tar.bz2
