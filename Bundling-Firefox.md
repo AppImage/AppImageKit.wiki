@@ -39,7 +39,7 @@ chmod a+x AppRun
 
 cd ..
 
-wget -c "https://github.com/probonopd/AppImageKit/releases/download/1/AppImageAssistant"
+wget -c "https://github.com/probonopd/AppImageKit/releases/download/3/AppImageAssistant" # 64-bit
 
 chmod a+x ./AppImageAssistant
 ./AppImageAssistant ./Firefox.AppDir/ Firefox_$VERSION.AppImage
