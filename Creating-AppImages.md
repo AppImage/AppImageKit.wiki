@@ -125,6 +125,10 @@ then the binary is compiled on a newer system than the one you are trying to run
 
 When producing AppImages for the Subsurface project, I have had very good results by using __CentOS 6__. This distribution is not too recent (current major CentOS version minus 1) while there are still the most recent Qt and modern compilers for it in the [EPEL](https://fedoraproject.org/wiki/EPEL) and [devtools-2](http://people.centos.org/tru/devtools-2/) (the community equvalent of the Red Hat Developer Toolset 2) repositories. When using it for compilation, I found the resulting binaries to run on a wide variety of systems, including __debian oldstable__ (wheezy).
 
+You could also consider to link some exotic libraries statically.
+Yes, even debian does that:
+https://lintian.debian.org/tags/embedded-library.html
+
 ### Testing
 
 To ensure that the AppImage runs on the intended base systems, it should be thoroughly tested on each of them. The following testing procedure is both efficient and effective: Get the previous version of Ubuntu, Fedora, and openSUSE Live CDs and test your AppImage there. Using the three largest distributions increases the chances that your AppImage will run on other distributions as well. Using the previous (current minus one) version ensures that your end users who might not have upgraded to the latest version yet can still run your AppImage. Using Live CDs has the advantage that unlike installed systems, you always have a system that is in a factory-fresh condition that can be easily reproduced. Most developers just test their software on their main working systems, which tend to be heavily customized through the installation of additional packages. By testing on Live CDs, you can be sure that end users will get the best experience possible.
