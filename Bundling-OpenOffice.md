@@ -28,7 +28,7 @@ fi
 mkdir -p ./ooo/ooo.AppDir
 cd ./ooo
 
-wget -c "$OOODOWNLOADLINK"
+wget --timestamping -c "$OOODOWNLOADLINK"
 
 tar xfvz *.tar.gz
 # rm *.tar.gz
