@@ -28,4 +28,9 @@ lddtree 5.5/gcc_64/bin/designer | grep "=>" | awk '{print $3}'
 
 # All libraries needed by this binary that are NOT part of /lib of the build system
 lddtree 5.5/gcc_64/bin/designer | grep "=>" | awk '{print $3}' | grep -ve "^/lib"
+
+# As an alterative to pax-utils' lddtree, you could try ldd-recursive:
+# http://sourceforge.net/projects/recursive-ldd/
+# This sometimes returns more dependencies than lddtree
+ldd-recursive -uniq 5.5/gcc_64/bin/designer | grep -ve "^/lib"
 ```
