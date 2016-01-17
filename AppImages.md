@@ -6,3 +6,5 @@ This page lists AppImages available for download from upstream projects. Upstrea
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/)
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
+
+We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. Some examples can be found at https://github.com/probonopd/AppImages/recipes.
