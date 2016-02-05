@@ -12,4 +12,8 @@ This page lists AppImages available for download from upstream projects. Upstrea
 
 if there is enough interest, we might provide an "AppImage Hub" where upstreams can point to their AppImage releases in a directory, with aspects like testing on many distributions and possibly certain quality thresholds enforced. Such an "AppImage Hub" would of course be entirely optional, like Docker Hub is to Docker.
 
-We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. Some examples can be found at https://github.com/probonopd/AppImages/recipes and the resulting AppImages can be downloaded [here](https://bintray.com/probono/AppImages).
+We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
+
+# Example AppImages and recipes
+
+Some examples can be found at https://github.com/probonopd/AppImages/recipes and the resulting AppImages can be downloaded [here](https://bintray.com/probono/AppImages).
