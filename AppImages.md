@@ -2,6 +2,7 @@
 
 This page lists AppImages available for download from upstream projects. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **MuseScore** [Pull Request](https://github.com/musescore/MuseScore/pull/2362)
  * **Ipe** [Releases](https://github.com/unruhschuh/Ipe.AppImage)
  * **MrWriter** [pre-alpha](https://github.com/unruhschuh/MrWriter/releases)
  * **Krita** work-in-progress [pre-alpha](http://files.kde.org/krita/3/linux/) (no KDE needed!)
