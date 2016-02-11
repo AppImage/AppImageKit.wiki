@@ -5,6 +5,7 @@ This page lists AppImages available for download from upstream projects. Upstrea
  * **MuseScore** [Pull Request](https://github.com/musescore/MuseScore/pull/2362)
  * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files)
  * **TeXstudio** [Releases](https://bintray.com/unruhschuh/AppImages/TeXstudio/view#files)
+ * **Cantata** [Releases](https://bintray.com/unruhschuh/AppImages/Cantata/view#files)
  * **MrWriter** [pre-alpha](https://github.com/unruhschuh/MrWriter/releases)
  * **Krita** work-in-progress [pre-alpha](http://files.kde.org/krita/3/linux/) (no KDE needed!)
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/)
