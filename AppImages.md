@@ -25,6 +25,7 @@ This section lists AppImages available for download from 3rd-parties.
 ## Example AppImages and recipes
 
 Some examples can be found at https://github.com/probonopd/AppImages/recipes and the resulting AppImages can be downloaded [here](https://bintray.com/probono/AppImages).
+
 ## Central repository
 
 Besides this page, there is no central repository of all AppImages yet.
