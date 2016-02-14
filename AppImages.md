@@ -2,7 +2,7 @@
 
 This page lists AppImages available for download from upstream projects. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Scribus** [1.5.1_Release](http://wiki.scribus.net/canvas/1.5.1_Release)
+ * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release)
  * **MuseScore** [Pull Request](https://github.com/musescore/MuseScore/pull/2362)
  * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files)
  * **TeXstudio** [Releases](https://bintray.com/unruhschuh/AppImages/TeXstudio/view#files)
