@@ -5,8 +5,8 @@ This section lists AppImages available for download from upstream projects. Upst
  * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release) (thanks jghali)
  * **MuseScore** [Pull Request](https://github.com/musescore/MuseScore/pull/2362) (thanks shoogle)
  * **Krita** work-in-progress [pre-alpha](http://files.kde.org/krita/3/linux/) (no KDE needed!) (thanks boud)
- * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/)
- * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/)
+ * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
+ * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
 
 ## 3rd-party provided AppImages
