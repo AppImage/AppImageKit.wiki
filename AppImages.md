@@ -1,3 +1,5 @@
+Feel free to add your projects to this list.
+
 ## Upstream AppImages
 
 This section lists AppImages available for download from upstream projects. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
@@ -8,6 +10,8 @@ This section lists AppImages available for download from upstream projects. Upst
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
+
+We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
 
 ## 3rd-party provided AppImages
 
@@ -26,5 +30,3 @@ Some examples can be found at https://github.com/probonopd/AppImages/recipes and
 Besides this page, there is no central repository of all AppImages yet.
 
 If there is enough interest, we might provide an "AppImage Hub" where upstreams can point to their AppImage releases in a directory, with aspects like testing on many distributions and possibly certain quality thresholds enforced. Such an "AppImage Hub" would of course be entirely optional, like Docker Hub is to Docker.
-
-We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
