@@ -10,7 +10,7 @@ To [quote Linus Torvalds](https://plus.google.com/+LinusTorvalds/posts/WyrATKUnm
 
 Unlike distribution-provided packages, AppImages are meant to be upstream-provided, which means that you get the software exactly in the way the original author(s) intended. This also implies that it is the original author(s) responsibility to provide updates and fix security issues, exactly like for Windows and OS X applications. If you do not trust the upstream author(s) of an appplication, then you better should not use it at all.
 
-Also, Unlike traditional packages which need root rights to be installed, AppImages can be downloaded and run without root rights.
+Also, Unlike traditional packages which need root rights to be installed and can have their own non-trivial [security issues](https://statuscode.ch/2016/02/distribution-packages-considered-insecure/), AppImages can be downloaded and run without root rights.
 
 That being said, sandboxing techniques could potentially be used to further improve security.
 
