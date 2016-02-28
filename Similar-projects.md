@@ -172,15 +172,17 @@ That sounds good. Seems like it is a package manager that deals with source code
 
 Lists 11,000 packages that are supposed to be easy to build. Possibly this can be used on CentOS 6 or older machines to create builds that run everywhere? But hey, even this impressive repository doesn't list the Subsurface app. How likely is it that it will ever be added? Could upstream do that on their own? Doesn't seem so. 
 
-> bash <(curl https://nixos.org/nix/install )
-> # 67.1 M
-> 
-> nix-env -i atom
-> 
-> # installing ‘atom-1.4.3’
-> # these paths will be fetched (168.07 MiB download, 882.90 MiB unpacked): (...)
-> 
-> ls /nix/store/ | wc -l
-> # 1322
+```
+bash <(curl https://nixos.org/nix/install )
+# 67.1 M
 
-So in order to install the Atom app I can either download one 76 MB AppImage file, or 1.322 individual packages totaling 883 MB plus a 67 MB runtime. So probably Nix is a great system to build a distribution, but doesn't seem like a suitable tool to run a 3rd-party app on top of a distribution with minimal fuss.
+nix-env -i atom
+
+# installing ‘atom-1.4.3’
+# these paths will be fetched (168.07 MiB download, 882.90 MiB unpacked): (...)
+
+ls /nix/store/ | wc -l
+# 1322
+```
+
+So in order to install the Atom app I can either download one 76 MB AppImage file, or 1.322 individual packages totaling 883 MB plus a 67 MB runtime. This feels like a distribution on top of a distribution. So probably Nix is a great system to build a distribution, but doesn't seem like a suitable tool to run a 3rd-party app on top of a distribution with minimal fuss.
