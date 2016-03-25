@@ -7,4 +7,4 @@ Thanks to the Pitivi team for being the first substantial upstream app to provid
 
 The Pitivi team is using a Jenkins build server to build the software and create the AppImages every day https://ci.gstreamer.net/job/pitivi-bundling/
 
-About the only thing that could be improved: Please don't put the (already compressed) AppImage into a .tar.xz which means that it has to be unpacked prior to being used. (It is just about avoiding users to need to `chmod +x` the `iso` file)
+About the only thing that could be improved: Please don't put the (already compressed) AppImage into a .tar.xz which means that it has to be unpacked prior to being used. (It is just about avoiding users to need to `chmod +x` the `iso` file - but is that minor convenience really worth having to unpack a relative large download before being able to run it?)
