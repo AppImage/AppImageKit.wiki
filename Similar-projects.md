@@ -55,6 +55,8 @@ https://wiki.gnome.org/Projects/SandboxedApps/Sandbox describes the sandbox. Her
 
 In contrast, AppImages are designed not to need root or suid helpers and have no dependencies beside the base operating system.
 
+As of March 2016, xdg-app does not run on live systems which use tmpfs (like Ubuntu and Fedora Live ISOs). Bummer.
+
 ## Limba
 
 [GitHub](https://github.com/ximion/limba) (Matthias Klumpp)
