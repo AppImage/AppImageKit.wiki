@@ -4,10 +4,10 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **MuseScore** [Releases](https://musescore.org/en/download#AppImage) [Nightlies](https://bintray.com/musescore) [Pull Request](https://github.com/musescore/MuseScore/pull/2362) (thanks shoogle)
  * **StopGo** [32-bit and 64-bit releases](http://makerbox.org.nz/stopgo/) (thanks notklaatu)
  * **OpenShot** [releases and continuous builds](http://www.openshot.org/download/) (thanks jonoomph)
  * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release) (thanks jghali)
- * **MuseScore** [Nightlies](https://bintray.com/musescore) [Pull Request](https://github.com/musescore/MuseScore/pull/2362) (thanks shoogle)
  * **Krita** 3 [pre-alpha](http://files.kde.org/krita/3/linux/) (no KDE needed!) (thanks boud)
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
