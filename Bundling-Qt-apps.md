@@ -18,7 +18,7 @@ wget http://download.qt.io/online/qtsdkrepository/linux_x64/desktop/qt5_55/qt.55
 7z x *_addons.7z > /dev/null
 export PATH=$PWD/cmake-3.2.2-Linux-x86_64/bin/:$PWD/5.5/gcc_64/bin/:$PATH
 
-export LD_LIBRARY_PATH='/home/me/5.5/gcc_64/lib'
+export LD_LIBRARY_PATH=$PWD/5.5/gcc_64/lib
 
 # This is a super cool trick to bundle all libraries that are not part of the build host base system
 apt-get install pax-utils
