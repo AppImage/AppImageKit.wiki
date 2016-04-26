@@ -113,6 +113,10 @@ Like AppImages, upstream application authors can host their apps for download wi
 
 There are 2 sample applications available for download. The applications are not packaged by the upstream application authors.
 
+## Snappy
+
+Canonical show. Not cross-distro. Not interested.
+
 ## Autopackage
 
 (Mike Hearn, Jan Niklas Hasse)
