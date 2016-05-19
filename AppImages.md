@@ -21,6 +21,7 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **ParkitectNexusClient** [Releases](https://github.com/pollend/ParkitectNexusClient/releases) (thanks pollend)
  * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files) (thanks unruhschuh)
  * **TeXstudio** [Releases](https://bintray.com/unruhschuh/AppImages/TeXstudio/view#files) (thanks unruhschuh)
  * **Cantata** [Releases](https://bintray.com/unruhschuh/AppImages/Cantata/view#files) (thanks unruhschuh)
