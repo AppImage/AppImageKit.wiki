@@ -4,6 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * *i-score* [Releases](https://github.com/OSSIA/i-score/releases/) (thanks jcelerier)
  * **QGroundControl** [Releases](https://github.com/mavlink/qgroundcontrol/releases) (thanks dagar)
  * **Simply Fortran** [Releases](http://simplyfortran.com/linux/download/) (unfortunately inside a .tar.gz)
  * **CubicSDR** [Releases](https://github.com/cjcliffe/CubicSDR/releases)
