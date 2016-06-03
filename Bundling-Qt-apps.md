@@ -1,3 +1,8 @@
+# Bundle Travis CI build artefacts as AppImage
+
+See this patch for how existing continuous builds on Travis CI can be turned into AppImages with ease.
+https://github.com/cpvrlab/ImagePlay/pull/93/files?diff=unified
+
 # Use upstream Qt binaries
 
 Download Qt from http://download.qt.io/online/qtsdkrepository - apparently it is built in a distro-agnostic way, which is good. This can be used both for building (e.g., on travis-ci) and for bundling.
