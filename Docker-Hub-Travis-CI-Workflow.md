@@ -67,9 +67,13 @@ Finally, we create a Docker file that explains how to build the image :
     ADD Recipe /Recipe
     RUN bash -ex Recipe
 
+Note : the Dockerfile is split in two scripts, one for the dependencies, and one for the building of your software.
+This is not a necessity. However, this allows Docker to cache the dependencies part, which can be quite long if it implies the rebuilding of big software such as GCC & friends. This way, when fine-tuning the actual Recipe for your software, re-building the image will be faster as it will only re-run the scripts that have changed.
 
 Once done, you can do a test build of the container : 
 
+    $ ls
+    Dockerfile Recipe Recipe.deps
     $ docker build -t my_image .
     $ docker create --name my_container my_image
 
