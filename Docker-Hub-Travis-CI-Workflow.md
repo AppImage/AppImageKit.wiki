@@ -87,13 +87,20 @@ The docker container can then be uploaded to Docker hub :
     $ docker tag my_container  dockerhub_user_name/my_container:latest
     $ docker push dockerhub_user_name/my_container:latest
 
+It can just be re-uploaded again if the image has to change. Due to the limited 40 minutes time of Travis CI open-source instance, it is better to stuff most things in the Docker image in order to leave time for the build and tests.
+
 The built image is uploaded to Docker hub; you will be able to pull it from Travis CI.
 
 ## Travis set-up
 
-Some options are necessary, as of june 2016, to use Docker in Travis: 
+Some options are necessary, as of june 2016, to use Docker in Travis.
+The principle is simple : 
+* Fetch the uploaded docker image
+* Run the appimage recipe
+* Copy the appimage to the travis host in order to upload it.
+* If the deployment condition is met, upload to the provider.
 
-#### .travis.yml beginning
+#### .travis.yml 
 
     sudo: required
     services:
@@ -103,4 +110,12 @@ Some options are necessary, as of june 2016, to use Docker in Travis:
       - docker pull dockerhub_user_name/my_container
       - docker run --name buildvm dockerhub_user_name/my_container /bin/bash Recipe
       - docker cp buildvm:/path/to/created.AppImage created.AppImage 
-I
+
+    deploy:
+      - provider: releases # Uploads to github
+        api_key:
+          secure:  # See Travis CI documentation
+        file: created.AppImage
+        skip_cleanup: true
+        on: # Put here conditions for deployment. 
+          tags: true # This condition will only deploy on tagged commits.
