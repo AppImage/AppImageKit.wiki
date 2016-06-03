@@ -30,10 +30,10 @@ From there, you can update, install more recent packages, etc :
 epel-release is a repository that contains very recent versions of some packages. For instance, it provides Qt 5.6. 
 This is useful for modern development toolchains.
 
+#### Recipe.deps
+
 Write down all the commands used to "populate" the container in a script, this is useful for rebuilding it automatically if more updates come down the pipeline.
 For instance : 
-
-#### Recipe.deps
 
     #!/bin/bash -eux 
 
@@ -43,10 +43,10 @@ For instance :
 
     [ ... git clone AppImage, AppImageKit, etc. ...]
 
+#### Recipe 
+
 Then, write your AppImage recipe and try it on the container (and try to build to to check that everything works !).
 The recipe should clone or pull the repository, build the software, and ends by creating the AppImage : once it is run, there should be a folder with YourSoftware.AppImage somewhere.
-
-#### Recipe 
 
     #!/bin/bash -eux
 
@@ -55,9 +55,9 @@ The recipe should clone or pull the repository, build the software, and ends by 
 
 Examples of recipes : https://github.com/probonopd/AppImages/tree/master/recipes
 
-Finally, we create a Docker file that explains how to build the image : 
-
 #### Dockerfile 
+
+Finally, we create a Docker file that explains how to build the image : 
 
     FROM centos:6
 
