@@ -1,4 +1,4 @@
-# Bundle Travis CI build artefacts as AppImage
+# Bundle Travis CI build artifacts as AppImage
 
 See this patch for how existing continuous builds on Travis CI can be turned into AppImages with ease.
 https://github.com/cpvrlab/ImagePlay/pull/93/files?diff=unified
