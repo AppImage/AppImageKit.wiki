@@ -127,6 +127,8 @@ When producing AppImages for the Subsurface project, I have had very good result
 
 Be sure to check https://github.com/probonopd/AppImages, this is how I build and host my AppImages and the build systems to produce them in the cloud using travis-ci, docker, docker-hub, and bintray. Especially check the recipes for Subsurface and Scribus.
 
+See https://github.com/probonopd/AppImageKit/wiki/Docker-Hub-Travis-CI-Workflow for a description on how to set up a workflow involving your GitHub repository, Docker Hub, and Travis CI for a fully automated continuous build workflow.
+
 You could also consider to link some exotic libraries statically.
 Yes, even debian does that:
 https://lintian.debian.org/tags/embedded-library.html
