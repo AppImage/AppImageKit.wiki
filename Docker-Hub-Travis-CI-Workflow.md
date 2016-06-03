@@ -1,6 +1,8 @@
 This page explains how to build and deploy AppImages from Travis CI, using Docker.
 
-The objective is to have a pipeline that automatically build a binary working on most recent desktop distributions, and upload it to github releases or a provider of your choice.
+The objective is to have a pipeline that : 
+* Automatically builds a binary working on most recent desktop distributions
+* When some conditions on a commit are met, upload it to github releases or a provider of your choice.
 
 This tutorial assumes familiarity with the creation of AppImages.
 
