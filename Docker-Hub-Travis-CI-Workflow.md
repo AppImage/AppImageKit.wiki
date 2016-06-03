@@ -3,11 +3,16 @@ This page explains how to build and deploy AppImages from Travis CI, using Docke
 The objective is to have a pipeline that automatically build a binary working on most recent desktop distributions, and upload it to github releases or a provider of your choice.
 
 This tutorial assumes familiarity with the creation of AppImages.
+
+## Prerequisites
+
 First, multiple things are required : 
 
 - A GitHub repository with a program that you want to embed in an AppImage.
 - A [Travis CI](https://travis-ci.org/) account. Travis is a continuous integration service. It provides virtual machines for open source projects that are triggered on each new commit in the GitHub repository. 
 - A [Docker Hub](https://hub.docker.com/) account. This optionally allows uploading pre-built Docker images, in order to reduce the build time on Travis. It is also useful if no images provide the packages you need (for instance, if you need a really recent version of GCC, Qt or Clang, or a system library with specific build options).
+
+## Creation of a Docker image
 
 The first thing to do is to set-up your AppImage on an old system, for instance CentOS.
 
@@ -28,7 +33,7 @@ This is useful for modern development toolchains.
 Write down all the commands used to "populate" the container in a script, this is useful for rebuilding it automatically if more updates come down the pipeline.
 For instance : 
 
-Recipe.deps :
+### Recipe.deps
 
     #!/bin/bash -eux 
 
@@ -41,7 +46,7 @@ Recipe.deps :
 Then, write your AppImage recipe and try it on the container (and try to build to to check that everything works !).
 The recipe ends by creating the AppImage : once it is run, there should be a folder with YourSoftware.AppImage somewhere.
 
-Recipe : 
+### Recipe 
 
     #!/bin/bash -eux
 
@@ -52,7 +57,7 @@ Examples of recipes : https://github.com/probonopd/AppImages/tree/master/recipes
 
 Finally, we create a Docker file that explains how to build the image : 
 
-Dockerfile : 
+### Dockerfile 
 
     FROM centos:6
 
