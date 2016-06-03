@@ -106,6 +106,7 @@ The principle is simple :
 
 #### .travis.yml 
 
+    dist: trusty
     sudo: required
     services:
       - docker
