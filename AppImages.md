@@ -8,6 +8,7 @@ This section lists AppImages available for download from upstream projects. Upst
  * **QGroundControl** [Releases](https://github.com/mavlink/qgroundcontrol/releases) (thanks dagar)
  * **Simply Fortran** [Releases](http://simplyfortran.com/linux/download/) (unfortunately inside a .tar.gz)
  * **CubicSDR** [Releases](https://github.com/cjcliffe/CubicSDR/releases)
+ * **MrWriter** [Releases](https://github.com/unruhschuh/MrWriter) (thanks unruhschuh)
  * **MuseScore** [Releases](https://musescore.org/en/download#AppImage) [Nightlies](https://bintray.com/musescore) [Pull Request](https://github.com/musescore/MuseScore/pull/2362) (thanks shoogle)
  * **StopGo** [32-bit and 64-bit releases](http://makerbox.org.nz/stopgo/) (thanks notklaatu)
  * **OpenShot** [releases and continuous builds](http://www.openshot.org/download/) (thanks jonoomph)
