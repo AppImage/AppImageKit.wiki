@@ -32,8 +32,8 @@ AppImage instead takes the distributions as a "black box" and provides a way "ar
 
 While technically way more sophisticated than AppImage in several ways, it is the "great support from the distributions" that would be required for this to happen which makes it interesting to see whether this will catch on.
 
-## xdg-app
-[GitHub](https://github.com/alexlarsson/xdg-app) (Alexander Larsson)
+## Flatpak (renamed from "xdg-app")
+[GitHub](https://github.com/flatpak/flatpak) (Alexander Larsson)
 
  > There are two main goals with this project. 1. We want to make it possible for 3rd parties to create and distribute applications that works on multiple distributions. 2. We want to run the applications with as little access as possible to the host. (For example user files or network access)
 
@@ -55,7 +55,7 @@ Downloads the individual parts of the apps (each file separately). While this is
 
 https://wiki.gnome.org/Projects/SandboxedApps/Sandbox describes the sandbox. Here is a quick overview of how this (supposedly) works: Essentially the `xdg-app-helper` is a runtime that needs to be installed on the host system with elevated rights (e.g., suid - isn't this a bad idea?) that sets up a tmpfs for / and bind-mounts stuff into it (although without an overlayfs so far). All of this is done with CLONE_NEWFS ("unshared namespace") so that other processes on the system don't see this, only the app in question.
 
-In contrast, AppImages are designed not to need root or suid helpers and have no dependencies beside the base operating system.
+In contrast, AppImages are designed not to need root or suid helpers and have no dependencies beside the base operating system. But we can run AppImages inside the same sandbox that is also used by Flatpak: https://github.com/probonopd/AppImageKit/tree/master/sandbox
 
 As of March 2016, xdg-app does not run on live systems which use tmpfs (like Ubuntu and Fedora Live ISOs). Bummer.
 
