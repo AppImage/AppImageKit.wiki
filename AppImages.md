@@ -2,7 +2,7 @@ Feel free to add your projects to this list.
 
 ## Upstream AppImages
 
-This section lists AppImages available for download from upstream projects. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
+This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **JetBrains Toolbox App** [Early Access Program](https://confluence.jetbrains.com/display/ToolboxApp/JetBrains+Toolbox+App+-+Early+Access+Program) (thanks kropp)
  * **i-score** [Releases](https://github.com/OSSIA/i-score/releases/) (thanks jcelerier)
