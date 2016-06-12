@@ -33,7 +33,7 @@ This section lists AppImages available for download from 3rd-parties.
 
 ## Example AppImages and recipes
 
-Some examples can be found at https://github.com/probonopd/AppImages/tree/master/recipes and the resulting AppImages can be downloaded [here](https://bintray.com/probono/AppImages).
+The following recipes are meant as examples. They are produced in an automated workflow in the https://github.com/probonopd/AppImages project. Upstream projects are welcome to provide official, upstream-packaged AppImages.
 
  * **appimageassistant** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/appimageassistant/Recipe) | [Download](https://bintray.com/probono/AppImages/)
  * **appimageupdate** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/appimageupdate/Recipe) | [Download](https://bintray.com/probono/AppImages/)
