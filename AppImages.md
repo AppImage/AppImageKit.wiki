@@ -14,7 +14,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **StopGo** [32-bit and 64-bit releases](http://makerbox.org.nz/stopgo/) (thanks notklaatu)
  * **OpenShot** [releases and continuous builds](http://www.openshot.org/download/) (thanks jonoomph)
  * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release) (thanks jghali)
- * **Krita** 3 [pre-alpha](http://files.kde.org/krita/3/linux/) (no KDE needed!) (thanks boud)
+ * **Krita** [Releases](https://krita.org/en/download/krita-desktop/) (no KDE needed!) (thanks boud)
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
