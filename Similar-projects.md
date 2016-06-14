@@ -57,6 +57,8 @@ https://wiki.gnome.org/Projects/SandboxedApps/Sandbox describes the sandbox. Her
 
 In contrast, AppImages are designed not to need root or suid helpers and have no dependencies beside the base operating system. But we can run AppImages inside the same sandbox that is also used by Flatpak: https://github.com/probonopd/AppImageKit/tree/master/sandbox
 
+Also, [Firejail](https://github.com/netblue30/firejail) has native AppImage support.
+
 As of March 2016, xdg-app does not run on live systems which use tmpfs (like Ubuntu and Fedora Live ISOs). Bummer.
 
 ## Limba
