@@ -119,7 +119,7 @@ There are 2 sample applications available for download. The applications are not
 
 ## Snappy
 
-Canonical show. Not cross-distro. Not interested.
+Now claimed by Canonical to be cross-distro, but appears to be mainly a frontend to a central App Store with Canonical as the gatekeeper and ubuntu-core as a required runtime. (Detailed analysis to be written) https://www.happyassassin.net/2016/06/16/on-snappy-and-flatpak-business-as-usual-in-the-canonical-propaganda-department/
 
 ## Autopackage
 
