@@ -119,6 +119,8 @@ There are 2 sample applications available for download. The applications are not
 
 ## Snappy
 
+(Canonical)
+
 Now claimed by Canonical to be cross-distro, but appears to be mainly a frontend to a central App Store with Canonical as the gatekeeper and ubuntu-core as a required runtime. (Detailed analysis to be written) https://www.happyassassin.net/2016/06/16/on-snappy-and-flatpak-business-as-usual-in-the-canonical-propaganda-department/
 
 ## Autopackage
@@ -167,7 +169,7 @@ There is a software catalog of roughly 70 applications packaged using 0install. 
 
  > Nix is a purely functional package manager.
 
-I have no clue what that means. 
+Call me clueless, but I actually have no clue what that means. 
 
 > This means that it treats packages like values in purely functional programming languages such as Haskell 
 
