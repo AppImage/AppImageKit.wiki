@@ -198,3 +198,10 @@ ls /nix/store/ | wc -l
 ```
 
 So in order to install the Atom app I can either download one 76 MB AppImage file, or 1.322 individual packages totaling 883 MB plus a 67 MB runtime. This feels like a distribution on top of a distribution. So probably Nix is a great system to build a distribution, but doesn't seem like a suitable tool to run a 3rd-party app on top of a distribution with minimal fuss.
+
+## References
+
+* https://www.reddit.com/r/linux/comments/4ohvur/nix_vs_snap_vs_flatpak_what_are_the_differences/
+* [Upgrading packaged Ubuntu application unreasonably involves upgrading entire OS](https://bugs.launchpad.net/ubuntu/+bug/578045)
+* [On Snappy and Flatpak: business as usual in the Canonical propaganda department](https://www.happyassassin.net/2016/06/16/on-snappy-and-flatpak-business-as-usual-in-the-canonical-propaganda-department/)
+* http://www.valdyas.org/fading/index.cgi/2016/06/17 and comments on https://www.reddit.com/r/linux/comments/4oihga/appimages_snaps_xdgappswflatpaks/
