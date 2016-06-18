@@ -206,3 +206,4 @@ So in order to install the Atom app I can either download one 76 MB AppImage fil
 * [On Snappy and Flatpak: business as usual in the Canonical propaganda department](https://www.happyassassin.net/2016/06/16/on-snappy-and-flatpak-business-as-usual-in-the-canonical-propaganda-department/)
 * http://www.valdyas.org/fading/index.cgi/2016/06/17 and comments on https://www.reddit.com/r/linux/comments/4oihga/appimages_snaps_xdgappswflatpaks/
 * https://plus.google.com/+DirkHohndel/posts/cFZLu9bEGx2
+* Antithesis: http://kmkeen.com/maintainers-matter/
