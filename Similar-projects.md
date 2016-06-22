@@ -207,3 +207,4 @@ So in order to install the Atom app I can either download one 76 MB AppImage fil
 * http://www.valdyas.org/fading/index.cgi/2016/06/17 and comments on https://www.reddit.com/r/linux/comments/4oihga/appimages_snaps_xdgappswflatpaks/
 * https://plus.google.com/+DirkHohndel/posts/cFZLu9bEGx2
 * Antithesis: http://kmkeen.com/maintainers-matter/
+* https://github.com/probonopd/AppImageKit/files/327061/evolution.pdf Caution: Might be humorous. Or not.
