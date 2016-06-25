@@ -25,6 +25,7 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678)
  * **ParkitectNexusClient** [Releases](https://github.com/pollend/ParkitectNexusClient/releases) (thanks pollend)
  * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files) (thanks unruhschuh)
  * **TeXstudio** [Releases](https://bintray.com/unruhschuh/AppImages/TeXstudio/view#files) (thanks unruhschuh)
