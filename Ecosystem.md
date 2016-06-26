@@ -48,4 +48,4 @@ For comparison, [Docker Hub](https://hub.docker.com/) also acts as a build farm 
 
 ## Embeddable updater library
 
-Not everyone will use software centers provided by the distribution. Hence, it would be beneficial to have a library like https://sparkle-project.org/ that application authors could include in their application, which would perform binary delta updates on using zsync-based binary deltas (could be a simple GUI frontend to the existing [AppImageUpdate](https://github.com/probonopd/AppImageKit/tree/master/AppImageUpdate.AppDir) backend).
+Not everyone will use software centers provided by the distribution. Hence, it would be beneficial to have a library like https://sparkle-project.org/ that application authors could include in their application, which would perform binary delta updates on using zsync-based binary deltas (could be a simple GUI frontend to the existing [AppImageUpdate](https://github.com/probonopd/AppImageKit/tree/master/AppImageUpdate.AppDir) backend). Variants could be provided e.g., for GTK+, GNOME, Qt, and KDE applications.
