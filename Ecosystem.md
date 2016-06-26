@@ -1,6 +1,10 @@
 # Building the AppImage ecosystem
 
-AppImage itself is a simple format for bundling application binaries. It is basically a self-mounting ISO file that contains an application and everything it needs to run which cannot be expected to be part of the target system(s). See the work-in-progress [AppImageSpec](https://github.com/AppImage/AppImageSpec).
+AppImage itself is a simple format for bundling application binaries.
+
+In contrast to other bundling systems, it is designed to enable upstream application authors to be in full control over the entire end-user software deployment experience.
+
+It is basically a self-mounting ISO file that contains an application and everything it needs to run which cannot be expected to be part of the target system(s). See the work-in-progress [AppImageSpec](https://github.com/AppImage/AppImageSpec).
 
 So now we have a practical solution for upstream projects to provide binaries for Linux, but the user still has to:
 
