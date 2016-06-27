@@ -26,6 +26,7 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **RetroArch** [Experimental](http://libretro.com/forums/showthread.php?t=6005&s=4618903d52d06ca1267cfdf6d0f5a243) (thanks  -sk1re-)
  * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678)
  * **ParkitectNexusClient** [Releases](https://github.com/pollend/ParkitectNexusClient/releases) (thanks pollend)
  * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files) (thanks unruhschuh)
