@@ -4,7 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Drawpile** [Issue](https://github.com/callaa/Drawpile/issues/338) (thanks callaa)
+ * **Drawpile** [Releases](http://drawpile.net/download/) (thanks callaa)
  * **wxPHP** [AppImage](https://wxphp.org/news/wxphp-appimage) (thanks jgmdev)
  * **Wild Media Server** [Trial](http://www.wildmediaserver.com/download.php) of commercial Windows application running in WINE inside the AppImage
  * **JetBrains Toolbox App** [Early Access Program](https://confluence.jetbrains.com/display/ToolboxApp/JetBrains+Toolbox+App+-+Early+Access+Program) (thanks kropp)
