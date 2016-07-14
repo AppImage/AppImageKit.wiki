@@ -4,6 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **ImagePlay** [Releases](http://imageplay.io/#download) (thanks schmk2)
  * **Drawpile** [Releases](http://drawpile.net/download/) (thanks callaa)
  * **wxPHP** [AppImage](https://wxphp.org/news/wxphp-appimage) (thanks jgmdev)
  * **Wild Media Server** [Trial](http://www.wildmediaserver.com/download.php) of commercial Windows application running in WINE inside the AppImage
