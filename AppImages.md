@@ -4,6 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **PupaFM** [Releases](https://github.com/xwartz/PupaFM/releases/) (thanks xwartz)
  * **KDevelop** [5.0 Beta 2 Release](https://www.kdevelop.org/news/kdevelop-50-beta2-release) (thanks Sven Brauch)
  * **Molotov** [Releases](http://www.molotov.tv/download) (unfortunately inside .tar.gz2)
  * **ImagePlay** [Releases](http://imageplay.io/#download) (thanks schmk2)
