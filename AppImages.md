@@ -4,6 +4,8 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **BCE BOS Client** (Chinese) [Releases](https://github.com/mudio/bos/releases) (thanks mudio)
+ * **Rambox** [Releases](https://github.com/saenzramiro/rambox/releases) (thanks saenzramiro)
  * **IRCCloud Desktop** [Releases](https://github.com/irccloud/irccloud-desktop/releases) (thanks jwheare)
  * **Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
  * **HyperTerm** [Releases](https://github.com/zeit/hyperterm/releases) (thanks zeit)
