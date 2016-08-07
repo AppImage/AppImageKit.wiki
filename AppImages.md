@@ -4,7 +4,8 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * ** Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
+ * **IRCCloud Desktop** [Releases](https://github.com/irccloud/irccloud-desktop/releases) (thanks jwheare)
+ * **Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
  * **HyperTerm** [Releases](https://github.com/zeit/hyperterm/releases) (thanks zeit)
  * **PupaFM** [Releases](https://github.com/xwartz/PupaFM/releases/) (thanks xwartz)
  * **KDevelop** [5.0 Beta 2 Release](https://www.kdevelop.org/news/kdevelop-50-beta2-release) (thanks Sven Brauch)
