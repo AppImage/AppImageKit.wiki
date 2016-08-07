@@ -4,6 +4,8 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **IOTA Wallet** [Releases](https://github.com/iotaledger/iota-gui-beta/releases) (thanks atypicalprogrammer)
+ * **danmaQ** (Chinese) [Beta](https://github.com/bigeagle/danmaQ/releases) (thanks bigeagle )
  * **IIT Madras Network Auth** [Releases](https://github.com/shahidhk/iitm-network-auth-app/releases) (thanks shahidhk)
  * **BCE BOS Client** (Chinese) [Releases](https://github.com/mudio/bos/releases) (thanks mudio)
  * **Rambox** [Releases](https://github.com/saenzramiro/rambox/releases) (thanks saenzramiro)
