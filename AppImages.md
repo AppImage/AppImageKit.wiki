@@ -4,7 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Dolphin** [Unofficial builds](https://forums.dolphin-emu.org/Thread-dolphin-as-appimage-on-linux) and [Weeklies](https://drive.google.com/drive/u/0/folders/0B-tFnZC4LvDuXzBuM0Q2V2hSdTA) (thanks Florian Reisenhofer)
+ * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678) (thanks Carmelo_DrRaw)
  * **IOTA Wallet** [Releases](https://github.com/iotaledger/iota-gui-beta/releases) (thanks atypicalprogrammer)
  * **danmaQ** (Chinese) [Beta](https://github.com/bigeagle/danmaQ/releases) (thanks bigeagle )
  * **IIT Madras Network Auth** [Releases](https://github.com/shahidhk/iitm-network-auth-app/releases) (thanks shahidhk)
@@ -41,8 +41,9 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **GIMP** [Experimental](https://discuss.pixls.us/t/gimp-2-9-5-appimage-ready-for-testing/1959/27) (thanks Carmelo_DrRaw) ([Recipe](https://gist.github.com/aferrero2707/2da99aae425eca8c8afb61b3fb5532f9))
+ * **Dolphin** [Unofficial builds](https://forums.dolphin-emu.org/Thread-dolphin-as-appimage-on-linux) and [Weeklies](https://drive.google.com/drive/u/0/folders/0B-tFnZC4LvDuXzBuM0Q2V2hSdTA) (thanks Florian Reisenhofer)
  * **RetroArch** [Experimental](http://libretro.com/forums/showthread.php?t=6005&s=4618903d52d06ca1267cfdf6d0f5a243) (thanks  -sk1re-)
- * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678)
  * **ParkitectNexusClient** [Releases](https://github.com/pollend/ParkitectNexusClient/releases) (thanks pollend)
  * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files) (thanks unruhschuh)
  * **TeXstudio** [Releases](https://bintray.com/unruhschuh/AppImages/TeXstudio/view#files) (thanks unruhschuh)
