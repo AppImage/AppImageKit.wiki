@@ -4,6 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Etcher** [32/64bit Releases](http://www.etcher.io/) and [script](https://github.com/resin-io/etcher/blob/master/scripts/build/linux.sh)
  * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678) (thanks Carmelo_DrRaw)
  * **IOTA Wallet** [Releases](https://github.com/iotaledger/iota-gui-beta/releases) (thanks atypicalprogrammer)
  * **danmaQ** (Chinese) [Beta](https://github.com/bigeagle/danmaQ/releases) (thanks bigeagle )
@@ -69,7 +70,6 @@ The following recipes are meant as examples. They are produced in an automated w
  * **darktable** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/darktable/Recipe) | [Download](https://bintray.com/probono/AppImages/)
  * **docfetcher** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/docfetcher/Recipe) | [Download](https://bintray.com/probono/AppImages/)
  * **engauge-digitizer** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/engauge-digitizer/Recipe) | [Download](https://bintray.com/probono/AppImages/)
- * **etcher** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/etcher/Recipe) | [Download](https://bintray.com/probono/AppImages/)
  * **fbreader** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/fbreader/Recipe) | [Download](https://bintray.com/probono/AppImages/)
  * **firefox-dev** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/firefox-dev/Recipe) | [Download](https://bintray.com/probono/AppImages/)
  * **firefox** [Recipe](https://github.com/probonopd/AppImages/blob/master/recipes/firefox/Recipe) | [Download](https://bintray.com/probono/AppImages/)
