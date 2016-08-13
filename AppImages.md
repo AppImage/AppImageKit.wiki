@@ -4,7 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **avidemux** [nightlies](http://www.avidemux.org/nightly/appImage/)
+ * **avidemux** [nightlies](http://www.avidemux.org/nightly/appImage/) (thanks mean00)
  * **Etcher** [32/64bit Releases](http://www.etcher.io/) and [script](https://github.com/resin-io/etcher/blob/master/scripts/build/linux.sh)
  * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678) (thanks Carmelo_DrRaw)
  * **IOTA Wallet** [Releases](https://github.com/iotaledger/iota-gui-beta/releases) (thanks atypicalprogrammer)
