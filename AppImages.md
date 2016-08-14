@@ -4,7 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Strata** [Continuous Travis builds](https://github.com/arkottke/strata/blob/master/scripts/appimage.sh)
+ * **Strata** [Continuous Travis builds](https://travis-ci.org/arkottke/strata) | [script that bundles the Travis CI output as an AppImage](https://github.com/arkottke/strata/blob/master/scripts/appimage.sh)
  * **avidemux** [nightlies](http://www.avidemux.org/nightly/appImage/) (thanks mean00)
  * **Etcher** [32/64bit Releases](http://www.etcher.io/) and [script](https://github.com/resin-io/etcher/blob/master/scripts/build/linux.sh)
  * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678) (thanks Carmelo_DrRaw)
