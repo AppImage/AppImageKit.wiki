@@ -4,6 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Peruse** KDE comic book viewer (KDE *not* needed to run!) [Releases](https://peruse.kde.org/) (thanks leinir)
  * **Strata** [Continuous Travis builds](https://travis-ci.org/arkottke/strata) | [script that bundles the Travis CI output as an AppImage](https://github.com/arkottke/strata/blob/master/scripts/appimage.sh)
  * **avidemux** [nightlies](http://www.avidemux.org/nightly/appImage/) (thanks mean00)
  * **Etcher** [32/64bit Releases](http://www.etcher.io/) and [script](https://github.com/resin-io/etcher/blob/master/scripts/build/linux.sh)
