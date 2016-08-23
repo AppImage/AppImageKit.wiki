@@ -1,1 +1,1 @@
-Please see [https://discuss.pixls.us/t/gimp-2-9-5-appimage-ready-for-testing/1959](https://discuss.pixls.us/t/gimp-2-9-5-appimage-ready-for-testing/1959)
+Please see the [Recipe](https://gist.github.com/aferrero2707/2da99aae425eca8c8afb61b3fb5532f9) and [discussion](https://discuss.pixls.us/t/gimp-2-9-5-appimage-ready-for-testing/1959)
