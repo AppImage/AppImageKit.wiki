@@ -90,7 +90,7 @@ Try it :
 
 The docker container can then be uploaded to Docker hub : 
 
-    $ docker tag my_container  dockerhub_user_name/my_container:latest
+    $ docker tag my_image dockerhub_user_name/my_container:latest
     $ docker push dockerhub_user_name/my_container:latest
 
 It can just be re-uploaded again if the image has to change. Due to the limited 40 minutes time of Travis CI open-source instance, it is better to stuff most things in the Docker image in order to leave time for the build and tests.
