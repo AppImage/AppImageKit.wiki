@@ -4,7 +4,7 @@ Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Insomnia** [Releases](https://insomnia.rest/download/)
+ * **Insomnia** [Releases](https://insomnia.rest/download/) (thanks gschier)
  * **nbb** [Releases](https://files.kuudere.moe/nbb/linux/) (thanks pikdum)
  * **sys-journald** [Test](http://test.webstratege.fr/sys-journald-0.1.1-1-x86_64.AppImage) (thanks papajoker)
  * **Peruse** KDE comic book viewer (KDE **not** needed to run!) [Releases](https://peruse.kde.org/) (thanks leinir)
