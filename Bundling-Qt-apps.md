@@ -1,13 +1,23 @@
-# Bundle Travis CI build artifacts as AppImage
+# linuxdeployqt
+
+The Linux Deployment Tool for Qt, [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/), takes an application as input and makes it self-contained by copying in the Qt libraries and plugins that the application uses into a bundle. This can optionally be put into an [AppImage](http://appimage.org/).
+
+The rest of this page may be outdated.
+
+# Other (legacy information)
+
+This section of this page may be outdated.
+
+### Bundle Travis CI build artifacts as AppImage
 
 See this patch for how existing continuous builds on Travis CI can be turned into AppImages with ease.
 https://github.com/cpvrlab/ImagePlay/pull/93/files?diff=unified
 
-# qt.conf
+### qt.conf
 
 Using qt.conf you can change the paths Qt uses, e.g., for loading its plugins. http://doc.qt.io/qt-5/qt-conf.html
 
-# Use upstream Qt binaries
+### Use upstream Qt binaries
 
 Download Qt from http://download.qt.io/online/qtsdkrepository - apparently it is built in a distro-agnostic way, which is good. This can be used both for building (e.g., on travis-ci) and for bundling.
 
@@ -43,7 +53,8 @@ lddtree 5.5/gcc_64/bin/designer | grep "=>" | awk '{print $3}' | grep -ve "^/lib
 # This sometimes returns more dependencies than lddtree
 ldd-recursive -uniq 5.5/gcc_64/bin/designer | grep -ve "^/lib"
 ```
-## Direct Qt binary download links
+
+### Direct Qt binary download links
 
 ```
 ############################################################################################################
