@@ -21,7 +21,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
  * **HyperTerm** [Releases](https://github.com/zeit/hyperterm/releases) (thanks zeit)
  * **PupaFM** [Releases](https://github.com/xwartz/PupaFM/releases/) (thanks xwartz)
- * **KDevelop** [5.0 Beta 2 Release](https://www.kdevelop.org/news/kdevelop-50-beta2-release) (thanks Sven Brauch)
+ * **KDevelop** [5.0](https://www.kdevelop.org/download) (thanks Sven Brauch)
  * **Molotov** [Releases](http://www.molotov.tv/download) (unfortunately inside .tar.gz2)
  * **ImagePlay** [Releases](http://imageplay.io/#download) (thanks schmk2)
  * **Drawpile** [Releases](http://drawpile.net/download/) (thanks callaa)
