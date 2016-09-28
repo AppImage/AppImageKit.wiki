@@ -4,7 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Adonthell Waste's Edge** [Releases](http://adonthell.nongnu.org/download/)
+ * **Adonthell Waste's Edge** [Releases](http://adonthell.nongnu.org/download/) (thanks ksterker)
  * **Teleprompter** [Releases](https://github.com/imaginaryfilms/Teleprompter-Electron/releases) (thanks javiercordero)
  * **nfeh** [Releases](https://github.com/fa7ad/nfeh/releases) (thanks fa7ad)
  * **OpenToonz** [Releases](https://gumroad.com/l/opentoonz-linux#)
