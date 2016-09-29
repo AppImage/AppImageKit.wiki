@@ -45,6 +45,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
+ * **Ipe** [Releases](https://bintray.com/otfried/generic/ipe)
 
 We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
 
@@ -57,7 +58,6 @@ This section lists AppImages available for download from 3rd-parties.
  * **Dolphin** [Unofficial builds](https://forums.dolphin-emu.org/Thread-dolphin-as-appimage-on-linux) and [Weeklies](https://drive.google.com/drive/u/0/folders/0B-tFnZC4LvDuXzBuM0Q2V2hSdTA) (thanks Florian Reisenhofer)
  * **RetroArch** [Experimental](http://libretro.com/forums/showthread.php?t=6005&s=4618903d52d06ca1267cfdf6d0f5a243) (thanks  -sk1re-)
  * **ParkitectNexusClient** [Releases](https://github.com/pollend/ParkitectNexusClient/releases) (thanks pollend)
- * **Ipe** [Releases](https://bintray.com/unruhschuh/AppImages/Ipe/view#files) (thanks unruhschuh)
  * **TeXstudio** [Releases](https://bintray.com/unruhschuh/AppImages/TeXstudio/view#files) (thanks unruhschuh)
  * **Cantata** [Releases](https://bintray.com/unruhschuh/AppImages/Cantata/view#files) (thanks unruhschuh)
  * **MrWriter** [pre-alpha](https://github.com/unruhschuh/MrWriter/releases) (thanks unruhschuh)
