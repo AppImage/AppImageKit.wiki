@@ -54,6 +54,7 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **OpenToonz** [Releases by Morevna Project](https://gumroad.com/l/opentoonz-linux#)
  * **KTechLab** [Unofficial build](https://github.com/megastallman/ktechlab-0.3.7-appimage) (thanks megastallman)
  * **GIMP** [Experimental](https://discuss.pixls.us/t/gimp-2-9-5-appimage-ready-for-testing/1959/27) (thanks Carmelo_DrRaw) ([Recipe](https://gist.github.com/aferrero2707/2da99aae425eca8c8afb61b3fb5532f9))
  * **Dolphin** [Unofficial builds](https://forums.dolphin-emu.org/Thread-dolphin-as-appimage-on-linux) and [Weeklies](https://drive.google.com/drive/u/0/folders/0B-tFnZC4LvDuXzBuM0Q2V2hSdTA) (thanks Florian Reisenhofer)
