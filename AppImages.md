@@ -24,7 +24,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Rambox** [Releases](https://github.com/saenzramiro/rambox/releases) (thanks saenzramiro)
  * **IRCCloud Desktop** [Releases](https://github.com/irccloud/irccloud-desktop/releases) (thanks jwheare)
  * **Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
- * **HyperTerm** [Releases](https://github.com/zeit/hyperterm/releases) (thanks zeit)
+ * **Hyper** [Releases](https://github.com/zeit/hyper/releases) (thanks zeit)
  * **PupaFM** [Releases](https://github.com/xwartz/PupaFM/releases/) (thanks xwartz)
  * **KDevelop** [5.0](https://www.kdevelop.org/download) (thanks Sven Brauch)
  * **Molotov** [Releases](http://www.molotov.tv/download) (unfortunately inside .tar.gz2)
