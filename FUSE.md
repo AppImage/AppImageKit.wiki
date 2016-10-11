@@ -28,3 +28,5 @@ To mount the AppImage and run the application, simply run
 sudo mount -o loop Some.AppImage /mnt
 /mnt/AppRun
 ```
+
+If that does not work, you might have an experimental [type 2 AppImage](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#type-2-image-format). These require you to pass `-o offset=...` to the `mount` command. Run the AppImage with `--appimage-offset` to find out the correct number for the offset.
