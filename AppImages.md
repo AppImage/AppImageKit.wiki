@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Donut** [Releases](https://github.com/harshjv/donut/releases) (thanks harshjv)
  * **amphetype2** [Releases](https://github.com/coryo/amphetype2/releases) (thanks coryo)
  * **Popcorn Time** [Releases](https://github.com/amilajack/popcorn-time-desktop/releases) (thanks amilajack)
  * **CuteReport** [Demos and Releases](https://cute-report.com/en/download)
