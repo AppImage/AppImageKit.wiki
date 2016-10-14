@@ -3,7 +3,9 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 ## Upstream AppImages
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
-
+ * **james** [Upcoming Releases](https://github.com/james-proxy/james/blob/431854348181b11132631a0b62e0eb8a1a8ea907/CHANGELOG.md) (thanks tomitm)
+ * **electron-simple-updater** [Releases](https://github.com/megahertz/electron-simple-updater/releases) (thanks megahertz)
+ * **sylk-webrtc** [Releases](http://sylkserver.com/download/) https://github.com/AGProjects/sylk-webrtc (thanks saghul)
  * **Donut** [Releases](https://github.com/harshjv/donut/releases) (thanks harshjv)
  * **amphetype2** [Releases](https://github.com/coryo/amphetype2/releases) (thanks coryo)
  * **Popcorn Time** [Releases](https://github.com/amilajack/popcorn-time-desktop/releases) (thanks amilajack)
