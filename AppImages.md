@@ -3,6 +3,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 ## Upstream AppImages
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
+ * **exponentjs xde**[Releases](https://github.com/exponentjs/xde/releases/tag) (thanks jesseruder)
  * **COOL** game [Releases on twitch.io](https://yousry.itch.io/cool) (thanks yousry)
  * **james** [Upcoming Releases](https://github.com/james-proxy/james/blob/431854348181b11132631a0b62e0eb8a1a8ea907/CHANGELOG.md) (thanks tomitm)
  * **electron-simple-updater** [Releases](https://github.com/megahertz/electron-simple-updater/releases) (thanks megahertz)
