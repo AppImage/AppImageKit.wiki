@@ -4,6 +4,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Kdenlive** [Alpha](https://kdenlive.org/2016/10/kdenlive-packages-available-for-testing/) (thanks j-b-m)
+ * **Ultimaker Cura** [Experimental](https://github.com/Ultimaker/Cura/issues/718#issuecomment-255679536) (thanks awhiemstra)
  * **Accessimap** [Releases](https://github.com/makinacorpus/accessimap-lecteur-der) (thanks makinacorpus)
  * **Exponent Development Environment** [Releases](https://github.com/exponentjs/xde/releases/) (thanks jesseruder)
  * **COOL** game [Releases on twitch.io](https://yousry.itch.io/cool) (thanks yousry)
