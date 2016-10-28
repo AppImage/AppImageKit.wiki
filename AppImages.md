@@ -67,6 +67,7 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **Godot Game Engine and Server** [Unofficial AppImages](https://www.reddit.com/r/godot/comments/59pzxb/unofficial_appimages_of_the_latest_godot_editor/)
  * **OpenToonz** [Releases by Morevna Project](https://gumroad.com/l/opentoonz-linux#)
  * **KTechLab** [Unofficial build](https://github.com/megastallman/ktechlab-0.3.7-appimage) (thanks megastallman)
  * **GIMP** [Experimental](https://discuss.pixls.us/t/gimp-2-9-5-appimage-ready-for-testing/1959/27) (thanks Carmelo_DrRaw) ([Recipe](https://gist.github.com/aferrero2707/2da99aae425eca8c8afb61b3fb5532f9))
