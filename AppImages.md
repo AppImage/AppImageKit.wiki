@@ -68,6 +68,8 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **NetBeans IDE** [Unofficial AppImages](https://github.com/fusion809/AppImages/releases) (thanks fusion809)
+ * **Eclipse IDE** [Unofficial AppImages](https://github.com/fusion809/AppImages/releases) (thanks fusion809)
  * **Godot Game Engine and Server** [Unofficial AppImages](https://www.reddit.com/r/godot/comments/59pzxb/unofficial_appimages_of_the_latest_godot_editor/)
  * **OpenToonz** [Releases by Morevna Project](https://gumroad.com/l/opentoonz-linux#)
  * **KTechLab** [Unofficial build](https://github.com/megastallman/ktechlab-0.3.7-appimage) (thanks megastallman)
