@@ -31,7 +31,7 @@ There are different ways to generate an AppImage of your application:
 
 ### How do I get support in bundling my app as an AppImage?
 
-We try to help upstream application authors as good as we can, please open an issue in this project. If you are not an upstream application author, then please contact the upstream application author(s) first before you open an issue.
+We try to help upstream application authors as good as we can, please open an issue in this project. If you are not an upstream application author, then please contact the upstream application author(s) first before you open an issue here.
 
 ## For AppImage developers
 
