@@ -26,3 +26,21 @@ fi
 ```
 
 Why such things are needed is completely beyond me. Have they never heard of `$PATH` and `/usr/lib`?
+
+__What are we supposed to do with this when putting together an AppImange?__
+
+```
+cat ./usr/share/cli-common/packages.d/liblog4net1.2-cil.installcligac
+/usr/lib/cli/log4net-1.2/log4net.dll
+```
+
+Hence we seemingly need to do something along the lines of
+```
+cat ./usr/share/cli-common/packages.d/*.installcligac > DLLS
+sed -i -e 's|/usr|./usr|g' DLLS
+DLLS=$(cat DLLS)
+cp $DLLS usr/lib/
+rm DLLS
+```
+
+Please edit this page if you know more.
