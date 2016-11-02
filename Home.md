@@ -19,11 +19,11 @@ Please visit http://discourse.appimage.org/. You can log in using your existing 
 
 ## For application developers
 
-### Why should I bundle my application as an AppImage?
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Why should I bundle my application as an AppImage?
 
 By bundling your application as an AppImage, you can provide an official download for Linux like you would do for Windows and macOS where you as the application author can control the end-to-end user experience with no intermediaries between you as the author and your end user. With just one AppImage you can reach users of most Linux distributions. You can provide new download links as often as you like, e.g., for each continuous build.
 
-### How do I bundle my application as an AppImage?
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How do I bundle my application as an AppImage?
 
 There are different ways to generate an AppImage of your application:
 
@@ -33,10 +33,12 @@ There are different ways to generate an AppImage of your application:
 4. **Use electron-builder**. This option might be the easiest if you have an Electron-based application. In this case, you define AppImage as a target for Linux (default in the latest version of electron-builder) and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=electron-builder+linux+target+appimage&type=Code&ref=searchresults) **OR**
 5. **Write your own**. Start out with [Creating AppImages](https://github.com/probonopd/AppImageKit/wiki/Creating-AppImages), then check the examples on bundling certain applications or type of applications as AppImages from the right-hand side **"Pages"** menu.
 
-### How do I get support in bundling my app as an AppImage?
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How do I get support in bundling my app as an AppImage?
 
 We try to help upstream application authors as good as we can, please open an issue in this project. If you are not an upstream application author, then please contact the upstream application author(s) first before you open an issue here.
 
 ## For AppImage developers
 
-Curious about AppImage development? Want to contribute? See our list of issues and get in touch with us in #AppImage on irc.freenode.net
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How can I contribute?
+
+Curious about AppImage development? Want to contribute? We welcome pull requests addressing any of the open issues and/or other bugfixes and/or feature additions. In the case of complex feature additions, it is best to contact us first, before you spend much time. See our list of issues and get in touch with us in #AppImage on irc.freenode.net.
