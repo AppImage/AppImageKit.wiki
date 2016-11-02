@@ -13,6 +13,10 @@ An AppImage is a downloadable file for Linux that contains an application and ev
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Where can I download AppImages?
 See the "repository" of [upstream-generated AppImages](https://github.com/probonopd/AppImageKit/wiki/AppImages). If there is no AppImage of your favorite application available, please request it from the author(s) of the application e.g., as a feature request in the issue tracker of the application.
 
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Where do I get support?
+
+Please visit http://discourse.appimage.org/. You can log in using your existing Google or GitHub account, no sign-up needed.
+
 ## For application developers
 
 ### Why should I bundle my application as an AppImage?
