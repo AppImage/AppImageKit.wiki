@@ -23,6 +23,15 @@ Please visit http://discourse.appimage.org/. You can log in using your existing 
 
 By bundling your application as an AppImage, you can provide an official download for Linux like you would do for Windows and macOS where you as the application author can control the end-to-end user experience with no intermediaries between you as the author and your end user. With just one AppImage you can reach users of most Linux distributions. You can provide new download links as often as you like, e.g., for each continuous build.
 
+Also, doing an AppImage has these advantages:
+- Just one format for all major distributions
+- Works out of the box, no installation of runtimes needed
+- No root needed
+- One app = one file = super simple for users
+- Optional(!) desktop integration with `appimaged`
+- Binary delta updates, e.g., for continuous builds (only download the binary diff) using AppImageUpdate
+- Can GPG2-sign your AppImages (inside the file)
+
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How do I bundle my application as an AppImage?
 
 There are different ways to generate an AppImage of your application:
