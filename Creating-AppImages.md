@@ -48,6 +48,8 @@ export APP=gnubik && ./apt-appdir/apt-appdir $APP && ./AppImageAssistant.AppDir/
 
 This is similar to running apt-get install gnubik; however, instead of installing the app to your system it creates an AppImage of your app. Note that the AppImage contains gnubik.desktop and AppRun.
 
+__Note:__ This section is outdated, `apt-appdir` is deprecated and has been replaced by `.yml` files.
+
 __Note:__ `apt-appdir` automatically fetches dependencies that are not part of your current operating system installation. This is possibly not enough to satisfy all dependencies that are not part of all the distributions that you are targeting. Hence, you might have to copy some additional dependencies into your AppDir manually, until it runs on all the distributions that you are targeting.
 
 __Note:__ `apt-appdir` automatically patches the binaries in your AppImage so that the absolute path `/usr` is replaced with the relative path `././` (which simply means "here"), effectively making the binaries relocateable. While this is sufficient for most C/C++ apps, it might not be sufficient for apps using some higher-level frameworks such as Perl, Python, C#, etc. In this case, you have to adjust your app manually until it runs from any location ("relocateable").
@@ -57,6 +59,8 @@ Double-click AppRun. The `gnubik` app should run. The `gnubik.desktop` file tell
 __Note:__ If your app does not run when you double-click the `AppRun` file, then you need to fix this first before you can progress to making an AppImage out of the AppDir. The strace command can be helpful in determining files that cannot be found by the app (e.g., `strace -eopen -f ./AppRun 2>&1 | grep ENOENT` gives you all the files that are tried to be opened but not found).
 
 ### Using AppImageAssistant to convert an AppDir into an AppImage
+
+__Note:__ This section is outdated, `AppImageAssistant` is deprecated and will be replaced by `appimagetool.`
 
 Run __AppImageAssistant__ and select the `gnubik.AppDir/` that you just created. AppImageAssistant will guide you through the process of creating the AppImage. In the process, it checks whether your `gnubik.desktop` file has all the necessary information, whether the icon is available, and whether the executable specified in the `gnubik.desktop` file can be found in the `gnubik.AppDir/usr/bin` directory.
 
