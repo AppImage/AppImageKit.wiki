@@ -10,6 +10,10 @@ An AppImage is a downloadable file for Linux that contains an application and ev
 
 [Make it executable](http://discourse.appimage.org/t/how-to-make-an-appimage-executable/80) and double-click it.
 
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How can I integrate AppImages with the system?
+
+Using the optional `appimaged` daemon, you can easily integrate AppImages with the system. The daemon puts AppImages into the menus, registers MIME types, icons, all on the fly. You can download it from this repository. But it is entirely optional.
+
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Where can I download AppImages?
 See the "repository" of [upstream-generated AppImages](https://github.com/probonopd/AppImageKit/wiki/AppImages). 
 
