@@ -1,24 +1,3 @@
-## Building AppImageKit
-
-Use an old system for building (at least 2-3 years old) to ensure the binaries run on older systems too. (Or use LibcWrapGenerator to ensure the build products run on older glibc versions; but to get started it might be the easiest to use a not too recent build system.)
-
-```
-sudo apt-get update ; sudo apt-get -y install libfuse-dev libglib2.0-dev cmake git libc6-dev binutils realpath fuse squashfs-tools # debian, Ubuntu
-yum install git cmake binutils fuse glibc-devel glib2-devel fuse-devel gcc zlib-devel libpng12 squashfs-tools # Fedora, RHEL, CentOS
-git clone https://github.com/probonopd/AppImageKit.git
-cd AppImageKit
-cmake .
-make
-```
-
-Once you have built AppImageKit, try making an AppImage, e.g., of Leafpad. The following has been tested on Ubuntu:
-
-```
-export APP=leafpad && ./apt-appdir/apt-appdir $APP && ./AppImageAssistant.AppDir/package $APP.AppDir $APP.AppImage && ./$APP.AppImage
-```
-
-(This is just a proof-of-concept, in reality you should use a proper "recipe" script or AppDirAssistant to create proper AppDirs in order to ensure binary compatibility of your AppImages. See the [Wiki](https://github.com/probonopd/AppImageKit/wiki) for details and for examples on how to bundle real-world software such as LibreOffice, Google Chrome, and others as AppImages.)
-
 ## Creating AppImages
 
 The general workflow for creating an AppImage involves the following steps:
@@ -30,55 +9,9 @@ The general workflow for creating an AppImage involves the following steps:
 
 While it would theoretically be possible to do all these steps by hand, AppImageKit contains tools that greatly simplify the tasks.
 
-### Using apt-appdir
-
-Most of the time, the software you would like to package as an AppImage has already been packaged for one of the commonly used distributions. At the time of this writing, most software was available for Ubuntu (including software in personal package archives, PPAs) and other repositories. If your app is already available there (and chances are), then it is especially straightforward to create an AppImage using the tools contained in the AppImageKit.
-
-Run the version of Ubuntu that you are targeting, or an older version. Do not run a newer version of Ubuntu than the one you are targeting, or your AppImage will likely not run on the targeted version. It is recommended to run from the official Ubuntu Live CD (or Live USB) system, since this is guaranteed to be in a known default state.
-
-If your software is available in a PPA or other third-party repository, add the repository to the system (by editing `/etc/apt/sources.list` or by using add-apt-repository).
-
-Run `sudo apt-get update` to refresh the package information.
-
-Run `apt-appdir`. For example, if you would like to create an AppImage of gnubik, run 
-
-```
-export APP=gnubik && ./apt-appdir/apt-appdir $APP && ./AppImageAssistant.AppDir/package $APP.AppDir $APP.AppImage && ./$APP.AppImage
-```
-
-This is similar to running apt-get install gnubik; however, instead of installing the app to your system it creates an AppImage of your app. Note that the AppImage contains gnubik.desktop and AppRun.
-
-__Note:__ This section is outdated, `apt-appdir` is deprecated and has been replaced by `.yml` files.
-
-__Note:__ `apt-appdir` automatically fetches dependencies that are not part of your current operating system installation. This is possibly not enough to satisfy all dependencies that are not part of all the distributions that you are targeting. Hence, you might have to copy some additional dependencies into your AppDir manually, until it runs on all the distributions that you are targeting.
-
-__Note:__ `apt-appdir` automatically patches the binaries in your AppImage so that the absolute path `/usr` is replaced with the relative path `././` (which simply means "here"), effectively making the binaries relocateable. While this is sufficient for most C/C++ apps, it might not be sufficient for apps using some higher-level frameworks such as Perl, Python, C#, etc. In this case, you have to adjust your app manually until it runs from any location ("relocateable").
-
-Double-click AppRun. The `gnubik` app should run. The `gnubik.desktop` file tells `AppRun` which executable should be executed. You could also try coping your `AppDir` to the other systems targeted, like Fedora and openSUSE, and check whether your app runs there as well. However, this step will be done (with great simplification) later on.
-
-__Note:__ If your app does not run when you double-click the `AppRun` file, then you need to fix this first before you can progress to making an AppImage out of the AppDir. The strace command can be helpful in determining files that cannot be found by the app (e.g., `strace -eopen -f ./AppRun 2>&1 | grep ENOENT` gives you all the files that are tried to be opened but not found).
-
-### Using AppImageAssistant to convert an AppDir into an AppImage
-
-__Note:__ This section is outdated, `AppImageAssistant` is deprecated and will be replaced by `appimagetool.`
-
-Run __AppImageAssistant__ and select the `gnubik.AppDir/` that you just created. AppImageAssistant will guide you through the process of creating the AppImage. In the process, it checks whether your `gnubik.desktop` file has all the necessary information, whether the icon is available, and whether the executable specified in the `gnubik.desktop` file can be found in the `gnubik.AppDir/usr/bin` directory.
-
-__Note:__ If the icon is not found, make sure that you have a 48x48 pixel png file called `gnubik.png` either in `gnubik.AppDir/` or in the appropriate `gnubik.AppDir/usr/share/icons/...` subdirectory (as per the Desktop File Specification).
-
-At the end of the AppImageAssistant, you will be prompted to run your AppImage in various test environments, such as the targeted versions of Ubuntu, Fedora, and openSUSE. AppImageAssistant runs your AppImage in a special chroot environment based on each distribution's Live CD image.
-
-Be sure not to release an AppImage that you have not tested on each of the distributions you are targeting. While it is reasonably safe to assume that later versions of the distributions you have tested will still run your AppImage (at least if they are carefully designed), it is not safe to assume that other distributions will do so, too.
-
-__Note:__ For this to work, you need to prepare squashfs images of the targeted base operating systems. Instructions on how to do this can be found at http://portablelinuxapps.org/forum.
-
-Optionally, if you would like to distribute your AppImage to your users, rename it to "AppName Version", e.g., "GNUbik 1.0" and put it up for download. Please do _not_ put the AppImage inside a compressed archive, since it is already compressed by itself.
-
-Optionally, add a download link to your AppImage to the https://github.com/probonopd/AppImageKit/wiki/AppImages page.
-
 ### Manually creating an AppDir
 
-If your software has not yet been packaged for Ubuntu (or if you simply like doing things "from scratch"), then you can create your AppDir manually. In that case, replace steps 1-4 above with:
+In practice, you will probably never do this by hand.
 
 Create an AppDir structure that looks (as a minimum) like this:
 
@@ -108,7 +41,7 @@ Exec=myapp
 Icon=myapp
 ```
 
-Then, proceed with step 5 from above.
+Then, run `appimagetool` on the AppDir in order to turn it into an AppImage.
 
 ## Creating portable AppImages
 
