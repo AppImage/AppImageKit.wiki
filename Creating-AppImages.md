@@ -9,7 +9,7 @@ The general workflow for creating an AppImage involves the following steps:
 
 While it would theoretically be possible to do all these steps by hand, AppImageKit contains tools that greatly simplify the tasks.
 
-There are different ways to generate an AppImage of your application:
+Now, on a more practical note, here are different ways to generate an AppImage of your application:
 
 1. **Convert existing binary packages**. This option might be the easiest if you already have up-to-date packages in place, ideally a ppa for trusty or earlier or a debian repository for oldstable. In this case, you can write a small `.yml` file and in many cases are done with the package to AppImage conversion. [See examples](https://github.com/probonopd/AppImages/tree/master/recipes/meta) **OR**
 2. **Bundle your Travis CI builds as AppImages**. This option might be the easiest if you already have continuous builds on Travis CI in place. In this case, you can write a small scriptfile and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=%22Package+the+binaries+built+on+Travis-CI+as+an+AppImage%22&type=Code&ref=searchresults) **OR**
