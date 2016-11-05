@@ -43,11 +43,13 @@ Also, doing an AppImage has these advantages:
 
 There are different ways to generate an AppImage of your application:
 
-1. **Convert existing binary packages**. This option might be the easiest if you already have up-to-date packages in place, ideally a ppa for trusty or earlier or a debian repository for oldstable. In this case, you can write a small `.yml` file and in many cases are done with the package to AppImage conversion. [See examples](https://github.com/probonopd/AppImages/tree/master/recipes/meta) **OR**
-2. **Bundle your Travis CI builds as AppImages**. This option might be the easiest if you already have continuous builds on Travis CI in place. In this case, you can write a small scriptfile and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=%22Package+the+binaries+built+on+Travis-CI+as+an+AppImage%22&type=Code&ref=searchresults) **OR**
-3. **Run linuxdeployqt on your Qt application**. This option might be the easiest if you have a Qt-based application. In this case, you are probably already using `windeployqt` and `macdeployqt` and now can use `linuxdeployqt` in the same fashion with the `-appimage` argument and in many cases are done with the AppImage generation [See example](https://github.com/coryo/amphetype2/blob/2d41de3b0c19ab9286672ff0d6a7c11eadc13d9c/.travis/deploy.sh) **OR**
-4. **Use electron-builder**. This option might be the easiest if you have an Electron-based application. In this case, you define AppImage as a target for Linux (default in the latest version of electron-builder) and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=electron-builder+linux+target+appimage&type=Code&ref=searchresults) **OR**
-5. **Write your own**. Start out with [Creating AppImages](https://github.com/probonopd/AppImageKit/wiki/Creating-AppImages), then check the examples on bundling certain applications or type of applications as AppImages from the right-hand side **"Pages"** menu.
+1. Convert existing binary packages, or
+2. Bundle your Travis CI builds as AppImages, or
+3. Run linuxdeployqt on your Qt application, or
+4. Use electron-builder, or
+5. Write your own
+
+See https://github.com/probonopd/AppImageKit/wiki/Creating-AppImages for more information and examples.
 
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How do I get support in bundling my app as an AppImage?
 
