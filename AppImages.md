@@ -4,6 +4,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Stemn** [Releases](https://github.com/Stemn/Stemn-Desktop/releases/) (thanks MrBlenny)
+ * **mycard** [Releases](https://github.com/mycard/mycard/releases) (thanks zh99998)
  * **Tiled Map Editor** [Releases](https://thorbjorn.itch.io/tiled) (thanks thorbjorn)
  * **Evothings Studio** [Beta](https://evothings.com/download-beta/)
  * **Kaku** [Releases](https://github.com/EragonJ/Kaku/releases) (thanks EragonJ)
