@@ -90,12 +90,10 @@ I use ISOs of Live CDs, loop-mount them, chroot into them, and run the AppImage 
 sudo ./AppImageAssistant.AppDir/testappimage /path/to/elementary-0.2-20110926.iso ./AppImageAssistant.AppImage
 ```
 
-## Common mistakes
+## Common mistake
 
-To avoid common mistakes, please
+Please __DO NOT__ put an AppImage into another archive like a `.zip` or `.tar.gz`. While it may be tempting to avoid users having to set permission, this breaks desktop integration with the optional `appimaged` daemon, among other things. Besides, the beauty of the AppImage format is that you never need to unpack anything
 
- * __DO NOT__ put an AppImage into another archive like a `.zip` or `.tar.gz`. While it may be tempting to avoid users having to set permission, this breaks desktop integration with the optional `appimaged` daemon, among other things. Besides, the beauty of the AppImage format is that you never need to unpack anything
- * __DO NOT__ assume you need a special distribution to get the full benefit of AppImage. Simply install the optional `appimaged` daemon, `AppImageUpdate` and `firejail` and be done with it. On many common desktop distributions like Fedora, Ubuntu, debian, CentOS, and openSUSE.
 
 ## Environment variables
 
