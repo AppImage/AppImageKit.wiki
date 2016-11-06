@@ -17,9 +17,9 @@ Now, on a more practical note, here are different ways to generate an AppImage o
 4. **Use electron-builder**. This option might be the easiest if you have an Electron-based application. In this case, you define AppImage as a target for Linux (default in the latest version of electron-builder) and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=electron-builder+linux+target+appimage&type=Code&ref=searchresults) **OR**
 5. **Manually create an AppDir** and turn it into an AppImage. Start out withthe example below, then check the examples on bundling certain applications or type of applications as AppImages from the right-hand side **"Pages"** menu.
 
-### Manually creating an AppDir
+## Manually creating an AppDir
 
-In practice, you will probably never do this by hand.
+In practice, you will probably never do this by hand. So this is mainly to illustrate the concept.
 
 Create an AppDir structure that looks (as a minimum) like this:
 
@@ -89,6 +89,13 @@ I use ISOs of Live CDs, loop-mount them, chroot into them, and run the AppImage 
 ```
 sudo ./AppImageAssistant.AppDir/testappimage /path/to/elementary-0.2-20110926.iso ./AppImageAssistant.AppImage
 ```
+
+## Common mistakes
+
+To avoid common mistakes, please
+
+ * __DO NOT__ put an AppImage into another archive like a `.zip` or `.tar.gz`. While it may be tempting to avoid users having to set permission, this breaks desktop integration with the optional `appimaged` daemon, among other things. Besides, the beauty of the AppImage format is that you never need to unpack anything
+ * __DO NOT__ assume you need a special distribution to get the full benefit of AppImage. Simply install the optional `appimaged` daemon, `AppImageUpdate` and `firejail` and be done with it. On many common desktop distributions like Fedora, Ubuntu, debian, CentOS, and openSUSE.
 
 ## Environment variables
 
