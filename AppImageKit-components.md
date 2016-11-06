@@ -4,11 +4,11 @@ The content on this page is deprecated. AppImageKit has since changed a lot.
 
 ### AppDirAssistant.AppDir
 
-AppDirAssistant is a GUI tool that lets end users put together AppImages by observing the host system during the installation of an application, and by copying the changed files into an AppDir. In that respect it is similar to `checkinstall` which observes the installation and puts the result into a `.deb` or `.rpm` file. The output of AppDirAssistant is an AppDir, which you can turn into an AppImage, e.g., by running AppImageAssistant.
+__[DEPRECATED]__ AppDirAssistant is a GUI tool that lets end users put together AppImages by observing the host system during the installation of an application, and by copying the changed files into an AppDir. In that respect it is similar to `checkinstall` which observes the installation and puts the result into a `.deb` or `.rpm` file. The output of AppDirAssistant is an AppDir, which you can turn into an AppImage, e.g., by running AppImageAssistant.
 
 ### AppImageAssistant.AppDir
 
-AppImageAssistant is a GUI tool that takes an [AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) and turns it into an AppImage.
+__[DEPRECATED]__ AppImageAssistant is a GUI tool that takes an [AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) and turns it into an AppImage.
 
 It can also be invoked as a CLI tool like this:
 ```
@@ -19,7 +19,7 @@ It then packages the AppDir as an AppImage. Internally, AppImageAssistant is usi
 
 ### AppImageExtract.AppDir
 
-AppImageExtract is a GUI tool that extracts the contents of an AppImage to an AppDir. By default, it puts the resulting AppDir to `$HOME/Desktop`, so that it shows up on the desktop.
+__[DEPRECATED]__ AppImageExtract is a GUI tool that extracts the contents of an AppImage to an AppDir. By default, it puts the resulting AppDir to `$HOME/Desktop`, so that it shows up on the desktop.
 
 It can also be invoked as a CLI tool like this:
 ```
@@ -29,7 +29,7 @@ It then extracts the AppImage without any GUI.
 
 ### AppImageMonitor.AppDir
 
-AppImageMonitor is an experimental daemon that watches certain directories of the system for AppImages, and if it finds a new AppImage, installs its `.desktop` file and icon so that the application can be launched from the desktop environment's menus. It has similar objectives as the earlier `appimaged` daemon. It is not required for the operation of AppImages. In fact, newer AppImages often ask the user whether the application should be installed in the menus, so the need for a daemon might be further reduced in the future.
+__[DEPRECATED]__ AppImageMonitor is an experimental daemon that watches certain directories of the system for AppImages, and if it finds a new AppImage, installs its `.desktop` file and icon so that the application can be launched from the desktop environment's menus. It has similar objectives as the earlier `appimaged` daemon. It is not required for the operation of AppImages. In fact, newer AppImages often ask the user whether the application should be installed in the menus, so the need for a daemon might be further reduced in the future.
 
 ### AppImageUpdate.AppDir
 
@@ -54,7 +54,7 @@ Source code for the `AppRun` binary which is the main entry point into an  [AppD
 
 ### apt-appdir
 
-Proof-of-concept CLI script that shows how to convert debian packages into AppDirs.
+__[DEPRECATED]__ Proof-of-concept CLI script that shows how to convert debian packages into AppDirs.
 
 ### artwork
 
@@ -62,7 +62,7 @@ As the name implies.
 
 ### binary-dependencies
 
-Some helper binaries and libraries that are used when putting together AppImages of AppDirAssistant, AppImageAssistant, AppImageExtract, etc. These come from outside upstream projects and are not modified by the AppImageKit authors. They are mirrored here purely for convenience.
+__[DEPRECATED]__ Some helper binaries and libraries that are used when putting together AppImages of AppDirAssistant, AppImageAssistant, AppImageExtract, etc. These come from outside upstream projects and are not modified by the AppImageKit authors. They are mirrored here purely for convenience.
 
 ### build.sh
 
@@ -70,7 +70,7 @@ A script that makes building AppImageKit really easy. It installs the required d
 
 ### CMakeLists.txt
 
-Tells `cmake` how to compile AppImageKit.
+__[DEPRECATED]__ Tells `cmake` how to compile AppImageKit.
 
 ### desktopintegration
 
@@ -78,7 +78,7 @@ A script that AppImage creators may use if they want to give the end user the op
 
 ### fuseiso* and isofs.*
 
-FUSE-based ISO filesystem that is used by runtime.c to mount the AppImage when it is executed. These cannot be used "standalone", it rather is part of every AppImage.
+__[DEPRECATED]__ FUSE-based ISO filesystem that is used by runtime.c to mount the AppImage when it is executed. These cannot be used "standalone", it rather is part of every AppImage.
 
 ### LibcWrapGenerator
 
@@ -86,7 +86,7 @@ Helps to compile C code so that it can run on systems that use an older version 
 
 ### md5.*
 
-Code that is needed by `AppRun.c` to extract the AppImage's icon file and put it into the host's thumbnails directory, from where desktop environments can pick it up.
+__[DEPRECATED]__ Code that is needed by `AppRun.c` to extract the AppImage's icon file and put it into the host's thumbnails directory, from where desktop environments can pick it up.
 
 ### runtime.c
 
