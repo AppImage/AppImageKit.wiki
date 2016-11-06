@@ -1,3 +1,7 @@
+# Deprecation notice
+
+The content on this page is deprecated. AppImageKit has since changed a lot.
+
 ### AppDirAssistant.AppDir
 
 AppDirAssistant is a GUI tool that lets end users put together AppImages by observing the host system during the installation of an application, and by copying the changed files into an AppDir. In that respect it is similar to `checkinstall` which observes the installation and puts the result into a `.deb` or `.rpm` file. The output of AppDirAssistant is an AppDir, which you can turn into an AppImage, e.g., by running AppImageAssistant.
