@@ -4,7 +4,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **wunderlistux** [Unofficial AppImages](https://github.com/edipox/wunderlistux/releases) (thanks edipox)
+ * **Ricin Messenger** [Releases](https://ricin.im/downloads.html) (thanks SkyzohKey)
+ * **wunderlistux** [Releases](https://github.com/edipox/wunderlistux/releases) (thanks edipox)
  * **HDRmerge** [Continuous builds](https://github.com/jcelaya/hdrmerge) (thanks aferrero2707)
  * **Buttercup** [Releases](https://github.com/buttercup-pw/buttercup/releases) (thanks sallar)
  * **digiKam** [Releases](download.kde.org/stable/digikam/) (thanks cgilles)
