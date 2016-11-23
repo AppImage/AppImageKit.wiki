@@ -29,7 +29,7 @@ It then extracts the AppImage without any GUI.
 
 ### AppImageMonitor.AppDir
 
-__[DEPRECATED]__ AppImageMonitor is an experimental daemon that watches certain directories of the system for AppImages, and if it finds a new AppImage, installs its `.desktop` file and icon so that the application can be launched from the desktop environment's menus. It has similar objectives as the earlier `appimaged` daemon. It is not required for the operation of AppImages. In fact, newer AppImages often ask the user whether the application should be installed in the menus, so the need for a daemon might be further reduced in the future.
+__[DEPRECATED]__ AppImageMonitor is an experimental daemon that watches certain directories of the system for AppImages, and if it finds a new AppImage, installs its `.desktop` file and icon so that the application can be launched from the desktop environment's menus. Has been replaced by the optional `appimaged` daemon.
 
 ### AppImageUpdate.AppDir
 
