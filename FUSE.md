@@ -9,7 +9,8 @@ For example, on Ubuntu:
 ```
 sudo apt-get install fuse
 sudo modprobe fuse
-sudo usermod -a -G fuse $USER
+user="$(whoami)"
+sudo usermod -a -G fuse $user
 ```
 
 For example, on openSUSE:
