@@ -4,7 +4,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **zulip-electron** [Releases](https://github.com/zulip/zulip-electron/releases) (thanks  akashnimare)
+ * **StickyPlatforms** [Releases](https://github.com/ranjak/StickyPlatforms/releases) (thanks ranjak)
+ * **zulip-electron** [Releases](https://github.com/zulip/zulip-electron/releases) (thanks akashnimare)
  * **Quark** [Releases](https://github.com/freemountain/quark/releases) (thanks freemountain)
  * **WhatsDesktop** [Releases](https://github.com/mawie81/whatsdesktop/releases) (thanks mawie81)
  * **Ricin Messenger** [Releases](https://ricin.im/downloads.html) (thanks SkyzohKey)
