@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **OTPManager** [Releases](https://github.com/Adpa18/OTPManager-build/releases) (thanks Adpa18)
  * **StickyPlatforms** [Releases](https://github.com/ranjak/StickyPlatforms/releases) (thanks ranjak)
  * **zulip-electron** [Releases](https://github.com/zulip/zulip-electron/releases) (thanks akashnimare)
  * **Quark** [Releases](https://github.com/freemountain/quark/releases) (thanks freemountain)
