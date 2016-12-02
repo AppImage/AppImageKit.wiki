@@ -207,7 +207,7 @@ It's a package manager. Not one app = one file.
 
 ## RadioTux Magazin November 2016
 
-German podcast RadioTux Magazin November 2016, 22:00, summarizes the differences:
+German podcast , 22:00, summarizes the differences:
 
 > AppImage: Relativ einfach - anklicken, geht.
 > Snap: Man muss sich erst was installieren, man muss sich irgendwie bei Ubuntu One anmelden, aber dann kann man etwas installieren, geht.
