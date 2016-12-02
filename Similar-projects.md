@@ -205,6 +205,22 @@ http://www.ocsmag.com/2016/07/05/guix-the-non-aligned-universal-package-manager/
 
 It's a package manager. Not one app = one file.
 
+## RadioTux Magazin November 2016
+
+German podcast RadioTux Magazin November 2016, 22:00, summarizes the differences:
+
+> AppImage: Relativ einfach - anklicken, geht.
+> Snap: Man muss sich erst was installieren, man muss sich irgendwie bei Ubuntu One anmelden, aber dann kann man etwas installieren, geht.
+> Flatpak: Ich muss erst mal Flatpak besorgen, dann muss ich mir die Repositories da hinzufügen, dann muss ich mir die GPG Keys holen, dann muss ich mir Runtimes runterladen, und dann kann ich irgendwie die Flats da rausholen, installieren und die Programme starten.
+> Sozusagen aufsteigend nach der Schwierigkeit.
+
+English translation:
+
+> AppImage: Relatively simple - click, runs.
+> Snap: You have to install something, you have to login somehow to Ubuntu One, but then you can install something, runs.
+> Flatpak: I need to get Flatpak first, then I have to add the repositories there, then I have to get the GPG keys, then I have to download Runtimes, and then I can somehow get the Flats out of there, install and start the programs.
+> So to say, ordered according to difficulty.
+
 ## References
 
 * https://www.reddit.com/r/linux/comments/4ohvur/nix_vs_snap_vs_flatpak_what_are_the_differences/
