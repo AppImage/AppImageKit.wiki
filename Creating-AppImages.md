@@ -51,7 +51,7 @@ Exec=myapp
 Icon=myapp
 ```
 
-Then, run `appimagetool` on the AppDir in order to turn it into an AppImage.
+Then, run `appimagetool` on the AppDir in order to turn it into an AppImage. You can get it from this repository's [Releases](https://github.com/probonopd/AppImageKit/releases) page (it comes as an AppImage itself; yes, we eat our own dogfood).
 
 ## Creating portable AppImages
 
