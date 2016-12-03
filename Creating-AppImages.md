@@ -32,6 +32,8 @@ MyApp.AppDir/usr/bin/myapp
 MyApp.AppDir/usr/lib/libfoo.so.0
 ```
 
+The `AppRun` file can be a script or executable. It sets up required environment variables such as `$PATH` and launches the payload application. You can write your own, but in most cases it is easiest (and most error-proof) to use a precompiled one from this repository.
+
 Of course you can leave out the library if your app does not need one, or if all libraries your app needs are already contained in every base operating system you are targeting.
 
 Your binary, myapp, must not contain any hardcoded paths that would prevent it from being relocateable. You can check this by running `strings MyApp.AppDir/usr/bin/myapp | grep /usr`. Should this return something, then you need to modify your app programmatically (e.g., by using relative path or by using [binreloc](https://github.com/ximion/binreloc)). If you prefer not to change the source code of your app and/or would not like to recompile your app, you can also patch the binary, for example using the command `sed -i -e 's|/usr|././|g' MyApp.AppDir/usr/bin/myapp`.
