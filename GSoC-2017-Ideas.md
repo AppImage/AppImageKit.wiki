@@ -1,3 +1,5 @@
+![](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
+
 ## Introduction
 
 This is the GSoC 2017 ideas page for AppImage. 
