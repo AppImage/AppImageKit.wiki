@@ -4,8 +4,7 @@
 
 This is the GSoC 2017 ideas page for AppImage. 
 
-The __AppImage__ format is a format for packaging applications in a way that allows them to
-run on a variety of different target systems (base operating systems, distributions) without further modification. For more information, check http://appimage.org/ and https://en.wikipedia.org/wiki/AppImage. __AppImageKit__  is  a  concrete  implementation  of  the  AppImage  format  and  provides  tools such as `appimagetool` and `appimaged` for conveniently handling AppImages. Using AppImageKit you can package desktop applications as AppImages that run on common Linux-based operating systems, such as RHEL, CentOS, Ubuntu, Fedora, Debian and derivatives. For more information, check https://github.com/probonopd/AppImageKit (pending a move to https://github.com/AppImage soon).
+The __AppImage__ format is a format for packaging applications in a way that allows them to run on a variety of different Linux target systems (distributions) without installation. For more information, check http://appimage.org/ and https://en.wikipedia.org/wiki/AppImage. __AppImageKit__  is a concrete implementation of the AppImage  format and provides tools such as `appimagetool` and `appimaged` for conveniently handling AppImages. Using AppImageKit you can package desktop applications as AppImages that run on common Linux-based operating systems, such as RHEL, CentOS, Ubuntu, Fedora, Debian and derivatives. For more information, check https://github.com/probonopd/AppImageKit (pending a move to https://github.com/AppImage soon).
 
 This page lists a number of ideas for Google Summer of Code projects for AppImage and AppImageKit, plus gives some pointers for potential GSoC students on how to get started with contributing and putting together their application. 
 
