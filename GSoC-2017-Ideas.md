@@ -2,11 +2,9 @@
 
 ## Introduction
 
-This is the GSoC 2017 ideas page for AppImage. 
+This page lists AppImage and AppImageKit project ideas for [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/). GSoC is a program run every year by Google where students are paid to work on open source projects during their summer break. If you are a student and interested in taking part then please read the [Advice for Students](#advice-for-students) section below. Everybody (not just students) is free to edit this page and add project ideas.
 
 The __AppImage__ format is a format for packaging applications in a way that allows them to run on a variety of different Linux target systems (distributions) without installation. For more information, check http://appimage.org/ and https://en.wikipedia.org/wiki/AppImage. __AppImageKit__  is a concrete implementation of the AppImage  format and provides tools such as `appimagetool` and `appimaged` for conveniently handling AppImages. Using AppImageKit you can package desktop applications as AppImages that run on common Linux-based operating systems, such as RHEL, CentOS, Ubuntu, Fedora, Debian and derivatives. For more information, check https://github.com/probonopd/AppImageKit (pending a move to https://github.com/AppImage soon).
-
-This page lists a number of ideas for Google Summer of Code projects for AppImage and AppImageKit, plus gives some pointers for potential GSoC students on how to get started with contributing and putting together their application. 
 
 ## AppImage project ideas
 
@@ -66,19 +64,23 @@ Write a description of the idea in 3-5 sentences, your "elevator pitch".
 - Potential mentors: 
 ```
 
+## Advice for Students
+
+If you are a student and interested in working on AppImage as part of GSoC then please read the information below, as well as the GSoC program information provided by Google, including the [student manual](https://developers.google.com/open-source/gsoc/resources/manual) and [timeline](https://developers.google.com/open-source/gsoc/timeline).
+
 ### Guidelines & requirements
 
+Potential candidates should to take a look at [GitHub Issues](https://github.com/probonopd/AppImageKit/issues). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to AppImageKit before applying for the GSoC is a requirement; it can help you get some idea how things would work during the GSoC.
+
 (Section on student expectations to be written)
+
+We expect from students that they're at least comfortable with C (intermediate level). Some projects may also require bash skills. Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed though.
+
+### Proposals
 
 [Advice on writing a proposal](http://turnbull.sk.tsukuba.ac.jp/Blog/SPAM.txt#how-to-spam-in-detail) (written with the Mailman project in mind, but generally applicable)
 
 The application template for 2017 doesn't yet exist, but it's expected to be very similar to that of 2014: [Application template for 2014](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2014)
-
-We expect from students that they're at least comfortable with C (intermediate level). Some projects may also require bash skills. Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed though.
-
-### Advice
-
-Potential candidates should to take a look at [GitHub Issues](https://github.com/probonopd/AppImageKit/issues). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to AppImageKit before applying for the GSoC is a requirement; it can help you get some idea how things would work during the GSoC. 
 
 Start on your proposal early, post a draft to http://discourse.appimage.org/ and iterate based on the feedback you receive. This will not only improve the quality of your proposal, but also help you find a suitable mentor.
 
