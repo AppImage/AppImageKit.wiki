@@ -81,6 +81,8 @@ Experience and familiarity with most/all of these:
 - C or C++
 - Python or Bash
 
+If you have other programming experience then it's not too late to start learning these now. The best way is to create a GitHub account and submit some pull requests to AppImage and other open source projects using these languages/tools.
+
 #### Helpful extras
 
 General understanding of any of these:
@@ -93,8 +95,6 @@ General understanding of any of these:
 - Linux packaging systems
 
 (Section on student expectations to be written)
-
-We expect from students that they're at least comfortable with C (intermediate level). Some projects may also require bash skills. Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed though.
 
 ### Proposals
 
