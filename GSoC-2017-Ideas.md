@@ -72,6 +72,26 @@ If you are a student and interested in working on AppImage as part of GSoC then 
 
 Potential candidates should to take a look at [GitHub Issues](https://github.com/probonopd/AppImageKit/issues). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to AppImageKit before applying for the GSoC is a requirement; it can help you get some idea how things would work during the GSoC.
 
+#### Basic requirements
+
+Experience and familiarity with most/all of these:
+
+- AppImage
+- Git and GitHub
+- C or C++
+- Python or Bash
+
+#### Helpful extras
+
+General understanding of any of these:
+
+- Docker
+- TravisCI
+- Qt
+- Different Linux distributions
+- Desktop Environments and their toolkits
+- Linux packaging systems
+
 (Section on student expectations to be written)
 
 We expect from students that they're at least comfortable with C (intermediate level). Some projects may also require bash skills. Knowing how to use Git is also important; this can be learned before the official start of GSoC if needed though.
