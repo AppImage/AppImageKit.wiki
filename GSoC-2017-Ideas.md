@@ -82,6 +82,6 @@ Potential candidates should to take a look at [GitHub Issues](https://github.com
 
 Start on your proposal early, post a draft to http://discourse.appimage.org/ and iterate based on the feedback you receive. This will not only improve the quality of your proposal, but also help you find a suitable mentor.
 
-### References
-
-This page was drafted using https://github.com/scipy/scipy/wiki/GSoC-2016-project-ideas as a starting point.
+## References
+* http://discourse.appimage.org/t/google-summer-of-code-2017/106/1
+* This page was drafted using https://github.com/scipy/scipy/wiki/GSoC-2016-project-ideas as a starting point.
