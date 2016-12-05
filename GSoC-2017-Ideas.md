@@ -52,7 +52,7 @@ Make it really easy to produce the software that goes into AppImages.
 
 ### Your own idea
 
-The above projects are just suggestions --- it is also very good to suggest a project idea of your own if you have something in mind that you want to do. Ask people on #AppImage on irc.freenode.net or http://discourse.appimage.org/ for suggestions in this case.
+The above projects are just suggestions --- it is also very good to suggest a project idea of your own if you have something in mind that you want to do. Ask people on #AppImage on irc.freenode.net or http://discourse.appimage.org/t/google-summer-of-code-2017/106/1 for suggestions.
 
 Anyone can edit this wiki. Use this template to add your own:
 
