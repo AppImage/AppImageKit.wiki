@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Alduin** [Releases](https://github.com/Xstoudi/alduin/releases) (thanks Xstoudi)
  * **PatternPaint** [Continuous builds](https://travis-ci.org/Blinkinlabs/PatternPaint/) (thanks cibomahto)
  * **MyPaint** [Continuous builds](https://travis-ci.org/mypaint/mypaint) (thanks achadwick)
  * **pipam** [Releases](https://github.com/pipam/pipam/releases) (thanks facekapow)
