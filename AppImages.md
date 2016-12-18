@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **quizgenerator** [Releases](https://github.com/janekolszak/quizgenerator/releases) (thanks janekolszak)
  * **halland-proxy** [Releases](https://github.com/niklasi/halland-proxy/releases) (thanks niklasi)
  * **Chigraph** [Continuous builds](https://github.com/russelltg/chigraph/releases) (thanks russelltg)
  * **Drassil** [Releases](http://app.drassil.net/site/en/download-apps) (thanks Yehonal)
