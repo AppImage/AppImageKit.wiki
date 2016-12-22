@@ -19,6 +19,14 @@ For example, on openSUSE:
 sudo zypper install fuse
 ```
 
+For example, on CentOS/RHEL:
+
+```
+yum --enablerepo=epel -y install fuse-sshfs # install from EPEL
+user="$(whoami)"
+usermod -G fuse "$user" 
+```
+
 ## Fallback
 
 If you don't want to install FUSE, you can either mount or extract the AppImage.
