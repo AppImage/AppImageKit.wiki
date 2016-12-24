@@ -94,6 +94,7 @@ We ask upstreams to not just publish the resulting AppImages, but also the scrip
 
 This section lists AppImages available for download from 3rd-parties. 
 
+ * **Synfig Studio** [Unofficial AppImages](https://download.tuxfamily.org/morevna/packages/synfig/linux/) (thanks Morevna Project)
  * Adobe **Brackets** [Unofficial AppImages](https://github.com/zaggino/brackets-electron/releases) (thanks zaggino)
  * **NetBeans IDE** [Unofficial AppImages](https://github.com/fusion809/AppImages/releases) (thanks fusion809)
  * **Eclipse IDE** [Unofficial AppImages](https://github.com/fusion809/AppImages/releases) (thanks fusion809)
