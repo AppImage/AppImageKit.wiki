@@ -23,7 +23,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **wunderlistux** [Releases](https://github.com/edipox/wunderlistux/releases) (thanks edipox)
  * **HDRmerge** [Continuous builds](https://github.com/jcelaya/hdrmerge) (thanks aferrero2707)
  * **Buttercup** [Releases](https://github.com/buttercup-pw/buttercup/releases) (thanks sallar)
- * **digiKam** [Releases](download.kde.org/stable/digikam/) (thanks cgilles)
+ * **digiKam** [Releases](http://download.kde.org/stable/digikam/) (thanks cgilles)
  * **360ls desktop application** [Releases](https://github.com/360ls/desktop/releases) (thanks dongy7)
  * **Stemn** [Releases](https://github.com/Stemn/Stemn-Desktop/releases/) (thanks MrBlenny)
  * **mycard** [Releases](https://github.com/mycard/mycard/releases) (thanks zh99998)
