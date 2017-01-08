@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Donut** [Releases](https://github.com/harshjv/donut/releases) (thanks harshjv)
  * **zulip-electron** [Releases](https://github.com/zulip/zulip-electron/releases) (thanks akashnimare)
  * **Skrifa** [Releases](https://github.com/Skrifa/Skrifa/releases) (thanks HyuchiaDiego)
  * **Otter browser** [Weekly builds](https://sourceforge.net/projects/otter-browser/files/) (thanks Emdek)
