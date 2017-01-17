@@ -95,6 +95,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
  * **Ipe** [Releases](https://bintray.com/otfried/generic/ipe)
+ * **Fastqt** [0.1 Release](https://github.com/labsquare/fastQt/releases) (thanks dridk)
 
 We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
 
