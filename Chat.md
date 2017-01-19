@@ -1,3 +1,5 @@
+In addition to our community on http://discourse.appimage.org/ (which is a combination of a forum and a mailing list) we use two chat channels:
+
 ## IRC
 
 `#AppImage` on `irc.freenode.net`. You can use any IRC client such as the [XChat AppImage](https://bintray.com/probono/AppImages/XChat) to connect.
