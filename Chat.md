@@ -6,6 +6,6 @@ This is a _real-time_ chat, which means that you will get answers instantly _if_
 
 ## Gitter.im
 
-Web-based, non-realtime chat. You can use your browser to connect. https://gitter.im/probonopd/AppImageKit
+You can use your browser to connect. https://gitter.im/probonopd/AppImageKit
 
 This is _not_ a real-time chat, which means that you will get answers after some time (can be hours or days later) _once_ there is someone around who can answer them.
