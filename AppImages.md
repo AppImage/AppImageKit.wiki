@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **FreeCAD** [Releases](https://github.com/FreeCAD/FreeCAD/releases/) (thanks yorik, triplus, sgrogan)
  * **LibrePCB** [Nightlies](https://bintray.com/librepcb) (thanks ubruhin)
  * **EncryptPad** [Releases](https://github.com/evpo/EncryptPad/releases) (thanks evpo)
  * **SuperProductivity** [Releases](https://github.com/johannesjo/super-productivity#linux) (thanks johannesjo)
