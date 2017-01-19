@@ -1,4 +1,4 @@
-This page is largely based on https://wiki.osgeo.org/index.php?title=Google_Summer_of_Code_Recommendations_for_Students
+![](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
 
 ## How to increase your chances of being selected
 
@@ -117,3 +117,7 @@ Documentation of your code is important! Don't leave all documentation writing t
 ## How to get in contact via IRC
 
 See the Chat page in this wiki (hint: on the right-hand side there is a menu).
+
+## Acknowledgments
+
+This page is largely based on https://wiki.osgeo.org/index.php?title=Google_Summer_of_Code_Recommendations_for_Students
