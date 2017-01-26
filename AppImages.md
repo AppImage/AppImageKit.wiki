@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **TagFlow** [Beta](http://www.tagflow.ch/en/linux.html)
  * **Pushbullet for Desktop** [Releases](https://github.com/sidneys/pb-for-desktop/releases) (thanks sidneys)
  * **KeePassXC** [Releases](https://keepassxc.org/download) (thanks phoerious)
  * **XnView MP** [Releases](http://newsgroup.xnview.com/viewtopic.php?f=82&t=34581) (thanks XnView team)
