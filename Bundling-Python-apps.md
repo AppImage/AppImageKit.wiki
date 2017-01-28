@@ -29,3 +29,7 @@ easy_install *.egg
 Then, in your AppRun file, set $PYTHONPATH to point at MyNewEnvironment/lib/python2.6
 
 Please let me know if there is an easier way to bundle Python apps properly.
+
+## References
+
+Also see https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial
