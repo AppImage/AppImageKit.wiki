@@ -30,6 +30,20 @@ Then, in your AppRun file, set $PYTHONPATH to point at MyNewEnvironment/lib/pyth
 
 Please let me know if there is an easier way to bundle Python apps properly.
 
+## AppImages converted from debs
+
+If you convert a Python application from debs, then you should bundle Python inside the AppImage and make sure it does not load Python modules from the outside by the following trick:
+
+We can do that by modifying  `usr/lib/python2.7/sitecustomize.py` like this:
+
+```
+import sys,os
+prefix = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(sys.path[0]))))
+sys.path = [ prefix+s for s in sys.path if not s.startswith(prefix) ]
+```
+
+This works because `sys.path[0]` contains the directory from which Python was launched.
+
 ## References
 
 Also see https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial
