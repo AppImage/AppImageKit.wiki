@@ -9,7 +9,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Pushbullet for Desktop** [Releases](https://github.com/sidneys/pb-for-desktop/releases) (thanks sidneys)
  * **KeePassXC** [Releases](https://keepassxc.org/download) (thanks phoerious)
  * **XnView MP** [Releases](http://newsgroup.xnview.com/viewtopic.php?f=82&t=34581) (thanks XnView team)
- * **FreeCAD** [Releases](https://github.com/FreeCAD/FreeCAD/releases/) (thanks yorik, triplus, sgrogan)
+ * **FreeCAD** [Releases](https://www.freecadweb.org/wiki/?title=Download) (thanks yorik, triplus, sgrogan)
  * **LibrePCB** [Nightlies](https://bintray.com/librepcb) (thanks ubruhin)
  * **EncryptPad** [Releases](https://github.com/evpo/EncryptPad/releases) (thanks evpo)
  * **SuperProductivity** [Releases](https://github.com/johannesjo/super-productivity#linux) (thanks johannesjo)
