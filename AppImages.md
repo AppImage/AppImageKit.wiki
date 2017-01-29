@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **tulip** [Releases](https://github.com/tulip5/tulip/releases) (thanks anlambert)
  * **VidCutter** [Releases](https://github.com/ozmartian/vidcutter/releases) (thanks ozmartian)
  * **TagFlow** [Beta](http://www.tagflow.ch/en/linux.html)
  * **Pushbullet for Desktop** [Releases](https://github.com/sidneys/pb-for-desktop/releases) (thanks sidneys)
