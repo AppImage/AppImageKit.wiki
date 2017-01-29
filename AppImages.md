@@ -50,7 +50,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Crypter** [Releases](https://github.com/HR/Crypter/releases) (thanks HR)
  * **RedTimer** [Releases](https://github.com/fathomssen/redtimer/releases) (thanks fathomssen)
  * **Kdenlive** [Alpha](https://kdenlive.org/2016/10/kdenlive-packages-available-for-testing/) (thanks j-b-m)
- * Ultimaker **Cura** [Releases](https://software.ultimaker.com/?show=) and [Experimental](https://github.com/Ultimaker/Cura/issues/718#issuecomment-255679536) (thanks awhiemstra) and [Open Beta](http://software.ultimaker.com/Cura_open_beta/)
+ * Ultimaker **Cura** [Releases](https://software.ultimaker.com/?show=), [Open Beta](http://software.ultimaker.com/Cura_open_beta/), and [Experimental](https://github.com/Ultimaker/Cura/issues/718#issuecomment-255679536) (thanks awhiemstra) and [Open Beta](http://software.ultimaker.com/Cura_open_beta/)
  * **Accessimap** [Releases](https://github.com/makinacorpus/accessimap-lecteur-der) (thanks makinacorpus)
  * **Exponent Development Environment** [Releases](https://github.com/exponentjs/xde/releases/) (thanks jesseruder)
  * **COOL** game [Releases on twitch.io](https://yousry.itch.io/cool) (thanks yousry)
