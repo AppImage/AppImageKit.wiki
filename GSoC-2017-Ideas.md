@@ -30,7 +30,7 @@ AppImageUpdate lets you update AppImages in a decentral way using information em
 
 - Required knowledge: HTTP, C, C++, Qt, prior curl experience is beneficial but not required
 - Difficulty level: intermediate
-- Potential mentors: tbd
+- Potential mentors: [shoogle](https://github.com/shoogle)
 
 ### Convenient AppImage sandboxing
 
@@ -46,7 +46,15 @@ Make it really easy to produce the software that goes into AppImages.
 
 - Required knowledge: Linux toolchains, crosscompilers, build environments
 - Difficulty level: intermediate
-- Potential mentors: tbd
+- Potential mentors: [shoogle](https://github.com/shoogle)
+
+### Tool to scan and package library dependencies
+
+Automate the process of packaging AppImage dependencies. Create a dependency checker to be included inside every AppImage to allow missing dependencies to be identified. (See how MuseScore [checks](https://github.com/musescore/MuseScore/blob/master/build/Linux%2BBSD/portable/portable-utils.in#L226-L288) and [packages](https://github.com/musescore/MuseScore/blob/master/build/Linux%2BBSD/portable/copy-libs) dependencies.)
+
+- Required knowledge: ldd mechanism + Bash, Python or C
+- Difficulty level: easy
+- Potential mentors: [shoogle](https://github.com/shoogle)
 
 ### Your own idea
 
