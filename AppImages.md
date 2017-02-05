@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Divio App for Linux** [Beta](http://support.divio.com/local-development/setup/set-up-the-local-development-environment-linux)
  * **QupZilla** [Releases](https://www.qupzilla.com/download#linux) (thanks nowrep)
  * **Ktube Media Downloader** [Releases](https://github.com/keshavbhatt/Ktube-media-downloader/releases/) (thanks keshavbhatt)
  * **Cerebro** [Releases](https://cerebroapp.com/) (thanks KELiON)
