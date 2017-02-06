@@ -1,6 +1,15 @@
+* `appimagetool` - converts an AppDir into an AppImage. Used by application developers that want to provide their application as an AppImage. End users never need to see it.
+* `runtime` - self-mounts an AppImage and runs the contained payload app. Gets embedded into each AppImage by `appimagetool`. End users never need to see it.
+* `AppRun` - a file with this name must be in each AppDir. It launches the main payload application. End users never need to see it.
+* `appimaged` - optional daemon that integrates AppImages into the system (e.g., menus, icons, file formats). End users can optionally install it.
+* `validate` - validates GPG signatures inside AppImage files. Will be used by `appimaged` in the future.
+
+Also see https://github.com/AppImage/AppImageSpec/blob/master/draft.md.
+Please let me know if something is still unclear.
+
 # Deprecation notice
 
-The content on this page is deprecated. AppImageKit has since changed a lot.
+The content below is deprecated. AppImageKit has since changed a lot.
 
 ### AppDirAssistant.AppDir
 
