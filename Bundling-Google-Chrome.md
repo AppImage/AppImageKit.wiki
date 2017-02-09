@@ -33,8 +33,8 @@ chmod a+x ./AppRun
 
 cd ..
 
-wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
+wget -c "https://github.com/probonopd/AppImageKit/releases/download/knowngood/appimagetool-x86_64.AppImage"
+chmod a+x appimagetool-x86_64.AppImage 
+./appimagetool-x86_64.AppImage chrome.AppDir/
 
-chmod a+x "AppImageAssistant 0.9.3-64bit"
-./"AppImageAssistant 0.9.3-64bit" ./chrome.AppDir/ ./chrome.AppImage
 ```
