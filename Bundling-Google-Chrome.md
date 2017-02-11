@@ -1,4 +1,5 @@
 This is the script I use to bundle Google Chrome.
+Run on __debian or Ubuntu__ or another deb-based distribution:
 
 ```
 mkdir -p chrome/chrome.AppDir/usr/lib
