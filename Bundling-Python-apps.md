@@ -30,6 +30,10 @@ Then, in your AppRun file, set $PYTHONPATH to point at MyNewEnvironment/lib/pyth
 
 Please let me know if there is an easier way to bundle Python apps properly.
 
+## Miniconda
+
+[Miniconda](https://conda.io/miniconda.html) is a version of Python that can run on multiple distributions. It might be a good idea to use that, because it is supposed to be isolated from the Python in the base system (Linux distribution). https://github.com/HelloZeroNet/ZeroBundle/ appears to be using this. Let us know if you try this.
+
 ## AppImages converted from debs
 
 If you convert a Python application from debs, then you should bundle Python inside the AppImage and make sure it does not load Python modules from the outside by the following trick:
