@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Red Eclipse** [Releases](https://github.com/red-eclipse/base/releases/) (thanks TheAssassin)
  * **Appium Desktop** [Releases](https://github.com/appium/appium-desktop/releases) (thanks dpgraham)
  * **nteract** [Releases](https://github.com/nteract/nteract/releases) (thanks rgbkrk)
  * **OpenBlok** [Releases](https://github.com/mmatyas/openblok/releases) (thanks mmatyas)
