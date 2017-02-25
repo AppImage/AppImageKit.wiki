@@ -4,7 +4,10 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/builds) (thanks andschwa)
+ * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **PacketSender** [Continuous builds](https://travis-ci.org/dannagle/PacketSender/) (thanks dannagle)
+ * **notes** [Continuous builds](https://travis-ci.org/nuttyartist/notes/) (thanks nuttyartist)
+ * **LeoCAD** [Continuous builds](https://travis-ci.org/leozide/leocad/) (thanks leozide)
  * **ReliefValve** [Releases](https://github.com/l3laze/ReliefValve/releases) (thanks l3laze)
  * **Nootka** [Releases](http://nootka.sourceforge.net/index.php?L=en&C=down) (thanks seelook)
  * **VioletBug** [Releases](https://github.com/belltown/violetbug/releases) (thanks belltown)
