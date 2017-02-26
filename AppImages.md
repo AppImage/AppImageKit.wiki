@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **DB Browser for SQLite** [Continuous builds](https://travis-ci.org/sqlitebrowser/sqlitebrowser) (thanks justinclift)
  * **tumblr-downloader-client** [Continuous builds](https://travis-ci.org/neuro-sys/tumblr-downloader-client/) (thanks neuro-sys)
  * **PacketSender** [Continuous builds](https://travis-ci.org/dannagle/PacketSender/) (thanks dannagle)
  * **notes** [Continuous builds](https://travis-ci.org/nuttyartist/notes/) (thanks nuttyartist)
