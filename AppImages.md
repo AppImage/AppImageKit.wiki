@@ -7,7 +7,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
  * **DB Browser for SQLite** [Continuous builds](https://travis-ci.org/sqlitebrowser/sqlitebrowser) (thanks justinclift)
  * **tumblr-downloader-client** [Releases](https://github.com/neuro-sys/tumblr-downloader-client/releases) (thanks neuro-sys)
- * **PacketSender** [Continuous builds](https://travis-ci.org/dannagle/PacketSender/) (thanks dannagle)
+ * **PacketSender** [Releases](https://packetsender.com/download) (thanks dannagle)
  * **notes** [Continuous builds](https://travis-ci.org/nuttyartist/notes/) (thanks nuttyartist)
  * **LeoCAD** [Continuous builds](https://travis-ci.org/leozide/leocad/) (thanks leozide)
  * **ReliefValve** [Releases](https://github.com/l3laze/ReliefValve/releases) (thanks l3laze)
