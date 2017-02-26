@@ -5,6 +5,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **FastQt** [Releases](https://github.com/labsquare/fastQt/releases) (thanks dridk)
+ * **esptool-gui** [Continuous builds](http://travis-ci.org/Rodmg/esptool-gui/) (thanks Rodmg)
  * **PokeNurse** [Releases](https://github.com/vinnymac/PokeNurse/releases) (thanks vinnymac)
  * **DB Browser for SQLite** [Continuous builds](https://travis-ci.org/sqlitebrowser/sqlitebrowser) (thanks justinclift)
  * **tumblr-downloader-client** [Releases](https://github.com/neuro-sys/tumblr-downloader-client/releases) (thanks neuro-sys)
