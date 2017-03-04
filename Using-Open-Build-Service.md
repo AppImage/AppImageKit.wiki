@@ -1,6 +1,6 @@
 # Using Open Build Service
 
-This page descibes how to use Open Build Service to generate AppImages.
+This page descibes how to use [Open Build Service](http://openbuildservice.org/) to generate [AppImage](http://appimage.org/) bundles. An AppImage contains an application and everything it needs to run on various target systems (distributions) that cannot reasonably be expected to come in a recent enough version as part of the default installation of those target systems.
 
 ## Introduction
 
