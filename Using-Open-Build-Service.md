@@ -82,8 +82,6 @@ In order for OBS to compile the source code contained in the tarball, we need to
 
 A spec file is conceptually similar to a `.travis.yml` file that you might know from building on `Travis CI`. Compared to a `.travis.yml` file, however, it does not handle any aspects related to the build environment itself (e.g., which distribution to build on), as these are handled by OBS outside of the spec file. Also, the spec file appears to be much more rigid in the sense that you can't just put in arbitrary bash commands as you would with a `.travis.yml` file.
 
-__Section to be written (HELPME)__
-
 So, to write a minimal spec file to build the Qt "hello world" source code we configured above, do the following:
 
 * Click on "Add file"
@@ -138,6 +136,10 @@ __NOTE: The above is NOT working yet. Any help appreciated.__
 
 ## Inspecting the results
 
-## Next steps
+## Ideas for next steps
+
+* AppImage support should be made a first-class citizen build target on OBS
+* Spec file writing should be automated/removed
+* Metadata about successfully built AppImages should be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
 
 ## Open questions
