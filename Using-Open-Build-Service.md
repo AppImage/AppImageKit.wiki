@@ -59,7 +59,17 @@ You need to tell OBS that for all source code packages in your home project you 
 ```
 Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
 
-## Uploading source code
+## Creating a package and uploading source code
+
+In order for OBS to build source code, you need to create a package, and upload source code into it. To do this:
+
+* Go to your home project
+* Click on "Create package"
+* Enter at least a name (don't need title and description but they can be helpful for others to find your package on OBS)
+* Click "Save changes"
+* On the resulting page, under "Source Files", click "Add file"
+* Either upload a local file or select "remote URL" to enter a file on a server. For example, on [this GitHub Releases page](https://github.com/hvoigt/qt-hello-world/releases) there is a file `https://github.com/hvoigt/qt-hello-world/archive/upstream/0.0.1.tar.gz`. Enter that URL into the "Upload from" field
+* Click "Save changes"
 
 ## Writing a spec file
 
