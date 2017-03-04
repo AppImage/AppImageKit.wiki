@@ -70,6 +70,7 @@ In order for OBS to build source code, you need to create a package, and upload 
 * On the resulting page, under "Source Files", click "Add file"
 * Either upload a local file or select "remote URL" to enter a file on a server. For example, on [this GitHub Releases page](https://github.com/hvoigt/qt-hello-world/releases) there is a file `https://github.com/hvoigt/qt-hello-world/archive/upstream/0.0.1.tar.gz`. Enter that URL into the "Upload from" field
 * Click "Save changes". __I get a yellow box saying `The file '' has been successfully saved.` and a red box saying `Files could not be expanded: service error: service in progress` Is this an OBS bug?__
+* It seems that these are just cosmetic issues. Click on "Overview". After some time your should see two entries under "Source Files": `_service` (this tells OBS where to download the source tarball from) and `_service:download_url:0.0.1.tar.gz` (the source tarball that OBS has downloaded for you from there).
 
 ## Writing a spec file
 
