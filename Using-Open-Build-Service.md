@@ -152,6 +152,6 @@ __NOTE: The above is NOT working yet. Any help appreciated.__
 
 What would be nice is to see:
 
-> OBS currently supports 'rpm', 'deb' (debian), 'arch', __'AppImage'__ as package formats and 'spec', 'dsc', __'bash script' or '.yml file'__ 'kiwi' (both product and appliances), 'arch', 'preinstallimage' and 'simpleimage' as recipe formats.
+> OBS currently supports 'rpm', 'deb' (debian), 'arch', __'AppImage'__ as package formats and 'spec', 'dsc', __'bash script' or '.yml file'__, 'kiwi' (both product and appliances), 'arch', 'preinstallimage' and 'simpleimage' as recipe formats.
 
 ## Open questions
