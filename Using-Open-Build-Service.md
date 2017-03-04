@@ -74,7 +74,67 @@ In order for OBS to build source code, you need to create a package, and upload 
 * Click "Save changes". __I get a yellow box saying `The file '' has been successfully saved.` and a red box saying `Files could not be expanded: service error: service in progress` Is this an OBS bug?__
 * It seems that these are just cosmetic issues. Click on "Overview". After some time your should see two entries under "Source Files": `_service` (this tells OBS where to download the source tarball from) and `_service:download_url:0.0.1.tar.gz` (the source tarball that OBS has downloaded for you from there).
 
+At this point you will see, on the right-hand side of the page, `AppImage | x86_64 | broken`. It has the status "broken" because we didn't tell OBS yet how to compile that source package. This will be covered in the next section.
+
 ## Writing a spec file
+
+In order for OBS to compile the source code contained in the tarball, we need to tell it how to compile it. Essentially you have to do what you would have to to to create an rpm file, namely, write a spec file. This is great for projects that want to generate rpms anyway but __(personal opinion) overly complicated if you just want to build AppImages and never have had exposure to spec files before__.
+
+A spec file is conceptually similar to a `.travis.yml` file that you might know from building on `Travis CI`. Compared to a `.travis.yml` file, however, it does not handle any aspects related to the build environment itself (e.g., which distribution to build on), as these are handled by OBS outside of the spec file. Also, the spec file appears to be much more rigid in the sense that you can't just put in arbitrary bash commands as you would with a `.travis.yml` file.
+
+__Section to be written (HELPME)__
+
+So, to write a minimal spec file to build the Qt "hello world" source code we configured above, do the following:
+
+* Click on "Add file"
+* Enter Filename `helloworld.spec`
+* Click "Save changes". __I get a yellow box saying `The file 'helloworld.spec' has been successfully saved.` and a red box saying `Files could not be expanded: service error: service in progress` Is this an OBS bug?__
+* It seems that these are just cosmetic issues. Click on "Overview". 
+* Click on "helloworld.spec`
+* In the box next to "1" (this is acually a text editor in disguise, why is the box only one line?) enter
+
+```
+Summary: 		Unused Description
+Name: 			helloworld
+BuildRequires:	libqt5-qtbase-devel
+Version: 		0.0.1
+Release: 		1
+License: 		GPL+
+Group: 			Development/Tools
+Source0: 		%{version}.tar.gz
+
+BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
+
+%description
+%{summary}
+
+%prep
+# http://pkgbuild.sourceforge.net/spec-files.txt
+# Can I get rid of the hardcoded path, and use whatever the tarball contains?
+%setup -n qt-hello-world-upstream-0.0.1
+
+%build
+qmake-qt5 PREFIX=/usr
+make -j4
+
+%install
+make INSTALL_ROOT=$RPM_BUILD_DIR/install-root install
+# FIXME: "make: Nothing to be done for 'install'."
+# So it seems I need to find where the binaries are and copy them in place by hand.
+# But how?
+
+%files
+%defattr(-,root,root)
+# QUESTION: Can't the files be determined automatically?
+# I want everything in $RPM_BUILD_ROOT.
+# E.g., somehting like "find $RPM_BUILD_ROOT"
+# How do I figure out what to put here?
+%{_bindir}/%{name}
+%{_datadir}/applications/%{name}.desktop
+%{_datadir}/pixmaps/%{name}.png
+```
+
+__NOTE: The above is NOT working yet. Any help appreciated.__
 
 ## Inspecting the results
 
