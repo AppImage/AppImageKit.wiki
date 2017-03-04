@@ -95,31 +95,39 @@ So, to write a minimal spec file to build the Qt "hello world" source code we co
 * In the box next to "1" (this is acually a text editor in disguise, why is the box only one line?) enter
 
 ```
-Summary: 		Unused Description
-Name: 			helloworld
-BuildRequires:	libqt5-qtbase-devel
-Version: 		0.0.1
-Release: 		1
-License: 		GPL+
-Group: 			Development/Tools
-Source0: 		%{version}.tar.gz
+Summary:        Unused Description
+Name:           qt-hello-world
+Version:        0.0.1
+Release:        1
+License:        GPL+
+Group:          Development/Tools
+Source0:        %{version}.tar.gz
+BuildRequires:	qt-devel >= 4.4
 
-BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
+BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
+
+%define is_fedora %(test -e /etc/fedora-release && echo 1 || echo 0)
+%define qmake qmake
+%if %is_fedora
+%define qmake qmake-qt4
+%endif
 
 %description
-%{summary}
+Qt Hello World
 
 %prep
 # http://pkgbuild.sourceforge.net/spec-files.txt
 # Can I get rid of the hardcoded path, and use whatever the tarball contains?
-%setup -n qt-hello-world-upstream-0.0.1
+%setup -q -n %{name}-upstream-%{version}
 
 %build
-qmake-qt5 PREFIX=/usr
-make -j4
+%qmake
+%{__make}
 
 %install
-make INSTALL_ROOT=$RPM_BUILD_DIR/install-root install
+#%make_install INSTALL_ROOT=$RPM_BUILD_DIR/install-root install
+mkdir -p $RPM_BUILD_ROOT/%{_bindir}
+find -executable -iname '*%{name}*' -exec mv {} $RPM_BUILD_ROOT/%{_bindir}/ \;
 # FIXME: "make: Nothing to be done for 'install'."
 # So it seems I need to find where the binaries are and copy them in place by hand.
 # But how?
@@ -131,11 +139,11 @@ make INSTALL_ROOT=$RPM_BUILD_DIR/install-root install
 # E.g., somehting like "find $RPM_BUILD_ROOT"
 # How do I figure out what to put here?
 %{_bindir}/%{name}
-%{_datadir}/applications/%{name}.desktop
-%{_datadir}/pixmaps/%{name}.png
+#%{_datadir}/applications/%{name}.desktop
+#%{_datadir}/pixmaps/%{name}.png
 ```
 
-__NOTE: The above is NOT working yet. Any help appreciated.__
+__NOTE: The above is NOT working yet. A rpm but no AppImage gets built. Any help appreciated.__
 
 ## Inspecting the results
 
