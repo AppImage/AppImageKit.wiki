@@ -28,7 +28,7 @@ There are different ways to build AppImages. Why is using Open Build Service int
 
 This page describes how to use the public [openSUSE Build Service](https://build.opensuse.org/) instance. If you use your own instance, things will probably be similar but may not be identical.
 
-To set up an account, go to https://build.opensuse.org/ and click on "Sign Up" in the upper-right corner. You will be redirected to a registration page on novell.com (which, like [SUSE](https://www.suse.com), belongs to [Micro Focus](https://www.microfocus.com) (a company less known compared to SUSE itself, and being in the process of being merged with [HP Enterprise](https://www.hpe.com) - so now you know there's significant corporate backing behind OBS).
+To set up an account, go to https://build.opensuse.org/ and click on "Sign Up" in the upper-right corner. You will be redirected to a registration page on novell.com (which, like [SUSE](https://www.suse.com), belongs to [Micro Focus](https://www.microfocus.com), a less-known company that is in the process of being merged with [HP Enterprise](https://www.hpe.com) - so now you know there's significant corporate backing behind OBS).
 
 ## Setting up an AppImage target for the project
 
