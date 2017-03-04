@@ -1,5 +1,7 @@
 # Using Open Build Service
 
+This page descibes how to use Open Build Service to generate AppImages.
+
 ## Introduction
 
 ### Purpose of this page
