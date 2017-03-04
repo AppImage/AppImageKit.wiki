@@ -102,15 +102,11 @@ Release:        1
 License:        GPL+
 Group:          Development/Tools
 Source0:        %{version}.tar.gz
-BuildRequires:	qt-devel >= 4.4
+BuildRequires:  pkgconfig(Qt5Core)
 
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
-%define is_fedora %(test -e /etc/fedora-release && echo 1 || echo 0)
-%define qmake qmake
-%if %is_fedora
-%define qmake qmake-qt4
-%endif
+%define qmake qmake-qt5
 
 %description
 Qt Hello World
