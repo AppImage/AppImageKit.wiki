@@ -28,17 +28,36 @@ There are different ways to build AppImages. Why is using Open Build Service int
 
 This page describes how to use the public [openSUSE Build Service](https://build.opensuse.org/) instance. If you use your own instance, things will probably be similar but may not be identical.
 
-To set up an account, go to https://build.opensuse.org/ and click on "Sign Up" in the upper-right corner. You will be redirected to a registration page on novell.com (which, like [SUSE](https://www.suse.com), belongs to [Micro Focus](https://www.microfocus.com), a less-known company that is in the process of being merged with [HP Enterprise](https://www.hpe.com) - so now you know there's significant corporate backing behind OBS).
+* To set up an account, go to https://build.opensuse.org/ and click on "Sign Up" in the upper-right corner. You will be redirected to a registration page on novell.com (which, like [SUSE](https://www.suse.com), belongs to [Micro Focus](https://www.microfocus.com), a less-known company that is in the process of being merged with [HP Enterprise](https://www.hpe.com) - so now you know there's significant corporate backing behind OBS)
+
+* Once you have an account, log in using it and click on "Home Project" in the upper-right corner. Every user has a home project. Think if it as a collection of source code packages that you build AppImages (and possibly other types of packages) from. Later on, you can add additional projects, and invite collaborators to them
 
 ## Setting up an AppImage target for the project
 
-Currently (March 2017) the AppImage support in OBS is somewhat hidden since it is not ready for prime time yet. To enable a target for AppImage, you need to:
+You need to tell OBS that for all source code packages in your home project you want to generate AppImages. Currently (March 2017) the AppImage support in OBS is somewhat hidden since it is not ready for prime time yet. So it is not yet in the GUI but can be enabled manually. To enable a target for AppImage, you need to:
 
-
+* Go to your home project
+* Click on "Advanced"
+* Click on "Meta"
+* Copy and paste the following:
 
 ```
-
+<project name="home:YOURUSERNAME">
+  <title>YOURUSERNAME</title>
+  <description/>
+  <person userid="YOURUSERNAME" role="maintainer"/>
+  <publish>
+    <enable/>
+  </publish>
+  <repository name="AppImage">
+    <path project="science" repository="openSUSE_Leap_42.1"/>
+    <path project="CrossToolchain:avr" repository="openSUSE_Leap_42.1"/>
+    <path project="OBS:AppImage" repository="AppImage"/>
+    <arch>x86_64</arch>
+  </repository>
+</project>
 ```
+Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
 
 ## Uploading source code
 
