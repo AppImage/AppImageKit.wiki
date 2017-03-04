@@ -12,7 +12,17 @@ In March 2017, [adrianS](https://github.com/adrianschroeter) from the Open Build
 
 ### What is Open Build Service
 
-Open Build Service (OBS) is a platform for software developers that simplifies creation and compilation of native packages for many distributions Linux distributions. Users can easily set up [personal package archives (PPAs)](https://en.wikipedia.org/wiki/Personal_Package_Archive) and distribute their software this way. It is free software and licensed under the terms of the General Public License.
+[Open Build Service](http://openbuildservice.org/) is a generic system to build and distribute packages from sources in an automatic, consistent and reproducible way. It allows you to build software for various package formats and distributions. Now it can also build AppImages that run on a variety of distributions.
+
+The [openSUSE Build Service](https://build.opensuse.org/) is the public instance of the Open Build Service (OBS). This infrastructure can can be used for free by open source projects. However, you are not limited to it - you can set up your own Open Build Service instance if you like.
+
+### Differences to other methods of building AppImages
+
+There are different ways to build AppImages. Why is using Open Build Service interesting?
+
+* If you are already using Open Build Service, then _also_ generating an AppImage should be straightforward
+* You can use the public [openSUSE Build Service](https://build.opensuse.org/) instance and use the existing infrastructure to build and distribute your AppImage (for open source projects only)
+* You can build AppImages in "automatic, consistent and reproducible way". This means that unlike when you build your AppImages on, e.g., Travis CI, where you can pull in arbitrarily changing build dependencies and AppImage ingredients from the net, your builds on Open Build Service can only use build dependencies and AppImage ingredients that have their source code in distribution repositories or on Open Build Service. While this may be a limitation in some cases (e.g., for agile/continuous builds), it means that the build result is much more reproducible.
 
 ## Setting up an account and a project
 
