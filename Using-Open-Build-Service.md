@@ -55,8 +55,6 @@ You need to tell OBS that for all source code packages in your home project you 
     <enable/>
   </publish>
   <repository name="AppImage">
-    <path project="science" repository="openSUSE_Leap_42.1"/>
-    <path project="CrossToolchain:avr" repository="openSUSE_Leap_42.1"/>
     <path project="OBS:AppImage" repository="AppImage"/>
     <arch>x86_64</arch>
   </repository>
