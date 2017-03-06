@@ -48,6 +48,25 @@ sys.path = [ prefix+s for s in sys.path if not s.startswith(prefix) ]
 
 This works because `sys.path[0]` contains the directory from which Python was launched.
 
+## Avoid `ctypes.util.find_library`
+
+The usual way that many wrapper libraries search for system libraries is via ctypes own function which on normal systems returns the .so filename. so in the case of VidCutter, for example:
+
+```
+import ctypes.util
+sofile = ctypes.util.find_library('mpv')
+```
+
+the value of sofile should return as libmpv.so.1 but within the AppDir folder structure, and thus the resulting AppImage, this wouldn't work, returning None. It seems like `ctypes.util.find_library` isn't AppImage friendly (only searches outside of, but not inside the AppImage).You can work around it with a simple exception clause hardcoding the lib's filename like so:
+
+```
+sofile = ctypes.util.find_library('mpv')
+if sofile is None:
+    sofile = 'libmpv.so.1'
+```
+
+Please see https://github.com/ozmartian/vidcutter/issues/12 for more information.
+
 ## References
 
 Also see https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial
