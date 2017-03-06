@@ -101,6 +101,7 @@ License:        GPL+
 Group:          Development/Tools
 Source0:        %{version}.tar.gz
 BuildRequires:  pkgconfig(Qt5Core)
+BuildRequires:  libQt5Widgets-devel
 
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
@@ -119,12 +120,27 @@ Qt Hello World
 %{__make}
 
 %install
-#%make_install INSTALL_ROOT=$RPM_BUILD_DIR/install-root install
-mkdir -p $RPM_BUILD_ROOT/%{_bindir}
-find -executable -iname '*%{name}*' -exec mv {} $RPM_BUILD_ROOT/%{_bindir}/ \;
+# %make_install INSTALL_ROOT=%{buildroot}
 # FIXME: "make: Nothing to be done for 'install'."
 # So it seems I need to find where the binaries are and copy them in place by hand.
-# But how?
+mkdir -p $RPM_BUILD_ROOT/%{_bindir}
+find -executable -iname '*%{name}*' -exec mv {} $RPM_BUILD_ROOT/%{_bindir}/ \;
+find -executable -iname '*.desktop' -exec mv {} $RPM_BUILD_ROOT/ \;
+
+# AppImage generation fails if there is no desktop file
+mkdir -p $RPM_BUILD_ROOT/%{_datadir}/applications/
+cat > $RPM_BUILD_ROOT/%{_datadir}/applications/%{name}.desktop <<EOF
+[Desktop Entry]
+Name=QtHelloWorld
+Exec=qt-hello-world
+Type=Application
+Categories=Development;
+Icon=qt-hello-world
+EOF
+
+# Just a dummy for now. Should place a real icon here
+mkdir -p $RPM_BUILD_ROOT/%{_datadir}/pixmaps/
+touch $RPM_BUILD_ROOT/%{_datadir}/pixmaps/%{name}.png
 
 %files
 %defattr(-,root,root)
@@ -133,11 +149,13 @@ find -executable -iname '*%{name}*' -exec mv {} $RPM_BUILD_ROOT/%{_bindir}/ \;
 # E.g., somehting like "find $RPM_BUILD_ROOT"
 # How do I figure out what to put here?
 %{_bindir}/%{name}
-#%{_datadir}/applications/%{name}.desktop
-#%{_datadir}/pixmaps/%{name}.png
+%{_datadir}/applications/%{name}.desktop
+%{_datadir}/pixmaps/%{name}.png
 ```
 
-__NOTE: The above is NOT working yet. A rpm but no AppImage gets built. Any help appreciated.__
+__NOTE: The above is NOT working yet. A rpm but no AppImage gets built.__
+
+This is because of `ERROR: No sufficient Category definition`.
 
 ## Inspecting the results
 
