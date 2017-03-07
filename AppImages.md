@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **stretchly** [Releases]https://github.com/hovancik/stretchly/releases) (thanks hovancik)
  * **MongoBooser** [Releases](https://mongobooster.com/downloads)
  * **FastQt** [Releases](https://github.com/labsquare/fastQt/releases) (thanks dridk)
  * **esptool-gui** [Continuous builds](http://travis-ci.org/Rodmg/esptool-gui/) (thanks Rodmg)
