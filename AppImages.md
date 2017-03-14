@@ -4,7 +4,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Microsoft PowerShell** [Continuous builds](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **LiveZilla** [Releases](http://www.livezilla.net/downloads/en/)
  * **Caprine** [Releases](https://github.com/sindresorhus/caprine/releases) (thanks sindresorhus)
  * **Dat Desktop** [Releases](https://github.com/datproject/dat-desktop/releases) (thanks maxogden)
  * **ms-teams-linux** [Releases](https://github.com/karmainside/ms-teams-linux) (thanks karmainside)
