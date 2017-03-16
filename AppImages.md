@@ -135,6 +135,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
  * **Ipe** [Releases](https://bintray.com/otfried/generic/ipe)
  * **Fastqt** [0.1 Release](https://github.com/labsquare/fastQt/releases) (thanks dridk)
+ * **Mudlet** [Releases](http://www.mudlet.org/download/)
 
 We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
 
