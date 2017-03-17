@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **flexVDI Client** [Releases](http://flexvdi.com/en/downloads) (thanks Javier Celaya)
  * **Mudlet** [Releases](http://www.mudlet.org/download/#linux?platform=hootsuite)
  * **blubVolley** [Releases](https://www.blub-game.com/download.html)
  * **LiveZilla** [Releases](http://www.livezilla.net/downloads/en/)
