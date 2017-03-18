@@ -6,7 +6,7 @@ This section lists AppImages available for download from upstream projects or ve
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
  * **flexVDI Client** [Releases](http://flexvdi.com/en/downloads) (thanks Javier Celaya)
- * **Mudlet** [Releases](http://www.mudlet.org/download/#linux?platform=hootsuite)
+ * **Mudlet** [Releases](http://www.mudlet.org/download/#linux)
  * **blubVolley** [Releases](https://www.blub-game.com/download.html)
  * **LiveZilla** [Releases](http://www.livezilla.net/downloads/en/)
  * **Caprine** [Releases](https://github.com/sindresorhus/caprine/releases) (thanks sindresorhus)
@@ -138,7 +138,6 @@ This section lists AppImages available for download from upstream projects or ve
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
  * **Ipe** [Releases](https://bintray.com/otfried/generic/ipe)
  * **Fastqt** [0.1 Release](https://github.com/labsquare/fastQt/releases) (thanks dridk)
- * **Mudlet** [Releases](http://www.mudlet.org/download/)
 
 We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
 
