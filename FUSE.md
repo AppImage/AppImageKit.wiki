@@ -26,6 +26,11 @@ yum --enablerepo=epel -y install fuse-sshfs # install from EPEL
 user="$(whoami)"
 usermod -G fuse "$user" 
 ```
+For example, on Armbian 64-bit systems (e.g., for the Pine64) you need to install 32-bit libfuse2 in order to run 32-bit AppImages such as the MuseScore one:
+
+```
+sudo apt install libfuse2:armhf
+```
 
 ## Fallback
 
