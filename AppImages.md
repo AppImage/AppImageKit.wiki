@@ -5,8 +5,8 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
- * **Memory – The Minor Planets** [Releases](https://yousry.itch.io/memory-the-minor-planets) (thanks yousry)
- * **Primitive** [Releases](https://tebell.itch.io/primitive) (thanks tebell)
+ * **Memory – The Minor Planets** [Releases on twitch.io](https://yousry.itch.io/memory-the-minor-planets) (thanks yousry)
+ * **Primitive** [Releases on twitch.io](https://tebell.itch.io/primitive) (thanks tebell)
  * **Glorious Glacier Grotto** [Releases](https://github.com/Vladar4/ng2gggrotto) (thanks Vladar4)
  * **flexVDI Client** [Releases](http://flexvdi.com/en/downloads) (thanks Javier Celaya)
  * **Mudlet** [Releases](http://www.mudlet.org/download/#linux)
