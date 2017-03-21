@@ -94,3 +94,16 @@ And thats it, at least is a start point.
 Here is my app.image [Visor.appimage](https://1drv.ms/u/s!AufbFCIDWaNThjdnOyxry5S6D3t1) you can decompress and see how is the structure.
 
 AppImage is really great. 
+
+## Mono runtimes
+
+These are all but documented:
+
+* https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.12-amd64.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.12-armel.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.12-armhf.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.12-i386.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.17-arm64.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.17-ppc64el.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-macos-10.7-amd64.zip
+* https://download.mono-project.com/runtimes/raw/4.8.0-macos-10.7-i386.zip
