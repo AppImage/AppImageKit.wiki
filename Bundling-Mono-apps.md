@@ -97,7 +97,7 @@ AppImage is really great.
 
 ## Mono runtimes
 
-These are all but documented:
+These are all but documented and seemingly _cannot_ be downloaded using a normal browser but `wget`. It is almost like Microsoft is actively hiding them:
 
 * https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.12-amd64.zip
 * https://download.mono-project.com/runtimes/raw/4.8.0-linux-libc2.12-armel.zip
