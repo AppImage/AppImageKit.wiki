@@ -95,6 +95,25 @@ Here is my app.image [Visor.appimage](https://1drv.ms/u/s!AufbFCIDWaNThjdnOyxry5
 
 AppImage is really great. 
 
+## Another approach using ENVs
+
+According to http://stackoverflow.com/questions/14452550/how-can-i-configure-mono-to-use-the-correct-paths-to-etc-directory-when-the-pre someone was able to get this working. It turns out there are a number of variables that need to be set to make the relocation work correctly. The following code assumes the mono installation was moved to ${PKG_DIR}. Some of these may not be necessary:
+
+```
+export LD_LIBRARY_PATH=$PKG_DIR/lib64:$PKG_DIR/lib:$LD_LIBRARY_PATH
+export LD_RUN_PATH=$LD_LIBRARY_PATH
+export PKG_CONFIG_PATH=$PKG_DIR/lib64/pkgconfig:$PKG_CONFIG_PATH
+export MONO_GAC_PREFIX=${PKG_DIR}
+export MONO_PATH=${PKG_DIR}/lib/mono/4.0:${PKG_DIR}/lib/mono/3.5:${PKG_DIR}/lib/mono/2.0:${PKG_DIR}/lib/mono/compat-2.0
+export MONO_CONFIG=${PKG_DIR}/etc/mono/config
+export MONO_CFG_DIR=${PKG_DIR}/etc
+export C_INCLUDE_PATH=${PKG_DIR}/include
+export ACLOCAL_PATH=${PKG_DIR}/share/aclocal
+export FONTCONFIG_PATH=${PKG_DIR}/etc/fonts
+export XDG_DATA_HOME=${PKG_DIR}/etc/fonts
+export MONO_REGISTRY_PATH=~/.mono/registry
+```
+
 ## Mono runtimes
 
 These are all but documented and seemingly _cannot_ be downloaded using a normal browser but `wget`. It is almost like Microsoft is actively hiding them:
