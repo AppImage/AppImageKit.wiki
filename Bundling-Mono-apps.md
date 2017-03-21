@@ -44,3 +44,49 @@ rm DLLS
 ```
 
 Please edit this page if you know more.
+
+__I success do a app.image from my C#/Gtk# mono app. (by hand)__
+1. Download a runtime from mono servers https://download.mono-project.com/runtimes/raw/ in my case 4.8.0-linux-libc2.12-i386.zip
+
+2. The Zip file has 3 folder (etc, lib, bin), put lib/ and bin/ under AppDir/usr/ and etc/ folder in AppDir
+3. make AppDir/usr/bin/mono executable
+4. In my case aditionally y grab the GTK# libs from ubuntu packages and put in AppDir/usr/lib/cli
+5. __Important__: Edit all Dll Maping of GTK# libs ([info](http://www.mono-project.com/docs/advanced/pinvoke/dllmap/)) and remove the absolute path.
+
+The File gtk-sharp.dll.config has:
+```
+<configuration>
+  <dllmap dll="libglib-2.0-0.dll" target="libglib-2.0.so.0"/>
+  <dllmap dll="libgobject-2.0-0.dll" target="libgobject-2.0.so.0"/>
+  <dllmap dll="libatk-1.0-0.dll" target="libatk-1.0.so.0"/>
+  <dllmap dll="libgtk-win32-2.0-0.dll" target="libgtk-x11-2.0.so.0"/>
+  <dllmap dll="gtksharpglue-2" target="/usr/lib/cli/gtk-sharp-2.0/libgtksharpglue-2.so"/>
+  <dllmap dll="glibsharpglue-2" target="/usr/lib/cli/glib-sharp-2.0/libglibsharpglue-2.so"/>
+</configuration>
+```
+Remove the absolute path.
+
+```
+<configuration>
+  <dllmap dll="libglib-2.0-0.dll" target="libglib-2.0.so.0"/>
+  <dllmap dll="libgobject-2.0-0.dll" target="libgobject-2.0.so.0"/>
+  <dllmap dll="libatk-1.0-0.dll" target="libatk-1.0.so.0"/>
+  <dllmap dll="libgtk-win32-2.0-0.dll" target="libgtk-x11-2.0.so.0"/>
+  <dllmap dll="gtksharpglue-2" target="libgtksharpglue-2.so"/>
+  <dllmap dll="glibsharpglue-2" target="libglibsharpglue-2.so"/>
+</configuration>
+```
+6. Create a bash that set the MONO_PATH environment variable and the LD_PATH_LIBRARY to add de folder where library has, for example in my script:
+
+```
+#!/bin/bash
+echo "Ejecutando VisorDatosTaco en ${0}"
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:./lib/mono/4.5:./lib/cli/gtk-sharp-2.0:./lib/cli/atk-sharp-2.0:./lib/cli/gdk-sharp-2.0:./lib/cli/glade-sharp-2.0:./lib/cli/glib-sharp-2.0:./lib/cli/gtk-dotnet-2.0:./lib/cli/pango-sharp-2.0:./lib/cli/webkit-sharp-1.1
+export MONO_PATH=./lib/mono/4.5:./lib/cli/gtk-sharp-2.0:./lib/cli/atk-sharp-2.0:./lib/cli/gdk-sharp-2.0:./lib/cli/glade-sharp-2.0:./lib/cli/glib-sharp-2.0:./lib/cli/gtk-dotnet-2.0:./lib/cli/pango-sharp-2.0:./lib/cli/webkit-sharp-1.1
+MONO_LOG_LEVEL=debug ./bin/mono --config ../etc/mono/config ./local/bin/VisorDatosTaco.exe
+```
+And thats it, at least is a start point.
+
+Here is my app.image [Visor.appimage](https://1drv.ms/u/s!AufbFCIDWaNThjdnOyxry5S6D3t1) you can decompress and see how is the structure.
+
+AppImage is really great. 
