@@ -45,6 +45,10 @@ rm DLLS
 
 Please edit this page if you know more.
 
+## Reader comments
+
+### @Juniorsnet reports
+
 __I success do a app.image from my C#/Gtk# mono app. (by hand)__
 1. Download a runtime from mono servers https://download.mono-project.com/runtimes/raw/ in my case 4.8.0-linux-libc2.12-i386.zip
 
