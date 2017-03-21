@@ -7,6 +7,8 @@ This section lists AppImages available for download from upstream projects or ve
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
  * **Carrot Man** [Releases on twitch.io](https://yousry.itch.io/carrot-man) (thanks yousry) (needs glibc++ 3.4.22)
  * **Memory – The Minor Planets** [Releases on twitch.io](https://yousry.itch.io/memory-the-minor-planets) (thanks yousry)
+ * **Salt My Meat** [Releases on twitch.io](https://tebell.itch.io/salt-my-meat/) (thanks tebell)
+ * **Universal Love** [Releases on twitch.io](https://tebell.itch.io/universal-love/) (thanks tebell)
  * **Primitive** [Releases on twitch.io](https://tebell.itch.io/primitive) (thanks tebell)
  * **Glorious Glacier Grotto** [Releases](https://github.com/Vladar4/ng2gggrotto) (thanks Vladar4)
  * **flexVDI Client** [Releases](http://flexvdi.com/en/downloads) (thanks Javier Celaya)
