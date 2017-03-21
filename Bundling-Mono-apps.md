@@ -108,4 +108,4 @@ These are all but documented and seemingly _cannot_ be downloaded using a normal
 * https://download.mono-project.com/runtimes/raw/4.8.0-macos-10.7-amd64.zip
 * https://download.mono-project.com/runtimes/raw/4.8.0-macos-10.7-i386.zip
 
-Apparently these are originally meant for a tool called `mkbundle` which is supposed to do a very similar thing like AppImage but often fails at doing the job: https://forum.ubuntuusers.de/topic/monodevelop-mkbundle-bug-tipp/
+Apparently these are originally meant for a tool called `mkbundle` which is supposed to do a very similar thing like AppImage but often fails at doing the job: https://forum.ubuntuusers.de/topic/monodevelop-mkbundle-bug-tipp/ Can AppImage succeed where `mkbundle` fails?
