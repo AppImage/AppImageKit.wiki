@@ -172,7 +172,7 @@ __NOTE: This is the former way how to build inside of OBS. It still works, but i
 
 At this point you will see, on the right-hand side of the page, `AppImage | x86_64 | broken`. It has the status "broken" because we didn't tell OBS yet how to compile that source package. This will be covered in the next section.
 
-## Writing a spec file
+### Writing a spec file
 
 In order for OBS to compile the source code contained in the tarball, we need to tell it how to compile it. Essentially you have to do what you would have to to to create an rpm file, namely, write a spec file. This is great for projects that want to generate rpms anyway but __(personal opinion) overly complicated if you just want to build AppImages and never have had exposure to spec files before__.
 
