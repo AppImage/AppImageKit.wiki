@@ -62,35 +62,35 @@ You need to tell OBS that for all source code packages in your home project you 
 ```
 Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
 
-## Use native appimage build support
+## Use native AppImage build support
 
-In order to build an appimage you need to provide a file called "appimage.yml". Since OBS needs to prepare the build, meaning getting all required resource before 
+In order to build an AppImage you need to provide a file called `appimage.yml`. Since OBS needs to prepare the build, meaning getting all required resource before 
 being able to initiate it. This is needed to track changes and therefore
 to find out if a rebuild is needed. Also to provide the resource in a secured
 and reproducible environment without network access.
 
-The build: section can be used to define resources which are required to build.
-This can be binary packages (eg rpm, arch or deb files) or URLs to any other
-SCM or file.
+The `build:` section can be used to define resources which are required to build.
+This can be binary packages (e.g., rpm, arch or deb files) or URLs to any other
+source control management systems or file.
 
 The binary packages listed in the build section get installed to the build 
-environment, but not extracted into the appimage root. 
-The packages listed in the ingrediants section get not installed into the 
-build environment (FIXME: not yet true), but get extracted in the appimage root.
+environment, but not extracted into the AppDir. 
+The packages listed in the ingredients section get not installed into the 
+build environment (FIXME: not yet true), but get extracted in the AppDir.
 
-URLs for a supported scm (git, svn, cvs, hg, bzr) get handled via the appimage
+URLs for a supported source control management systems (git, svn, cvs, hg, bzr) get handled via the appimage
 source service, part of obs-service-tar_scm. It is downloading the sources 
 and provides them to the build system as directory structure.
 
-(FIXME: not yet implemented) URLs to files get handled via the download_files
+(__FIXME:__ not yet implemented) URLs to files get handled via the download_files
 source service. It is handy to provide single files to the build.
 
-Scripts can be executed in the form of a "Recipe" file or using the script
-hooks of the appimage.yml file.
+Scripts can be executed in the form of a `Recipe` file or using the script
+hooks of the `appimage.yml` file.
 
 Please note: It is optional to either
 
-* Create the appimage root via packages by using the ingrediants section.
+* Create the appimage root via packages by using the ingredients section.
   This is esp. useful for larger software, because it avoid the need of a
   recompilation and just repackages the content of binary packages.
 
@@ -101,18 +101,18 @@ But both approaches can also get combined if wanted.
 
 ### Example appimage.yml file. 
 
-Please note that it uses the following environement variables which are provided
+Please note that it uses the following environment variables which are provided
 in the build system:
 
-BUILD_SOURCE_DIR: The absolute directory name where all source files or directories are hosted
-BUILD_APPDIR: The directory which will get packaged as AppImage file
-
+* `BUILD_SOURCE_DIR`: The absolute directory name where all source files or directories are hosted
+* `BUILD_APPDIR`: The directory which will get packaged as AppImage file
 
 ### Most simple example
 
-This APPIMAGE_NAME application will get package into an .AppImage file just
-by installing the RPM_PACKAGE_NAME . The binary can get patched automatically
-when using the binpatch option
+This `APPIMAGE_NAME` application will get package into an `.AppImage` file just
+by installing the `RPM_PACKAGE_NAME`. The binary can get patched automatically
+when using the `binpatch: true` option
+
 ```
 app: APPIMAGE_NAME
 # binpatch: true
@@ -123,6 +123,7 @@ ingredients:
 ```
 
 ### Simple example building from source
+
 ```
 app: QtQuickApp
 
@@ -158,8 +159,7 @@ build:
 
 ## Using a standard rpm package built to create also an AppImage
 
-NOTE: This is the former way how to build inside of OBS. It still works, but it is not the recommended way anymore. 
-In order to use this hook, you need to create a package, and upload source code into it. To do this:
+__NOTE: This is the former way how to build inside of OBS. It still works, but it is not the recommended way anymore.__ In order to use this hook, you need to create a package, and upload source code into it. To do this:
 
 * Go to your home project
 * Click on "Create package"
