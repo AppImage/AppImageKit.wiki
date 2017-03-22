@@ -108,7 +108,7 @@ BUILD_SOURCE_DIR: The absolute directory name where all source files or director
 BUILD_APPDIR: The directory which will get packaged as AppImage file
 
 
-=== Most simple example
+### Most simple example
 
 This APPIMAGE_NAME application will get package into an .AppImage file just
 by installing the RPM_PACKAGE_NAME . The binary can get patched automatically
@@ -122,7 +122,7 @@ ingredients:
     - RPM_PACKAGE_NAME
 ```
 
-=== Simple example building from source
+### Simple example building from source
 ```
 app: QtQuickApp
 
@@ -141,7 +141,7 @@ script:
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -bundle-non-qt-libs -verbose=3
   - find $BUILD_APPDIR -executable -type f -exec ldd {} \; | grep ' => /usr' | cut -d ' ' -f 2-3 | sort | uniq
 ```
-=== Options inside of the build section
+### Options inside of the build section
 
 Note: you can add multiple items in the sections.
 ```
