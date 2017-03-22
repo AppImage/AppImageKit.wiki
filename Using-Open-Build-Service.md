@@ -67,7 +67,7 @@ Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
 In order to build an appimage you need to provide a file called "appimage.yml". Since OBS needs to prepare the build, meaning getting all required resource before 
 being able to initiate it. This is needed to track changes and therefore
 to find out if a rebuild is needed. Also to provide the resource in a secured
-and reproducable environment without network access.
+and reproducible environment without network access.
 
 The build: section can be used to define resources which are required to build.
 This can be binary packages (eg rpm, arch or deb files) or URLs to any other
@@ -75,7 +75,7 @@ SCM or file.
 
 The binary packages listed in the build section get installed to the build 
 environment, but not extracted into the appimage root. 
-The packges listed in the ingrediant sections get not installed into the 
+The packages listed in the ingrediants section get not installed into the 
 build environment (FIXME: not yet true), but get extracted in the appimage root.
 
 URLs for a supported scm (git, svn, cvs, hg, bzr) get handled via the appimage
@@ -99,7 +99,7 @@ Please note: It is optional to either
 
 But both approaches can also get combined if wanted.
 
-=== Example appimage.yml file. 
+### Example appimage.yml file. 
 
 Please note that it uses the following environement variables which are provided
 in the build system:
@@ -113,17 +113,17 @@ BUILD_APPDIR: The directory which will get packaged as AppImage file
 This APPIMAGE_NAME application will get package into an .AppImage file just
 by installing the RPM_PACKAGE_NAME . The binary can get patched automatically
 when using the binpatch option
-
+```
 app: APPIMAGE_NAME
 # binpatch: true
 
 ingredients:
   packages:
     - RPM_PACKAGE_NAME
-
+```
 
 === Simple example building from source
-
+```
 app: QtQuickApp
 
 build:
@@ -140,11 +140,11 @@ script:
   - unset QTDIR; unset QT_PLUGIN_PATH ; unset LD_LIBRARY_PATH
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -bundle-non-qt-libs -verbose=3
   - find $BUILD_APPDIR -executable -type f -exec ldd {} \; | grep ' => /usr' | cut -d ' ' -f 2-3 | sort | uniq
-
+```
 === Options inside of the build section
 
 Note: you can add multiple items in the sections.
-
+```
 build:
   packages:
      - [SINGLE BINARY PACKAGE NAME]
@@ -154,7 +154,7 @@ build:
 
   files:
      - [URL TO A RESOURCE]
-
+```
 
 ## Using a standard rpm package built to create also an AppImage
 
