@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **Collate** [Releases](https://collatenotes.com/)
  * **Carrot Man** [Releases on twitch.io](https://yousry.itch.io/carrot-man) (thanks yousry) (needs glibc++ 3.4.22)
  * **Memory – The Minor Planets** [Releases on twitch.io](https://yousry.itch.io/memory-the-minor-planets) (thanks yousry)
  * **Salt My Meat** [Releases on twitch.io](https://tebell.itch.io/salt-my-meat/) (thanks tebell)
