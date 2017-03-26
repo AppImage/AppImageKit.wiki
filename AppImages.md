@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **xLights** [Releases](https://www.adebenham.com/xlights-linux/) (thanks adebenham)
  * **ElectronPass** [Continuous builds](https://travis-ci.org/electronpass/electronpass-desktop) (thanks zigapk)
  * **PrexView Studio** [Releases](https://github.com/prexview/prexview-studio/releases) (thanks prexview)
  * **Belle** [Releases](https://github.com/fr33mind/Belle/releases) (thanks fr33mind)
