@@ -346,3 +346,7 @@ This list can be updated using
 Besides this page, there is no central repository of all AppImages yet.
 
 If there is enough interest, we might provide an "AppImage Hub" where upstreams can point to their AppImage releases in a directory, with aspects like testing on many distributions and possibly certain quality thresholds enforced. Such an "AppImage Hub" would of course be entirely optional, like Docker Hub is to Docker.
+
+## 3rd party websites
+
+* https://www.linux-appimages.org/
