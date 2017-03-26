@@ -67,6 +67,10 @@ if sofile is None:
 
 Please see https://github.com/ozmartian/vidcutter/issues/12 for more information.
 
+## Doing everything in Python
+
+See https://github.com/benoit-pierre/plover/blob/9dc9fd5b2fb29b740eeb40f23d4a0630e8689b77/linux/appimage.sh for an example for how to create everything using Python, including downloading and building Python itself.
+
 ## References
 
 Also see https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial
