@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to this list.
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **easel-driver-linux** for Inventables X-Carve [Releases](https://github.com/mastercactapus/easel-driver-linux/releases) (thanks mastercactapus)
  * **RepRaptor** [Continuous builds](https://travis-ci.org/NeoTheFox/RepRaptor) (thanks NeoTheFox)
  * **EPL-Viz** [Releases](https://github.com/epl-viz/EPL-Viz/releases) (thanks mensinda)
  * **Liri Calculator** [Continuous builds](https://travis-ci.org/lirios/calculator) (thanks pierremtb)
