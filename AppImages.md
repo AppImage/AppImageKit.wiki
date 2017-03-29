@@ -3,7 +3,11 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 ## Upstream AppImages
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
+
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **Snoost Client** [Releases](https://www.snoost.com/about/client/)
+ * **TournamenterApp** [Releases](https://github.com/ivanseidel/TournamenterApp/releases) (thanks ivanseidel)
+ * **Chronos** [Releases](https://github.com/web-pal/Chronos/releases) (thanks Architektor)
  * **Embedded IDE** [Releases](https://github.com/martinribelotta/embedded-ide/releases) (thanks martinribelotta)
  * **CIAA IDE Suite** [Releases](https://github.com/martinribelotta/embedded-ide-builder/releases) (thanks martinribelotta)
  * **easel-driver-linux** for Inventables X-Carve [Releases](https://github.com/mastercactapus/easel-driver-linux/releases) (thanks mastercactapus)
