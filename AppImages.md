@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **InstaTech** [Releases](https://instatech.org/Downloads)
  * **Unreel** [Releases](https://github.com/linux-man/unreel/releases) (thanks linux-man)
  * **gVim** [Releases](https://github.com/vim/vim-appimage/releases) (thanks chrisbra)
  * **Snoost Client** [Releases](https://www.snoost.com/about/client/)
