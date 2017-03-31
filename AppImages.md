@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **Vespucci** [Releases](http://vespucciproject.org/#download)
  * **welle.io** [Continuous builds](https://travis-ci.org/AlbrechtL/welle.io) (thanks AlbrechtL)
  * **Unreel** [Releases](https://github.com/linux-man/unreel/releases) (thanks linux-man)
  * **InstaTech Client** [Releases](https://instatech.org/Downloads)
