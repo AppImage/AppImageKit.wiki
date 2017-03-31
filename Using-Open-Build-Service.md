@@ -187,7 +187,7 @@ Reinstalling the application may fix this problem.
 Aborted
 ```
 
-This is a linuxdeployqt bug.
+This is a bug in linuxdeployqt and/or the Qt used by OBS: https://github.com/probonopd/linuxdeployqt/issues/99 - any help appreciated.
 
 ### Options inside of the build section
 
