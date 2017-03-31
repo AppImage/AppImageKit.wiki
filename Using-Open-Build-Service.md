@@ -106,11 +106,15 @@ in the build system:
 * `BUILD_SOURCE_DIR`: The absolute directory name where all source files or directories are hosted
 * `BUILD_APPDIR`: The directory which will get packaged as AppImage file
 
+__Question:__ Could we replace these by some convention, e.g., `BUILD_SOURCE_DIR = ..`` and `BUILD_APPDIR = .`? This is how the meta `Recipe` for deb-to-AppImage conversion currently works.
+
 ### Most simple example
 
 This `APPIMAGE_NAME` application will get package into an `.AppImage` file just
 by installing the `RPM_PACKAGE_NAME`. The binary can get patched automatically
 when using the `binpatch: true` option
+
+__Question:__ From which repositories can rpms be installed? Only my own or those of all OBS users? Can additional repositories be added?
 
 ```
 app: APPIMAGE_NAME
@@ -141,6 +145,22 @@ script:
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -bundle-non-qt-libs -verbose=3
   - find $BUILD_APPDIR -executable -type f -exec ldd {} \; | grep ' => /usr' | cut -d ' ' -f 2-3 | sort | uniq
 ```
+
+__Question:__ Doing this currently results in
+
+```
+We have no default Recipe file atm, try with post script from yml file
+/usr/src/packages/QtQuickApp-0-x86_64 /usr/src/packages/SOURCES
++ cd '/usr/src/packages/SOURCES//QtQuickApp*'
+/tmp/recipe_script: line 1: cd: /usr/src/packages/SOURCES//QtQuickApp*: No such file or directory
+/usr/src/packages/SOURCES
+/usr/src/packages/QtQuickApp-0-x86_64 /usr/src/packages/SOURCES
+No .desktop file found, skipping AppImage creation
+No live-build result found
+```
+
+Is this a bug?
+
 ### Options inside of the build section
 
 Note: you can add multiple items in the sections.
