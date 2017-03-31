@@ -175,8 +175,19 @@ We have to also upload a file called `_service` containing
 </services>
 ```
 
-
 Is this a bug?
+
+__Note:__ The resulting AppImage is currently broken, saying
+
+```
+root@host:/home/me# /home/me/Downloads/QtQuickApp-0-x86_64.AppImage 
+This application failed to start because it could not find or load the Qt platform plugin "xcb".
+
+Reinstalling the application may fix this problem.
+Aborted
+```
+
+This is a linuxdeployqt bug.
 
 ### Options inside of the build section
 
