@@ -30,13 +30,18 @@ Then, in your AppRun file, set $PYTHONPATH to point at MyNewEnvironment/lib/pyth
 
 Please let me know if there is an easier way to bundle Python apps properly.
 
-## Miniconda
+## Conda
 
 [Miniconda](https://conda.io/miniconda.html) is a version of Python that can run on multiple distributions. It might be a good idea to use that, because it is supposed to be isolated from the Python in the base system (Linux distribution). https://github.com/HelloZeroNet/ZeroBundle/ appears to be using this. Let us know if you try this.
 
-Here is a script that installs FreeCAD using Miniconda:
+Here is a script that installs FreeCAD using Conda:
 
 https://github.com/looooo/FreeCAD_Conda/blob/master/utils/appimage/freecad_app_image.sh
+
+For more information, see
+https://conda-forge.github.io/
+
+It looks like https://conda-forge.github.io/ has grown beyond "just" Python and may evolve into an option to populate any kind of AppDir.
 
 ## AppImages converted from debs
 
