@@ -5,7 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
- * **Stacer** [Releases](hhttps://github.com/oguzhaninan/Stacer/releases) (thanks oguzhaninan)
+ * **Stacer** [Releases](https://github.com/oguzhaninan/Stacer/releases) (thanks oguzhaninan)
  * **Billy** [Releases](https://github.com/haimich/billy/releases) (thanks haimich)
  * **Webrecorder Player** [Releases](https://github.com/webrecorder/webrecorderplayer-electron/releases) (thanks rhizome-ops)
  * **Redmine Tracker** [Releases](https://github.com/Strnadj/redmine_tracker/releases) (thanks Strnadj)
