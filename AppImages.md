@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **OpenTodoList** [Releases](https://www.rpdev.net/wordpress/apps/opentodolist/) (thanks mhoeher)
  * **Dexter Development Environment** [Releases](https://github.com/cfry/dde/releases) (thanks Fry)
  * **Blackmagic Fusion** [Releases](https://www.blackmagicdesign.com/products/fusion)
  * **Stacer** [Releases](https://github.com/oguzhaninan/Stacer/releases) (thanks oguzhaninan)
