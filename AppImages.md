@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **IG:dm Messenger** [Releases](https://github.com/ifedapoolarewaju/igdm/releases) (thanks ifedapoolarewaju)
  * **Stremio** [Beta](http://www.strem.io/four)
  * **gLabels** [Releases](https://travis-ci.org/jimevins/glabels-qt) (thanks jimevins)
  * **OpenTodoList** [Releases](https://www.rpdev.net/wordpress/apps/opentodolist/) (thanks mhoeher)
