@@ -65,7 +65,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **ReliefValve** [Releases](https://github.com/l3laze/ReliefValve/releases) (thanks l3laze)
  * **Nootka** [Releases](http://nootka.sourceforge.net/index.php?L=en&C=down) (thanks seelook)
  * **VioletBug** [Releases](https://github.com/belltown/violetbug/releases) (thanks belltown)
- * **Red Eclipse** [Releases](https://github.com/red-eclipse/base/releases/) (thanks TheAssassin)
+ * **Red Eclipse** [Releases](https://redeclipse.net/wiki/How_to_Install_Red_Eclipse) (thanks TheAssassin)
  * **Appium Desktop** [Releases](https://github.com/appium/appium-desktop/releases) (thanks dpgraham)
  * **nteract** [Releases](https://github.com/nteract/nteract/releases) (thanks rgbkrk)
  * **OpenBlok** [Releases](https://github.com/mmatyas/openblok/releases) (thanks mmatyas)
