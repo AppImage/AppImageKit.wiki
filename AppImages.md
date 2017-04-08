@@ -5,7 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
- * **Beamdog Client** [Releases](http://client.beamdog.com/download/latest) (thanks Alexei Pepers)
+ * **Beamdog Client** [Releases](http://client.beamdog.com/download/latest) (thanks Alexei Pepers) (__bug__ in 2.0.4: `line 43: exec: : not found`)
  * **Patchwork** [Releases](https://github.com/ssbc/patchw) (thanks ssbc)
  * **Subvertise** [Releases](https://github.com/nullism/subvertise/releases) (thanks nullism)
  * **IG:dm Messenger** [Releases](https://github.com/ifedapoolarewaju/igdm/releases) (thanks ifedapoolarewaju)
