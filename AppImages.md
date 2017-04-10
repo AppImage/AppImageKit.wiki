@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **Rakudo Perl 6** [Releases](https://github.com/samcv/rakudo-appimage/releases) (thanks samcv)
  * **Beamdog Client** [Releases](http://client.beamdog.com/download/latest) (thanks Alexei Pepers) (__bug__ in 2.0.4: `line 43: exec: : not found` - please report it to upstream)
  * **Patchwork** [Releases](https://github.com/ssbc/patchw) (thanks ssbc)
  * **Subvertise** [Releases](https://github.com/nullism/subvertise/releases) (thanks nullism)
