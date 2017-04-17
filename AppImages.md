@@ -5,6 +5,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
+ * **Medley** [Releases](http://medleytext.net/)
  * **AnimationMaker** [Releases](https://sourceforge.net/projects/animationmaker/files/) (thanks Artanidos)
  * **WorkFlowy Desktop** [Releases](https://github.com/workflowy/desktop/releases) (thanks jessep)
  * **Rakudo Perl 6** [Releases](https://github.com/samcv/rakudo-appimage/releases) (thanks samcv)
