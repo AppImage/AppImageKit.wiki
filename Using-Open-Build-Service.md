@@ -182,7 +182,32 @@ build:
      - [URL TO A RESOURCE]
 ```
 
+# Continuous builds with GitHub and OBS
+
+If your source code lives on GitHub, then you can set up a mechanism that makes GitHub inform OBS about any changes to the source code, and trigger a rebuild automatically.
+
+A token needs to be generated, this can be done using the `osc` OBS command line client:
+
+```
+sudo apt update && sudo apt install osc # or your package manager's equivalent
+osc token --create
+```
+
+If you have already generated a token in the past, you can show it with
+
+```
+osc token
+```
+
+On the GitHub project page, click on "Settings", then click on "Integrations & services", then click on "Add service", enter "Obs" and select it. For example, for the https://github.com/probonopd/QtQuickApp/ project I had to go to https://github.com/probonopd/QtQuickApp/settings/installations, and corresponding to https://build.opensuse.org/package/show/home:probono/QtQuickApp entered `home:probono` for the project and `QtQuickApp` for in the Package field, as well as the token generated above in the "Token" field.
+
+Now, whenever I do a `git push` to my  https://github.com/probonopd/QtQuickApp project, OBS will build it for me.
+
+__Question:__ Is there a way to include the git commit hash and/or tag in the version OBS uses for the AppImage?
+
 ## Inspecting the results
+
+Be sure to download the resulting AppImage from OBS and test it on your target system(s). It is recommended to test at least on the oldest still-supported Ubuntu LTS, the recent Ubuntu, the oldest still-supported openSUSE Leap, the latest openSUSE Tumbleweed, CentOS 7, and the latest Fedora release (although you may to choose to support different target systems).
 
 ## Ideas for next steps
 
