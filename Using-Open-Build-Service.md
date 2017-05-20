@@ -138,7 +138,6 @@ build:
     - https://github.com/probonopd/QtQuickApp.git
 
 script:
-  - ls /usr/bin/qmak*
   - cp $(which qmake-qt5) $HOME/qmake ; export PATH=$(readlink -f $HOME):$PATH ### FIXME
   - cd $BUILD_SOURCE_DIR/QtQuickApp*
   - qmake-qt5 PREFIX=/usr
