@@ -138,14 +138,15 @@ build:
     - https://github.com/probonopd/QtQuickApp.git
 
 script:
-  - cp $(which qmake-qt5) qmake ; export PATH=$(readlink -f .):$PATH ### FIXME
+  - ls /usr/bin/qmak*
+  - cp $(which qmake-qt5) $HOME/qmake ; export PATH=$(readlink -f $HOME):$PATH ### FIXME
   - cd $BUILD_SOURCE_DIR/QtQuickApp*
   - qmake-qt5 PREFIX=/usr
   - make INSTALL_ROOT=$BUILD_APPDIR install
   - cd $BUILD_APPDIR
   - unset QTDIR; unset QT_PLUGIN_PATH ; unset LD_LIBRARY_PATH
-  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -qmldir=$(readlink -f $BUILD_SOURCE_DIR/QtQuickApp*) -bundle-non-qt-libs -verbose=3
-  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -qmldir=$(readlink -f $BUILD_SOURCE_DIR/QtQuickApp*) -bundle-non-qt-libs -verbose=3
+  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -bundle-non-qt-libs -verbose=2
+  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -bundle-non-qt-libs -verbose=2
   - echo "[Paths]" > usr/bin/qt.conf ### FIXME
   - echo "Prefix=.." >> usr/bin/qt.conf ### FIXME
 ```
@@ -165,16 +166,6 @@ We have to also upload a file called `_service` containing
 -->
 </services>
 ```
-
-Is this a bug?
-
-__Note:__ The resulting AppImage is currently broken, saying
-
-```
-qrc:/main.qml:1 module "QtQuick" version 2.6 is not installed
-```
-
-This is possibly a bug in linuxdeployqt - any help appreciated.
 
 ### Options inside of the build section
 
