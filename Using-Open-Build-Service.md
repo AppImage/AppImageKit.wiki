@@ -182,7 +182,7 @@ build:
      - [URL TO A RESOURCE]
 ```
 
-# Continuous builds with GitHub and OBS
+## Continuous builds with GitHub and OBS
 
 If your source code lives on GitHub, then you can set up a mechanism that makes GitHub inform OBS about any changes to the source code, and trigger a rebuild automatically.
 
