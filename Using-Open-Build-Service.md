@@ -138,25 +138,16 @@ build:
     - https://github.com/probonopd/QtQuickApp.git
 
 script:
+  - cp $(which qmake-qt5) qmake ; export PATH=$(readlink -f .):$PATH ### FIXME
   - cd $BUILD_SOURCE_DIR/QtQuickApp*
   - qmake-qt5 PREFIX=/usr
   - make INSTALL_ROOT=$BUILD_APPDIR install
+  - cd $BUILD_APPDIR
   - unset QTDIR; unset QT_PLUGIN_PATH ; unset LD_LIBRARY_PATH
-  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -bundle-non-qt-libs -verbose=3
-  - find $BUILD_APPDIR -executable -type f -exec ldd {} \; | grep ' => /usr' | cut -d ' ' -f 2-3 | sort | uniq
-```
-
-__Question:__ Doing this currently results in
-
-```
-We have no default Recipe file atm, try with post script from yml file
-/usr/src/packages/QtQuickApp-0-x86_64 /usr/src/packages/SOURCES
-+ cd '/usr/src/packages/SOURCES//QtQuickApp*'
-/tmp/recipe_script: line 1: cd: /usr/src/packages/SOURCES//QtQuickApp*: No such file or directory
-/usr/src/packages/SOURCES
-/usr/src/packages/QtQuickApp-0-x86_64 /usr/src/packages/SOURCES
-No .desktop file found, skipping AppImage creation
-No live-build result found
+  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -qmldir=$(readlink -f $BUILD_SOURCE_DIR/QtQuickApp*) -bundle-non-qt-libs -verbose=3
+  - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -qmldir=$(readlink -f $BUILD_SOURCE_DIR/QtQuickApp*) -bundle-non-qt-libs -verbose=3
+  - echo "[Paths]" > usr/bin/qt.conf ### FIXME
+  - echo "Prefix=.." >> usr/bin/qt.conf ### FIXME
 ```
 
 We have to also upload a file called `_service` containing
@@ -180,14 +171,10 @@ Is this a bug?
 __Note:__ The resulting AppImage is currently broken, saying
 
 ```
-root@host:/home/me# /home/me/Downloads/QtQuickApp-0-x86_64.AppImage 
-This application failed to start because it could not find or load the Qt platform plugin "xcb".
-
-Reinstalling the application may fix this problem.
-Aborted
+qrc:/main.qml:1 module "QtQuick" version 2.6 is not installed
 ```
 
-This is a bug in linuxdeployqt and/or the Qt used by OBS: https://github.com/probonopd/linuxdeployqt/issues/99 - any help appreciated.
+This is possibly a bug in linuxdeployqt - any help appreciated.
 
 ### Options inside of the build section
 
