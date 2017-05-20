@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **QNapi** [Releases](https://github.com/QNapi/qnapi/releases) (thanks krzemin)
  * **Unicode Converter** [Releases](https://github.com/nirooj56/unicode/releases) (thanks [Cycotech Inc.](http://cycotech.github.io/))
  * **Webcamoid** [Releases](https://github.com/webcamoid/webcamoid/releases) (thanks hipersayanX)
  * **Plover** [Releases](https://github.com/openstenoproject/plover/releases) (thanks benoit-pierre)
