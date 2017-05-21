@@ -10,7 +10,7 @@ This page is about using Open Build Service to generate AppImages. This is a wor
 
 ### Current state
 
-In March 2017, [adrianS](https://github.com/adrianschroeter) from the Open Build Service project has started adding support for the AppImage format. At the time of this writing, this is still a work-in-progress, experimental thing, and not much documentation exists. So this page is mainly notes for AppImage developers at this point. adrianS mentioned that he will announce it when he deems it ready.
+In March 2017, [adrianS](https://github.com/adrianschroeter) from the Open Build Service project has started adding support for the AppImage format. At the time of this writing, this is still a work-in-progress.
 
 ### What is Open Build Service
 
@@ -218,7 +218,6 @@ Feel free to put yours here, too.
 ## Ideas for next steps
 
 * AppImage support should be made a first-class citizen build target on OBS
-* Spec file writing should be automated/removed
 * The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
 * For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages should be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
 
