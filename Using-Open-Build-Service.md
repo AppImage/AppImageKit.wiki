@@ -217,7 +217,7 @@ Feel free to put yours here, too.
 
 ## Ideas for next steps
 
-* `armv7l` and `i686` support
+* `armv7l` (Raspberry Pi), `aarch64` (64-bit ARM), and `i686` support
 * AppImage support should be made a first-class citizen build target on OBS
 * The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
 * For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages should be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
