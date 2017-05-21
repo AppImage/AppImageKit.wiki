@@ -220,6 +220,7 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 
 ## Ideas for next steps
 
+* Fix zsync simlink for AppImageUpdate, https://github.com/openSUSE/obs-build/issues/358
 * `armv7l` (Raspberry Pi), `aarch64` (64-bit ARM), and `i686` support
 * AppImage support should be made a first-class citizen build target on OBS
 * The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
