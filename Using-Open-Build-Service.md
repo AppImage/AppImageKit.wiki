@@ -193,6 +193,7 @@ Feel free to put yours here, too.
 
 * https://build.opensuse.org/package/binaries/home:probono/QtQuickApp?repository=AppImage
 * https://build.opensuse.org/package/binaries/home:probono/DSRemote?repository=AppImage
+* https://build.opensuse.org/package/binaries/home:probono/Qactus?repository=AppImage
 
 ## Continuous builds with GitHub and OBS
 
