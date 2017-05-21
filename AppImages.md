@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Steam ROM Manager** [Releases](https://github.com/FrogTheFrog/steam-rom-manager/releases) (thanks FrogTheFrog)
  * **ScienceFair** [Releases](https://github.com/codeforscience/sciencefair/releases) (thanks blahah)
  * **Lepton** [Releases](https://github.com/hackjutsu/Lepton/releases) (thanks hackjutsu)
  * **devRantron** [Releases](https://github.com/tahnik/devRantron/releases) (thanks tahnik)
