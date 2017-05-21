@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **IBM Data Science Experience Desktop** [Beta](https://datascience.ibm.com/desktop) (thanks snehag28)
  * **Langly** [Releases](https://github.com/christofferok/langly/releases) (thanks christofferok)
  * **SortPixels** [Releases](https://github.com/thorpelawrence/SortPixels_Qt/releases) (thanks thorpelawrence)
  * **QNapi** [Releases](https://github.com/QNapi/qnapi/releases) (thanks krzemin)
