@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Galactus** [Releases](https://github.com/JensDebergh/Galactus/releases) (thanks JensDebergh)
  * **Vessel** [Releases](https://github.com/aaroncox/vessel/releases) (thanks aaroncox)
  * **IBM Data Science Experience Desktop** [Beta](https://datascience.ibm.com/desktop) (thanks snehag28)
  * **Langly** [Releases](https://github.com/christofferok/langly/releases) (thanks christofferok)
