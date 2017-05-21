@@ -208,6 +208,13 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 
 Be sure to download the resulting AppImage from OBS and test it on your target system(s). It is recommended to test at least on the oldest still-supported Ubuntu LTS, the recent Ubuntu, the oldest still-supported openSUSE Leap, the latest openSUSE Tumbleweed, CentOS 7, and the latest Fedora release (although you may to choose to support different target systems).
 
+## Working examples
+
+Feel free to put yours here, too.
+
+* https://build.opensuse.org/package/binaries/home:probono/QtQuickApp?repository=AppImage
+* https://build.opensuse.org/package/binaries/home:probono/DSRemote?repository=AppImage
+
 ## Ideas for next steps
 
 * AppImage support should be made a first-class citizen build target on OBS
