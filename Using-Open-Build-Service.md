@@ -127,6 +127,8 @@ ingredients:
 
 ### Simple example building from source
 
+__Note:__ Due to a [bug](https://github.com/probonopd/linuxdeployqt/issues/120), you always need to depend on `pkgconfig(Qt5Quick)` at the moment.
+
 ```
 app: QtQuickApp
 
@@ -181,6 +183,17 @@ build:
      - [URL TO A RESOURCE]
 ```
 
+## Inspecting the results
+
+Be sure to download the resulting AppImage from OBS and test it on your target system(s). It is recommended to test at least on the oldest still-supported Ubuntu LTS, the recent Ubuntu, the oldest still-supported openSUSE Leap, the latest openSUSE Tumbleweed, CentOS 7, and the latest Fedora release (although you may to choose to support different target systems).
+
+## Working examples
+
+Feel free to put yours here, too.
+
+* https://build.opensuse.org/package/binaries/home:probono/QtQuickApp?repository=AppImage
+* https://build.opensuse.org/package/binaries/home:probono/DSRemote?repository=AppImage
+
 ## Continuous builds with GitHub and OBS
 
 If your source code lives on GitHub, then you can set up a mechanism that makes GitHub inform OBS about any changes to the source code, and trigger a rebuild automatically.
@@ -203,17 +216,6 @@ On the GitHub project page, click on "Settings", then click on "Integrations & s
 Now, whenever I do a `git push` to my  https://github.com/probonopd/QtQuickApp project, OBS will build it for me.
 
 __Question:__ Is there a way to include the git commit hash and/or tag in the version OBS uses for the AppImage?
-
-## Inspecting the results
-
-Be sure to download the resulting AppImage from OBS and test it on your target system(s). It is recommended to test at least on the oldest still-supported Ubuntu LTS, the recent Ubuntu, the oldest still-supported openSUSE Leap, the latest openSUSE Tumbleweed, CentOS 7, and the latest Fedora release (although you may to choose to support different target systems).
-
-## Working examples
-
-Feel free to put yours here, too.
-
-* https://build.opensuse.org/package/binaries/home:probono/QtQuickApp?repository=AppImage
-* https://build.opensuse.org/package/binaries/home:probono/DSRemote?repository=AppImage
 
 ## Ideas for next steps
 
