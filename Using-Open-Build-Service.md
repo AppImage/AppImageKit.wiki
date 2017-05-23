@@ -156,15 +156,7 @@ We have to also upload a file called `_service` containing
 
 ```
 <services>
-<!-- current manual defined service -->
-  <service name="obs_scm">
-    <param name="url">https://github.com/probonopd/QtQuickApp.git</param>
-    <param name="scm">git</param>
-    <param name="filename">QtQuickApp.obscpio</param>
-  </service>
-<!-- the future
   <service name="appimage"/>
--->
 </services>
 ```
 
