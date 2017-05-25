@@ -222,6 +222,7 @@ What would be nice is to see:
 > OBS currently supports 'rpm', 'deb' (debian), 'arch', __'AppImage'__ as package formats and 'spec', 'dsc', __'bash script' or '.yml file'__, 'kiwi' (both product and appliances), 'arch', 'preinstallimage' and 'simpleimage' as recipe formats.
 
 ## Open questions
+* How to get proper version numbers or git hashes into the AppImage name automatically
 * Do we need to specify the download URL in the _service file or is it sufficient in the `appimage.yml` file?
 * How to build 32-bit and 64-bit ARM
 * How to make an AppImage when a SPEC file already exists, e.g., https://build.opensuse.org/package/show/home:antonbatenev:tox/qtox-alpha
