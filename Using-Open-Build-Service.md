@@ -142,7 +142,6 @@ script:
   - cd $BUILD_SOURCE_DIR/QtQuickApp*
   - qmake-qt5 PREFIX=/usr
   - make INSTALL_ROOT=$BUILD_APPDIR install
-  - cd $BUILD_APPDIR
   - unset QTDIR; unset QT_PLUGIN_PATH ; unset LD_LIBRARY_PATH
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -bundle-non-qt-libs -verbose=2
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -bundle-non-qt-libs -verbose=2
