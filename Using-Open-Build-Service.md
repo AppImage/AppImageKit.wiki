@@ -126,7 +126,7 @@ ingredients:
 
 ### Simple example building from source
 
-__Note:__ Due to a [bug](https://github.com/probonopd/linuxdeployqt/issues/120), you always need to depend on `pkgconfig(Qt5Quick)` at the moment.
+__FIXME:__ Due to a [bug](https://github.com/probonopd/linuxdeployqt/issues/120), linuxdeployqt depends on `pkgconfig(Qt5Quick)` at the moment.
 
 ```
 app: QtQuickApp
@@ -139,7 +139,6 @@ build:
     - https://github.com/probonopd/QtQuickApp.git
 
 script:
-  - cp $(which qmake-qt5) $HOME/qmake ; export PATH=$(readlink -f $HOME):$PATH ### FIXME
   - cd $BUILD_SOURCE_DIR/QtQuickApp*
   - qmake-qt5 PREFIX=/usr
   - make INSTALL_ROOT=$BUILD_APPDIR install
@@ -147,8 +146,6 @@ script:
   - unset QTDIR; unset QT_PLUGIN_PATH ; unset LD_LIBRARY_PATH
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -bundle-non-qt-libs -verbose=2
   - linuxdeployqt $BUILD_APPDIR/usr/share/applications/*.desktop -qmldir=$BUILD_SOURCE_DIR/ -bundle-non-qt-libs -verbose=2
-  - echo "[Paths]" > usr/bin/qt.conf ### FIXME
-  - echo "Prefix=.." >> usr/bin/qt.conf ### FIXME
 ```
 
 We have to also upload a file called `_service` containing
