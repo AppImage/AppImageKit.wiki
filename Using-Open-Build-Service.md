@@ -84,8 +84,7 @@ source service, part of [obs-service-tar_scm](https://github.com/openSUSE/obs-se
 (__FIXME:__ not yet implemented) URLs to files get handled via the download_files
 source service. It is handy to provide single files to the build.
 
-Scripts can be executed in the form of a `Recipe` file or using the script
-hooks of the `appimage.yml` file.
+Scripts can be executed in the form of the script hooks of the `appimage.yml` file (recommended; or using a `Recipe` file).
 
 Please note: It is optional to either
 
