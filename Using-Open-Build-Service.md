@@ -72,21 +72,14 @@ Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
 
 ## Use native AppImage build support
 
-In order to build an AppImage you need to provide a file called `appimage.yml`. Since OBS needs to prepare the build, meaning getting all required resource before 
-being able to initiate it. This is needed to track changes and therefore
-to find out if a rebuild is needed. Also to provide the resource in a secured
-and reproducible environment without network access.
+In order to build an AppImage you need to provide a file called `appimage.yml`. OBS needs to get all the required resources before building. This is needed in order to be able to track changes and to find out whether a rebuild is needed, and to provide the resources in a secured and reproducible environment without network access.
 
 The `build:` section can be used to define resources which are required to build.
-This can be binary packages (e.g., rpm, arch or deb files) or URLs to any other
-source control management systems or file.
+This can be binary packages (currently only rpm) or URLs to any other source control management systems or file. The binary packages listed in the build section get installed to the build  environment, but not extracted into the AppDir.
 
-The binary packages listed in the build section get installed to the build 
-environment, but not extracted into the AppDir. 
-The packages listed in the ingredients section get not installed into the 
-build environment (FIXME: not yet true), but get extracted in the AppDir.
+The packages listed in the ingredients section get not installed into the build environment (FIXME: not yet true), but get extracted in the AppDir.
 
-URLs for a supported source control management systems (git, svn, cvs, hg, bzr) get handled via the appimage
+URLs for the supported source control management systems (git, svn, cvs, hg, bzr) get handled via the appimage
 source service, part of [obs-service-tar_scm](https://github.com/openSUSE/obs-service-tar_scm). It is downloading the sources and provides them to the build system as directory structure.
 
 (__FIXME:__ not yet implemented) URLs to files get handled via the download_files
@@ -96,11 +89,11 @@ Scripts can be executed in the form of the script hooks of the `appimage.yml` fi
 
 Please note: It is optional to either
 
-* Create the appimage root via packages by using the ingredients section.
+* Create the AppImage root via packages by using the ingredients section.
   This is esp. useful for larger software, because it avoid the need of a
   recompilation and just repackages the content of binary packages.
 
-* Create the appimage root only from source using the scripts
+* Create the AppImage root only from source using the scripts
   This is useful when you want to avoid to build a binary package first.
 
 But both approaches can also get combined if wanted.
@@ -216,11 +209,9 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 
 ## Ideas for next steps
 
-* Fix zsync simlink for AppImageUpdate, https://github.com/openSUSE/obs-build/issues/358
-* `armv7l` (Raspberry Pi), `aarch64` (64-bit ARM), and `i686` support
-* AppImage support should be made a first-class citizen build target on OBS
+* Fix zsync symlink for AppImageUpdate, https://github.com/openSUSE/obs-build/issues/358
 * The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
-* For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages should be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
+* For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages could be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
 
 >  OBS differentiates between the format of the build recipes and the format of the installed packages. For example, the 'spec' recipe format is used to build 'rpm' packages by calling rpmbuild. In most cases the build result format is the same as the package format used for setting up the build environment, but sometimes the format is different. An example is the 'kiwi' recipe format, which builds products and isos, but uses rpm packages to setup the build process.
 >
