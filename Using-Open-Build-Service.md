@@ -228,3 +228,4 @@ What would be nice is to see:
 * Why does https://build.opensuse.org/package/show/home:probono/helloworld fail? Is the _service file wrong?
 * Can we drop the pkgconfig(Qt5Quick) dependency for linuxdeployqt now?
 * How to build https://build.opensuse.org/package/show/home:probono/Qtractor (nothing provides libserd-devel, nothing provides libsord-devel, nothing provides libsratom-devel, liblilv-devel, nothing provides libsuil-devel)
+* Who could set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
