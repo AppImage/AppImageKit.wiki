@@ -80,7 +80,7 @@ This can be binary packages (currently only rpm) or URLs to any other source con
 The packages listed in the ingredients section get not installed into the build environment (FIXME: not yet true), but get extracted in the AppDir.
 
 URLs for the supported source control management systems (git, svn, cvs, hg, bzr) get handled via the appimage
-source service, part of [obs-service-tar_scm](https://github.com/openSUSE/obs-service-tar_scm). It is downloading the sources and provides them to the build system as directory structure.
+source service, which is a part of [obs-service-tar_scm](https://github.com/openSUSE/obs-service-tar_scm). It is downloading the sources and provides them to the build system as directory structure.
 
 (__FIXME:__ not yet implemented) URLs to files get handled via the download_files
 source service. It is handy to provide single files to the build.
