@@ -85,7 +85,9 @@ source service, which is a part of [obs-service-tar_scm](https://github.com/open
 (__FIXME:__ not yet implemented) URLs to files get handled via the download_files
 source service. It is handy to provide single files to the build.
 
-Scripts can be executed in the form of the script hooks of the `appimage.yml` file (recommended; or using a `Recipe` file).
+Scripts can be executed in the form of the script hooks of the `appimage.yml` file.
+
+**Note:** `Recipe` files are **not** supported, anything they can do can be done inside the `script` sections of `appimage.yml`.
 
 Please note: It is optional to either
 
