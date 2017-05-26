@@ -10,7 +10,7 @@ This page is about using Open Build Service to generate AppImages. This is a wor
 
 ### Current state
 
-In March 2017, [adrianS](https://github.com/adrianschroeter) from the Open Build Service project has started adding support for the AppImage format. At the time of this writing, this is still a work-in-progress.
+AppImages can be built successfully on the public openSUSE build service ([examples](#working-examples)). You are encouraged to try to build AppImages for your own packages using this guide. Feel free to share your thoughts, ideas and experiences with us via [IRC](https://webchat.freenode.net/?channels=appimage). In case you encounter problems, please report an issue, and we'll try to verify and fix it.
 
 ### What is Open Build Service
 
