@@ -232,5 +232,5 @@ What would be nice is to see:
 
 ## Open questions
 * How to make an AppImage when a SPEC file already exists, e.g., https://build.opensuse.org/package/show/home:antonbatenev:tox/qtox-alpha
-* How to build https://build.opensuse.org/package/show/home:probono/Qtractor (nothing provides libserd-devel, nothing provides libsord-devel, nothing provides libsratom-devel, liblilv-devel, nothing provides libsuil-devel)
+* How to build https://build.opensuse.org/package/show/home:probono/Qtractor (nothing provides libserd-devel, nothing provides libsord-devel, nothing provides libsratom-devel, liblilv-devel, nothing provides libsuil-devel) -> If the needed packages are available in some user's repository on OBS, then __above__ `<path project="OBS:AppImage" repository="AppImage"/>` of your project's meta insert a similar tag with the repository where the needed packages are available
 * Who could set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
