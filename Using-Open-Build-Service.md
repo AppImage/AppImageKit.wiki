@@ -98,16 +98,14 @@ Please note: It is optional to either
 
 Both approaches can also get combined if wanted.
 
-### Example appimage.yml file
+### `appimage.yml` file
 
 Please note that it uses the following environment variables which are provided by the build system:
 
 * `BUILD_SOURCE_DIR`: The absolute directory name where all source files or directories are hosted
 * `BUILD_APPDIR`: The directory which will get packaged as AppImage file
 
-__Question:__ Could we replace these by some convention, e.g., `BUILD_SOURCE_DIR = ..` and `BUILD_APPDIR = .`? This is how the meta `Recipe` for deb-to-AppImage conversion currently works.
-
-### Most simple example
+#### Most simple example
 
 This `APPIMAGE_NAME` application will get package into an `.AppImage` file just
 by installing the `RPM_PACKAGE_NAME`. The binary can get patched automatically
@@ -124,7 +122,7 @@ ingredients:
     - RPM_PACKAGE_NAME
 ```
 
-### Simple example building from source
+#### Simple example building from source
 
 ```
 app: QtQuickApp
@@ -153,7 +151,7 @@ We have to also upload a file called `_service` containing
 </services>
 ```
 
-### Options inside of the build section
+#### Options inside of the build section
 
 Note: you can add multiple items in the sections.
 ```
