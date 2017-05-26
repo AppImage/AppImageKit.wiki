@@ -77,7 +77,7 @@ In order to build an AppImage you need to provide a file called `appimage.yml`. 
 The `build:` section can be used to define resources which are required to build.
 This can be binary packages (currently only rpm) or URLs to any other source control management systems or file. The binary packages listed in the build section get installed to the build  environment, but not extracted into the AppDir.
 
-The packages listed in the ingredients section get not installed into the build environment (FIXME: not yet true), but get extracted in the AppDir.
+The packages listed in the ingredients section do not get installed into the build environment but get extracted into the AppDir.
 
 URLs for the supported source control management systems (git, svn, cvs, hg, bzr) get handled via the appimage
 source service, which is a part of [obs-service-tar_scm](https://github.com/openSUSE/obs-service-tar_scm). It is downloading the sources and provides them to the build system as directory structure.
@@ -126,8 +126,6 @@ ingredients:
 ```
 
 ### Simple example building from source
-
-__FIXME:__ Due to a [bug](https://github.com/probonopd/linuxdeployqt/issues/120), linuxdeployqt depends on `pkgconfig(Qt5Quick)` at the moment.
 
 ```
 app: QtQuickApp
