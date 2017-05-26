@@ -196,9 +196,9 @@ If you have already generated a token in the past, you can show it with
 osc token
 ```
 
-On the GitHub project page, click on "Settings", then click on "Integrations & services", then click on "Add service", enter "Obs" and select it. For example, for the https://github.com/probonopd/QtQuickApp/ project I had to go to https://github.com/probonopd/QtQuickApp/settings/installations, and corresponding to https://build.opensuse.org/package/show/home:probono/QtQuickApp entered `home:probono` for the project and `QtQuickApp` for in the Package field, as well as the token generated above in the "Token" field.
+On the GitHub project page, click on "Settings", then click on "Integrations & services", then click on "Add service", enter "Obs" and select it. For example, for the https://github.com/probonopd/QtQuickApp/ project go to https://github.com/probonopd/QtQuickApp/settings/installations, and corresponding to https://build.opensuse.org/package/show/home:probono/QtQuickApp entered `home:probono` for the project and `QtQuickApp` for in the Package field, as well as the token generated above in the "Token" field. Please note that you need to supply your own username and project name instead of the one in the example above.
 
-Now, whenever I do a `git push` to my  https://github.com/probonopd/QtQuickApp project, OBS will build it for me.
+Now, whenever you do a `git push` to my  https://github.com/probonopd/QtQuickApp project, OBS will build it for me.
 
 __Question:__ Is there a way to include the git commit hash and/or tag in the version OBS uses for the AppImage?
 
