@@ -91,24 +91,21 @@ Scripts can be executed in the form of the script hooks of the `appimage.yml` fi
 
 Please note: It is optional to either
 
-* Create the AppImage root via packages by using the ingredients section.
-  This is esp. useful for larger software, because it avoid the need of a
+* create the AppImage root via packages by using the ingredients section. This is useful especially for larger software, because it avoid the need of a
   recompilation and just repackages the content of binary packages.
 
-* Create the AppImage root only from source using the scripts
-  This is useful when you want to avoid to build a binary package first.
+* create the AppImage root only from source using the scripts. This is useful when you want to avoid to build a binary package first.
 
-But both approaches can also get combined if wanted.
+Both approaches can also get combined if wanted.
 
-### Example appimage.yml file. 
+### Example appimage.yml file
 
-Please note that it uses the following environment variables which are provided
-in the build system:
+Please note that it uses the following environment variables which are provided by the build system:
 
 * `BUILD_SOURCE_DIR`: The absolute directory name where all source files or directories are hosted
 * `BUILD_APPDIR`: The directory which will get packaged as AppImage file
 
-__Question:__ Could we replace these by some convention, e.g., `BUILD_SOURCE_DIR = ..`` and `BUILD_APPDIR = .`? This is how the meta `Recipe` for deb-to-AppImage conversion currently works.
+__Question:__ Could we replace these by some convention, e.g., `BUILD_SOURCE_DIR = ..` and `BUILD_APPDIR = .`? This is how the meta `Recipe` for deb-to-AppImage conversion currently works.
 
 ### Most simple example
 
