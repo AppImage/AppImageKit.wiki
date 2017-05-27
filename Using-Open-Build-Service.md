@@ -47,26 +47,26 @@ You need to tell OBS that for all source code packages in your home project you 
 * Copy and paste the following:
 
 ```
-<project name="home:YOURUSERNAME">
-  <title>YOURUSERNAME</title>
+<project name="home:probono">
+  <title>probono</title>
   <description/>
-  <person userid="YOURUSERNAME" role="maintainer"/>
+  <person userid="probono" role="maintainer"/>
   <publish>
     <enable/>
   </publish>
-  <repository name="AppImage.42">
-    <path project="OBS:AppImage" repository="AppImage.42"/>
+  <repository name="AppImage.arm">
+    <path project="OBS:AppImage" repository="AppImage.arm"/>
     <arch>armv7l</arch>
+    <arch>aarch64</arch>
   </repository>
   <repository name="AppImage">
     <path project="OBS:AppImage" repository="AppImage"/>
     <arch>x86_64</arch>
     <arch>i586</arch>
-    <arch>aarch64</arch>
   </repository>
 </project>
 ```
-__NOTE:__ The `AppImage.42` repository is used for the `armv7l` architecture for now. This will possibly change in the future.
+__NOTE:__ The `AppImage.arm` repository is used for the ARM architectures for now. This will possibly change in the future.
 
 Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
 
