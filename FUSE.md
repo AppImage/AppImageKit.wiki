@@ -19,6 +19,13 @@ For example, on openSUSE:
 sudo zypper install fuse
 ```
 
+As of May 2017, it is necessary on the Tumbleweed (at least on the Live ISO) to also run
+```
+chmod a+x /usr/bin/fusermount
+chown root /usr/bin/fusermount
+chmod u+s /usr/bin/fusermount
+```
+
 For example, on CentOS/RHEL:
 
 ```
