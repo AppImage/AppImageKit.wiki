@@ -55,13 +55,13 @@ You need to tell OBS that for all source code packages in your home project you 
     <enable/>
   </publish>
   <repository name="AppImage.arm">
-    <path project="YOURPROJECT" repository="openSUSE_13.1"/>
+    <path project="home:probono" repository="openSUSE_13.1"/>
     <path project="OBS:AppImage" repository="AppImage.arm"/>
     <arch>armv7l</arch>
     <arch>aarch64</arch>
   </repository>
   <repository name="AppImage">
-    <path project="YOURPROJECT" repository="openSUSE_13.1"/>
+    <path project="home:probono" repository="openSUSE_13.1"/>
     <path project="OBS:AppImage" repository="AppImage"/>
     <arch>x86_64</arch>
     <arch>i586</arch>
@@ -70,7 +70,7 @@ You need to tell OBS that for all source code packages in your home project you 
 ```
 __NOTE:__ The `AppImage.arm` repository is used for the ARM architectures for now. This will possibly change in the future.
 
-Be sure to just insert the `<repository>` tags into your existing file. For AppImage, we need to select one of the build targets that is built in your obs project. In the example above, please make sure to replace YOURPROJECT with the actual name of your obs project, and check if openSUSE_13.1 is still alive or use something slightly newer instead.
+Be sure to just insert the `<repository>` tags into your existing file. For AppImage, we need to select one of the build targets that is built in your obs project. In the example above, please make sure to replace "home:probono" with the actual name of your obs project, and check if openSUSE_13.1 is still alive or use something slightly newer instead.
 
 ## Use native AppImage build support
 
