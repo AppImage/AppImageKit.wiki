@@ -221,6 +221,7 @@ What would be nice is to see:
 
 ## TODO
 * When the dependencies for packages from an `ingredients:` section are resolved, we should show the dependency tree in the log file similar to https://travis-ci.org/probonopd/AppImages/builds/236117828#L898-L991 shows for debs - this would greatly help to understand what gets pulled into the AppDir and why
+*  When the dependencies for RPM packages from an `ingredients:` section are resolved, the [`exclude:` key](https://github.com/probonopd/AppImages/blob/master/YML.md#excluding-certain-packages) should be observed (i.e., not only uninstall the packages listed there but assume them to be installed prior to the dependency resolution)
 * Set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
 * Fix FUSE setup on Tumbleweed and Tumbleweed Live ISOs so that it works out of the box
 * Get distributions to handle ELF files that don't have the executable bit set more cleverly when double-clicked (currently they are opened in the text editor on the archiver tool or a completely useless message appears)
