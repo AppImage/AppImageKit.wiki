@@ -25,6 +25,7 @@ chmod a+x /usr/bin/fusermount
 chown root /usr/bin/fusermount
 chmod u+s /usr/bin/fusermount
 ```
+Quite possibly this is a Tumbleweed bug.
 
 For example, on CentOS/RHEL:
 
