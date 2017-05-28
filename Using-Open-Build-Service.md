@@ -39,7 +39,7 @@ This page describes how to use the public [openSUSE Build Service](https://build
 
 ## Setting up an AppImage target for the project
 
-You need to tell OBS that for all source code packages in your home project you want to generate AppImages. Currently (March 2017) the AppImage support in OBS is somewhat hidden since it is not ready for prime time yet. So it is not yet in the GUI but can be enabled manually. To enable a target for AppImage, you need to:
+You need to tell OBS that for all source code packages in your home project you want to generate AppImages. To enable a target for AppImage, you need to:
 
 * Go to your home project
 * Click on "Advanced"
