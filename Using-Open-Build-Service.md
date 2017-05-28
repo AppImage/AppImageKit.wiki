@@ -220,7 +220,8 @@ What would be nice is to see:
 * How to make an AppImage when a SPEC file already exists, e.g., https://build.opensuse.org/package/show/home:antonbatenev:tox/qtox-alpha --> (Answer still to be verified - perhaps there is a better way) Clone the existing repository and add a `appimage.yml`
 
 ## TODO
-* Who could set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
+* When the dependencies for packages from an `ingredients:` section are resolved, we should show the dependency tree in the log file similar to https://travis-ci.org/probonopd/AppImages/builds/236117828#L898-L991 shows for debs - this would greatly help to understand what gets pulled into the AppDir and why
+* Set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
 * Fix FUSE setup on Tumbleweed and Tumbleweed Live ISOs so that it works out of the box
 * Get distributions to handle ELF files that don't have the executable bit set more cleverly when double-clicked (currently they are opened in the text editor on the archiver tool or a completely useless message appears)
 * Refine [excludesuselist](https://github.com/probonopd/AppImages/blob/master/excludesuselist) so that basic libraries and binaries do not end up getting bundled when re-packing rpms as AppImages
