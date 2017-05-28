@@ -44,7 +44,7 @@ You need to tell OBS that for all source code packages in your home project you 
 * Go to your home project
 * Click on "Advanced"
 * Click on "Meta"
-* Copy and paste the following:
+* Copy and paste the `<repository>` tags from the following:
 
 ```
 <project name="home:probono">
@@ -68,7 +68,7 @@ You need to tell OBS that for all source code packages in your home project you 
 ```
 __NOTE:__ The `AppImage.arm` repository is used for the ARM architectures for now. This will possibly change in the future.
 
-Be sure to replace `YOURUSERNAME` with your actual user name on OBS.
+Be sure to just insert the `<repository>` tags into your existing file.
 
 ## Use native AppImage build support
 
