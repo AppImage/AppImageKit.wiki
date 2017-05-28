@@ -4,7 +4,7 @@ AppImages require FUSE to run. Filesystem in Userspace (FUSE) is a system that l
 
 Many distributions have a working FUSE setup out-of-the-box. However if it is not working for you, you may need to install and configure FUSE manually.
 
-For example, on Ubuntu:
+For example, on __Ubuntu__:
 
 ```
 sudo apt-get install fuse
@@ -13,7 +13,7 @@ user="$(whoami)"
 sudo usermod -a -G fuse $user
 ```
 
-For example, on openSUSE:
+For example, on __openSUSE__:
 
 ```
 sudo zypper install fuse
@@ -27,7 +27,7 @@ chmod u+s /usr/bin/fusermount
 ```
 Quite possibly this is a Tumbleweed bug.
 
-For example, on CentOS/RHEL:
+For example, on __CentOS/RHEL__:
 
 ```
 yum --enablerepo=epel -y install fuse-sshfs # install from EPEL
