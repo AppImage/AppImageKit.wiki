@@ -223,6 +223,6 @@ What would be nice is to see:
 * Who could set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
 * Fix FUSE setup on Tumbleweed and Tumbleweed Live ISOs so that it works out of the box
 * Get distributions to handle ELF files that don't have the executable bit set more cleverly when double-clicked (currently they are opened in the text editor on the archiver tool or a completely useless message appears)
-* Refine [excludesuselist](https://github.com/probonopd/AppImages/blob/master/excludesuselist)
+* Refine [excludesuselist](https://github.com/probonopd/AppImages/blob/master/excludesuselist) so that basic libraries and binaries do not end up getting bundled when re-packing rpms as AppImages
 * Fix [zsync_curl](https://github.com/probonopd/zsync-curl/) (used for AppImageUpdate binary delta updates) to play nicely with download.opensuse.org and its mirrors
 * Get the optional `appimaged` daemon into Tumbleweed (e.g., based on the [work of marguerite](https://github.com/probonopd/AppImageKit/issues/320)) for a polished out-of-the-box AppImage experience
