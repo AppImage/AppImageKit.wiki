@@ -39,7 +39,7 @@ This page describes how to use the public [openSUSE Build Service](https://build
 
 ## Setting up an AppImage target for the project
 
-You need to tell OBS that for all source code packages in your home project you want to generate AppImages. To enable a target for AppImage, you need to:
+You need to tell OBS that for all source code packages in your home project you want to generate AppImages. To enable a target for AppImage, you can either use the command line tool `osc meta prj -e ...` or use the OBS web interface:
 
 * Go to your home project
 * Click on "Advanced"
@@ -70,7 +70,8 @@ You need to tell OBS that for all source code packages in your home project you 
 ```
 __NOTE:__ The `AppImage.arm` repository is used for the ARM architectures for now. This will possibly change in the future.
 
-Be sure to just insert the `<repository>` tags into your existing file. For AppImage, we need to select one of the build targets that is built in your obs project. In the example above, please make sure to replace "home:probono" with the actual name of your obs project, and check if openSUSE_13.1 is still alive or use something slightly newer instead.
+Be sure to just insert the `<repository>` tags into your existing file. For AppImage, we need to select one of the build targets that is built in your obs project. In the example above, please make sure to replace `home:probono` with the actual name of the obs project where `appimage.yml` should look for its resources - this can be the current project, and even RPMs created by the same package work as resources for AppImage.
+Also check if openSUSE_13.1 is still alive or use something slightly newer instead.
 
 ## Use native AppImage build support
 
