@@ -3,7 +3,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 ## Upstream AppImages
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
-
+ * **Gulden** [Releases](https://github.com/Gulden/gulden-official/releases)
  * **jiMUD** [Releases](https://github.com/icewolfz/jiMUD/releases) (thanks icewolfz)
  * **Aidos Wallet** [Releases](https://github.com/AidosKuneen/aidos-wallet/releases) (thanks ogami-daigoro)
  * **Steam ROM Manager** [Releases](https://github.com/FrogTheFrog/steam-rom-manager/releases) (thanks FrogTheFrog)
