@@ -214,7 +214,6 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 
 ## Ideas for next steps
 
-* Fix zsync symlink for AppImageUpdate, https://github.com/openSUSE/obs-build/issues/358
 * The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
 * For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages could be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
 
