@@ -238,4 +238,4 @@ What would be nice is to see:
 * Refine [excludesuselist](https://github.com/probonopd/AppImages/blob/master/excludesuselist) so that basic libraries and binaries do not end up getting bundled when re-packing rpms as AppImages
 * Fix [zsync_curl](https://github.com/probonopd/zsync-curl/) (used for AppImageUpdate binary delta updates) to play nicely with download.opensuse.org and its mirrors
 * Get the optional `appimaged` daemon into Tumbleweed (e.g., based on https://build.opensuse.org/package/show/OBS:AppImage/appimaged or the [work of marguerite](https://github.com/probonopd/AppImageKit/issues/320)) for a polished out-of-the-box AppImage experience
-* Build a minimal desktop Live ISO that has only a text editor and a browser but otherwise no applications installed, but has a working `appimaged` out-of-the-box. E.g., based on openSUSE Argon which combines LEAP with recent KDE Neon
+* Build a minimal desktop Live ISO that has only a text editor and a browser but otherwise no applications installed, but has a working `appimaged` out-of-the-box. E.g., based on openSUSE LEAP or possibly openSUSE Argon which combines LEAP with recent KDE Neon (if it proves usable)
