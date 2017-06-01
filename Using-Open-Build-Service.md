@@ -213,22 +213,6 @@ Now, whenever you do a `git push` to my  https://github.com/probonopd/QtQuickApp
 
 __Question:__ Is there a way to include the git commit hash and/or tag in the version OBS uses for the AppImage?
 
-## Ideas for next steps
-
-* The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
-* For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages could be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
-
->  OBS differentiates between the format of the build recipes and the format of the installed packages. For example, the 'spec' recipe format is used to build 'rpm' packages by calling rpmbuild. In most cases the build result format is the same as the package format used for setting up the build environment, but sometimes the format is different. An example is the 'kiwi' recipe format, which builds products and isos, but uses rpm packages to setup the build process.
->
-> OBS currently supports 'rpm', 'deb' (debian), 'arch' as package formats and 'spec', 'dsc', 'kiwi' (both product and appliances), 'arch', 'preinstallimage' and 'simpleimage' as recipe formats.
-
-What would be nice is to see:
-
-> OBS currently supports 'rpm', 'deb' (debian), 'arch', __'AppImage'__ as package formats and 'spec', 'dsc', __'bash script' or '.yml file'__, 'kiwi' (both product and appliances), 'arch', 'preinstallimage' and 'simpleimage' as recipe formats.
-
-## Open questions
-* How to make an AppImage when a SPEC file already exists, e.g., https://build.opensuse.org/package/show/home:antonbatenev:tox/qtox-alpha --> (Answer still to be verified - perhaps there is a better way) Clone the existing repository and add a `appimage.yml`
-
 ## TODO
 * When the dependencies for packages from an `ingredients:` section are resolved, we should show the dependency tree in the log file similar to https://travis-ci.org/probonopd/AppImages/builds/236117828#L898-L991 shows for debs - this would greatly help to understand what gets pulled into the AppDir and why
 *  When the dependencies for RPM packages from an `ingredients:` section are resolved, the [`exclude:` key](https://github.com/probonopd/AppImages/blob/master/YML.md#excluding-certain-packages) should be observed (i.e., not only uninstall the packages listed there but assume them to be installed prior to the dependency resolution)
@@ -239,3 +223,5 @@ What would be nice is to see:
 * Refine [excludesuselist](https://github.com/probonopd/AppImages/blob/master/excludesuselist) so that basic libraries and binaries do not end up getting bundled when re-packing rpms as AppImages
 * Fix [zsync_curl](https://github.com/probonopd/zsync-curl/) (used for AppImageUpdate binary delta updates) to play nicely with download.opensuse.org and its mirrors
 * Build a minimal desktop Live ISO that has only a text editor and a browser but otherwise no applications installed, but has a working `appimaged` out-of-the-box. E.g., based on openSUSE LEAP or possibly openSUSE Argon which combines LEAP with recent KDE Neon (if it proves usable)
+* The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
+* For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages could be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
