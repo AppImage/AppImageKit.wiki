@@ -214,6 +214,7 @@ Now, whenever you do a `git push` to my  https://github.com/probonopd/QtQuickApp
 __Question:__ Is there a way to include the git commit hash and/or tag in the version OBS uses for the AppImage?
 
 ## TODO
+* Find out why zsync files on OBS have a different sha1sum than the AppImage, thus failing
 * When the dependencies for packages from an `ingredients:` section are resolved, we should show the dependency tree in the log file similar to https://travis-ci.org/probonopd/AppImages/builds/236117828#L898-L991 shows for debs - this would greatly help to understand what gets pulled into the AppDir and why
 *  When the dependencies for RPM packages from an `ingredients:` section are resolved, the [`exclude:` key](https://github.com/probonopd/AppImages/blob/master/YML.md#excluding-certain-packages) should be observed (i.e., not only uninstall the packages listed there but assume them to be installed prior to the dependency resolution)
 * Set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
