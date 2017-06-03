@@ -216,6 +216,7 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 ## TODO
 * Find out why zsync files on OBS have a different sha1sum than the AppImage, thus failing
 * When the dependencies for packages from an `ingredients:` section are resolved, we should show the dependency tree in the log file similar to https://travis-ci.org/probonopd/AppImages/builds/236117828#L898-L991 shows for debs - this would greatly help to understand what gets pulled into the AppDir and why
+* Show AppImage downloads on pages like https://software.opensuse.org//download.html?project=isv%3AownCloud%3Atestpilot%3Anightly&package=testpilotcloud-client with an icon (icon can be obtained from [here](https://cloud.githubusercontent.com/assets/4503202/26520301/f9eb0b82-42cf-11e7-908a-ef8a97f58f7a.png))
 *  When the dependencies for RPM packages from an `ingredients:` section are resolved, the [`exclude:` key](https://github.com/probonopd/AppImages/blob/master/YML.md#excluding-certain-packages) should be observed (i.e., not only uninstall the packages listed there but assume them to be installed prior to the dependency resolution)
 * Set MIME types for `*.AppImage` to octet-stream or something like that on http://download.opensuse.org/repositories/home:/probono/AppImage/ so that the browser doesn't try to display it?
 * Fix FUSE setup on Tumbleweed and Tumbleweed Live ISOs so that it works out of the box - https://bugzilla.suse.com/show_bug.cgi?id=1041159. Can we get a test case for it in openQA?
