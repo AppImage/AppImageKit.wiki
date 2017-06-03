@@ -20,6 +20,10 @@ cd -
 
 cp /lib/x86_64-linux-gnu/libudev.so.1.*.* usr/lib/libudev.so.0
 
+# Needed, e.g., for openSUSE-Tumbleweed-KDE-Live-x86_64-Snapshot20170601-Media.iso
+cp $(ldconfig -p | grep libgtk-x11-2.0.so.0 | cut -d ">" -f 2 | xargs) ./usr/lib/
+cp $(ldconfig -p | grep libgdk-x11-2.0.so.0 | cut -d ">" -f 2 | xargs) ./usr/lib/
+
 sed -i -e 's|/usr/bin/google-chrome-stable %U|AppRun|g' google-chrome.desktop
 
 cat > ./AppRun <<\EOF
