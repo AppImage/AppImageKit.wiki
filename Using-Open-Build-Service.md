@@ -14,7 +14,9 @@ This page is about using Open Build Service to generate AppImages. This is a wor
 
 AppImages can be built successfully on the public openSUSE build service ([examples](#working-examples)). You are encouraged to try to build AppImages for your own packages using this guide. Feel free to share your thoughts, ideas and experiences with us via [IRC](https://github.com/AppImage/AppImageKit/wiki/Chat). In case you encounter problems, please report an issue, and we'll try to verify and fix it.
 
-[openSUSE chairman loves AppImage](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_45.jpg)
+![openSUSE chairman loves AppImage](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_45.jpg)
+
+openSUSE chairman loves AppImage: See his [talk](https://www.youtube.com/watch?v=BrWB2OZ9h2Y) ([slides](https://speakerdeck.com/sysrich/opensuse-conference-2017-the-t-rex-was-the-hero-of-jurassic-park)).
 
 ### What is Open Build Service
 
