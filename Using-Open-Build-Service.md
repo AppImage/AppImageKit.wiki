@@ -1,5 +1,7 @@
 # Using Open Build Service to generate AppImages
 
+![OBS loves AppImage](https://speakerd.s3.amazonaws.com/presentations/206e6ee5c19e45728f52e0382a6f93b4/slide_27.jpg)
+
 This page descibes how to use Open Build Service, particularly [openSUSE Build Service](https://build.opensuse.org/), to generate [AppImage](http://appimage.org/) bundles. An AppImage contains an application and everything it needs to run on various target systems (distributions) that cannot reasonably be expected to come in a recent enough version as part of the default installation of those target systems.
 
 ## Introduction
