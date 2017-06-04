@@ -12,7 +12,7 @@ This page is about using Open Build Service to generate AppImages. This is a wor
 
 ### Current state
 
-AppImages can be built successfully on the public openSUSE build service ([examples](#working-examples)). You are encouraged to try to build AppImages for your own packages using this guide. Feel free to share your thoughts, ideas and experiences with us via [IRC](https://github.com/AppImage/AppImageKit/wiki/Chat). In case you encounter problems, please report an issue, and we'll try to verify and fix it.
+OBS support for AppImages was officially announced at the openSUSE Conference 2017 ([talk](https://www.youtube.com/watch?v=8r1OwX-dNFo), [slides](https://speakerdeck.com/probonopd/opensuse-conference-2017-obs-b-appimage)). AppImages can be built successfully on the public openSUSE Build Service ([examples](#working-examples)). You are encouraged to try to build AppImages for your own packages using this guide. Feel free to share your thoughts, ideas and experiences with us via [IRC](https://github.com/AppImage/AppImageKit/wiki/Chat). In case you encounter problems, please report an issue, and we'll try to verify and fix it.
 
 ![openSUSE chairman loves AppImage](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_45.jpg)
 
