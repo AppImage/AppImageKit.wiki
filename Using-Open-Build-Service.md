@@ -8,7 +8,7 @@ This page descibes how to use Open Build Service, particularly [openSUSE Build S
 
 ### Purpose of this page
 
-This page is about using Open Build Service to generate AppImages. This is a work in progress. Please contribute to this page in order to eventually turn it into a Howto.
+This page is about using Open Build Service to generate AppImages.
 
 ### Current state
 
