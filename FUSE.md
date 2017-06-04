@@ -61,8 +61,20 @@ fuse: failed to open /dev/fuse: Operation not permitted
 Could not mount AppImage
 Please see https://github.com/probonopd/AppImageKit/wiki/FUSE
 ```
-unless you add these arguments to `docker run`:
-`--cap-add SYS_ADMIN --cap-add MKNOD --device=/dev/fuse`
 
-If you're running an Ubuntu container you may need this one as well:
-`--security-opt apparmor:unconfined`
+You'll often hear "oh, just add these arguments to `docker run`
+`--cap-add SYS_ADMIN --cap-add MKNOD --device /dev/fuse:mrw` and it'll work", but that is **totally insecure** and **not recommended**, as it **bypasses security restrictions which have been implemented for very good reasons**.
+
+Instead, just extract the AppImage in your build script:
+
+```
+[...]
+./appimagetool-*.AppImage --appimage-extract
+# AppImage contents have been extracted to a directory called squashfs-root, which might be changed in the 
+squashfs-root/AppRun <any argument that you'd normally pass directly to appimagetool-*.AppImage>
+# clean up a bit
+rm -rf squashfs-root/
+[...]
+```
+
+If extracting does not work (with the same error message as above), it means you have a really outdated copy of appimagetool. In this case, please go to our release page and download a newer release.
