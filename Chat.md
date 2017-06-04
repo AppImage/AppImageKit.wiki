@@ -2,7 +2,7 @@ In addition to our community on http://discourse.appimage.org/ (which is a combi
 
 ## IRC
 
-`#AppImage` on `irc.freenode.net`. You can use any IRC client such as the [XChat AppImage](https://bintray.com/probono/AppImages/XChat) to connect.
+`#AppImage` on `irc.freenode.net`. You can use any IRC client such as the [XChat AppImage](https://bintray.com/probono/AppImages/XChat) or the web client at https://webchat.freenode.net/?channels=appimage to connect.
 
 This is a _real-time_ chat, which means that you will get answers instantly _if_ there is someone around who can answer them at that time. So hang around for some time, most activity is on the evenings (European time zone) and on the weekends.
 
