@@ -1,5 +1,5 @@
 # Using Open Build Service to generate AppImages
-
+Short link to this page: https://git.io/obs-ai
 ![OBS loves AppImage](https://speakerd.s3.amazonaws.com/presentations/206e6ee5c19e45728f52e0382a6f93b4/slide_27.jpg)
 
 This page descibes how to use Open Build Service, particularly [openSUSE Build Service](https://build.opensuse.org/), to generate [AppImage](http://appimage.org/) bundles. An AppImage contains an application and everything it needs to run on various target systems (distributions) that cannot reasonably be expected to come in a recent enough version as part of the default installation of those target systems.
@@ -233,3 +233,5 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 * Build a minimal desktop Live ISO that has only a text editor and a browser but otherwise no applications installed, but has a working `appimaged` out-of-the-box. E.g., based on openSUSE LEAP or possibly openSUSE Argon which combines LEAP with recent KDE Neon (if it proves usable). Beginnings at https://build.opensuse.org/package/show/home:probono:branches:KDE:Medias/openSUSE-Argon
 * The generated AppImages could be tested automatically to run on various target systems (e.g., the oldest still-supported LTS versions of the major distributions)
 * For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages could be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
+
+Short link to this page: https://git.io/obs-ai
