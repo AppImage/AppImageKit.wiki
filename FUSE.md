@@ -79,4 +79,4 @@ rm -rf squashfs-root/
 
 If extracting does not work (with the same error message as above), it means you have a really outdated copy of appimagetool. In this case, please go to our release page and download a newer release.
 
-If you want to still use the AppImage directly if you're not in a container (e.g. on your local machine), you can combine this with some detection code that [attempts to find out if you're in a container or not](http://tuhrig.de/how-to-know-you-are-inside-a-docker-container/).
+If you still want to use the AppImage directly if you're not in a container (e.g. on your local machine), you can combine this with some detection code that [attempts to find out if you're in a container or not](http://tuhrig.de/how-to-know-you-are-inside-a-docker-container/).
