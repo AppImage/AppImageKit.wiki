@@ -8,15 +8,19 @@ This is a _real-time_ chat, which means that you will get answers instantly _if_
 
 ## Mumble
 
-High-quality voice chat (think "phone conference on stereoids"):
+High-quality voice chat (think "phone conference on stereoids"). The AppImage project has a community on the Red Eclipse community mumble server, which you can join if you want to voice-chat with others.
 
-You can use [Mumble-1.3.0.glibc2.15-x86_64.AppImage](https://bintray.com/probono/AppImages/download_file?file_path=Mumble-1.3.0.glibc2.15-x86_64.AppImage) as a client for Linux. There are also clients for Android and iOS, and probably for Windows and macOS. [mumble://mumble.redeclipse.net/AppImage%20project](mumble://mumble.redeclipse.net/AppImage%20project)
+You can use [Mumble-1.3.0.glibc2.15-x86_64.AppImage](https://bintray.com/probono/AppImages/download_file?file_path=Mumble-1.3.0.glibc2.15-x86_64.AppImage) as a client for Linux. The official client is available for Windows and macOS, too. Furthermore, there's third party clients for Android and iOS,
+ too.
+
+[Click to connect](mumble://mumble.redeclipse.net/AppImage%20project?title=Red%20Eclipse%20Community%20Mumble%20Server&version=1.2.0)
 
 ```
 Server: mumble.redeclipse.net
 Port: 64738
+Name: Red Eclipse Community Mumble Server
 Username: <same as on IRC or GitHub>
-Enter room: Super-secret official AppImage channel
+Enter room: AppImage project
 ```
 
 ## Gitter.im
