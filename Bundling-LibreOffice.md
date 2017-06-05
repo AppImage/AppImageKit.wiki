@@ -1,4 +1,4 @@
-This is the script I use to bundle OpenOffice and LibreOffice.
+This is the script I use to bundle LibreOffice (and OpenOffice).
 
 ```
 VERSION=$(wget http://www.openoffice.org/download/globalvars.js -O - | grep -e "DL.VERSION" | head -n 1 | cut -d '"' -f 2)
