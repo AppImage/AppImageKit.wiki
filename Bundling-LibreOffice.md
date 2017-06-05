@@ -100,6 +100,9 @@ tar xfvz ./*.tar.gz
 
 cd $APP.AppDir/ || exit
 
+# Do not hardcode the version in the path
+mv ./opt/libreofficedev* ./opt/libreofficedev
+
 find ../ -name "*.deb" -exec dpkg -x \{\} . \;
 
 find . -name startcenter.desktop -exec cp \{\} . \;
@@ -131,7 +134,7 @@ cd ../../ || exit
 # UserInstallation=$SYSUSERCONFIG/libreofficedev/5.4.0.0.alpha0.05.59.04
 sed -i -e 's|^UserInstallation=.*|UserInstallation=$SYSUSERCONFIG/libreofficedev/'$VERSION'|g' ./opt/libreoffice*/program/bootstraprc
 
-ln -s ./opt/libreofficedev5.4/program/soffice ./AppRun
+ln -s ./opt/libreofficedev/program/soffice ./AppRun
 
 cd ..
 
