@@ -10,7 +10,7 @@ This is a _real-time_ chat, which means that you will get answers instantly _if_
 
 High-quality voice chat (think "phone conference on stereoids"):
 
-You can use [Mumble-1.3.0.glibc2.15-x86_64.AppImage](https://bintray.com/probono/AppImages/download_file?file_path=Mumble-1.3.0.glibc2.15-x86_64.AppImage) as a client for Linux. There are also clients for Android and iOS, and probably for Windows and macOS.
+You can use [Mumble-1.3.0.glibc2.15-x86_64.AppImage](https://bintray.com/probono/AppImages/download_file?file_path=Mumble-1.3.0.glibc2.15-x86_64.AppImage) as a client for Linux. There are also clients for Android and iOS, and probably for Windows and macOS. [mumble://mumble.redeclipse.net/AppImage%20project](mumble://mumble.redeclipse.net/AppImage%20project)
 
 ```
 Server: mumble.redeclipse.net
