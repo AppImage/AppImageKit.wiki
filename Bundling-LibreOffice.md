@@ -82,25 +82,25 @@ set +e
 
 APP=LibreOfficeDev
 DLD=$(wget -q "http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/" -O - | grep -o -e ">mas.*Linux_x86-64_deb.tar.gz" | cut -d ">" -f 2)
-OOODOWNLOADLINK="http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/${DLD}"
-VERSION1=$(echo $DLD | cut -d "_" -f 4)
-VERSION2=$(echo $DLD | cut -d "_" -f 2)
+OOODOWNLOADLINK='http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/'${DLD}
+VERSION1=$(echo "$DLD" | cut -d "_" -f 4)
+VERSION2=$(echo "$DLD" | cut -d "_" -f 2)
 export VERSION="${VERSION1}.${VERSION2}"
-echo $VERSION
+echo "$VERSION"
 
 if [ -e ./$APP/$APP.AppDir ] ; then
   rm -rf ./$APP/$APP.AppDir || true
 fi
 mkdir -p ./$APP/$APP.AppDir
-cd ./$APP
+cd ./$APP || exit
 
 wget -c "$OOODOWNLOADLINK"
 
-tar xfvz *.tar.gz
+tar xfvz ./*.tar.gz
 
-cd $APP.AppDir/
+cd $APP.AppDir/ || exit
 
-find ../ -name *.deb -exec dpkg -x \{\} . \;
+find ../ -name "*.deb" -exec dpkg -x \{\} . \;
 
 find . -name startcenter.desktop -exec cp \{\} . \;
 
@@ -109,15 +109,15 @@ find . -name startcenter.desktop -exec cp \{\} . \;
 # entry in the Desktop Entry Specification, but there isn't
 sed -i -e 's|Name=.*|Name=LibreOfficeDev|g' startcenter.desktop
 
-find -name *startcenter.png -path *hicolor*256x256* -exec cp \{\} . \;
+find . -name "*startcenter.png" -path "*hicolor*256x256*" -exec cp \{\} . \;
 
-BINARY=$(cat *.desktop | grep "Exec=" | head -n 1 | cut -d "=" -f 2 | cut -d " " -f 1)
+BINARY=$(cat ./*.desktop | grep "Exec=" | head -n 1 | cut -d "=" -f 2 | cut -d " " -f 1)
 
 mkdir -p usr/bin/
-cd usr/bin/
-rm ./$BINARY
-find ../../opt -name soffice -path *program* -exec ln -s \{\} ./$BINARY \;
-cd ../../
+cd usr/bin/ || exit
+rm ./"$BINARY"
+find ../../opt -name soffice -path "*program*" -exec ln -s \{\} ./"$BINARY" \;
+cd ../../ || exit
 
 # Dear LibreOffice devs, please (also) put an AppStream file
 # into usr/share/appdata/ that describes LibreOffice as a whole
@@ -130,8 +130,6 @@ cd ../../
 # to generate a clean user folder for each daily version, e.g.,
 # UserInstallation=$SYSUSERCONFIG/libreofficedev/5.4.0.0.alpha0.05.59.04
 sed -i -e 's|^UserInstallation=.*|UserInstallation=$SYSUSERCONFIG/libreofficedev/'$VERSION'|g' ./opt/libreoffice*/program/bootstraprc
-
-UserInstallation=$SYSUSERCONFIG/libreofficedev/4
 
 ln -s ./opt/libreofficedev5.4/program/soffice ./AppRun
 
