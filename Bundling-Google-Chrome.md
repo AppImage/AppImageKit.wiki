@@ -30,7 +30,7 @@ cat > ./AppRun <<\EOF
 #!/bin/sh
 HERE=$(dirname $(readlink -f "${0}"))
 export LD_LIBRARY_PATH="${HERE}"/usr/lib:$PATH
-"${HERE}"/usr/bin/google-chrome-stable $@
+"${HERE}"/usr/bin/google-chrome-stable --password-store=basic $@
 EOF
 chmod a+x ./AppRun
 
