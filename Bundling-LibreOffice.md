@@ -101,7 +101,7 @@ tar xfvz ./*.tar.gz
 cd $APP.AppDir/ || exit
 
 # Do not hardcode the version in the path
-mv ./opt/libreofficedev* ./opt/libreofficedev
+mv $(readlink -f "./opt/libreofficedev*") ./opt/libreofficedev
 
 find ../ -name "*.deb" -exec dpkg -x \{\} . \;
 
