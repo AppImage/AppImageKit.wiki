@@ -63,7 +63,7 @@ cd ..
 wget -c "https://github.com/AppImage/AppImageKit/releases/download/9/appimagetool-x86_64.AppImage"
 chmod a+x appimagetool-x86_64.AppImage
 # --comp xz to get a smaller but somewhat slower-launching AppImage
-./appimagetool-x86_64.AppImage ./ooo.AppDir/
+./appimagetool-x86_64.AppImage -n ./ooo.AppDir/
 ```
 
 ## Daily builds
@@ -140,7 +140,7 @@ cd ..
 wget -c "https://github.com/AppImage/AppImageKit/releases/download/9/appimagetool-x86_64.AppImage"
 chmod a+x appimagetool-x86_64.AppImage
 # --comp xz to get a smaller but somewhat slower-launching AppImage
-./appimagetool-x86_64.AppImage ./LibreOfficeDev.AppDir -u 'zsync|http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/LibreOfficeDev-daily-x86_64.AppImage.zsync'
+./appimagetool-x86_64.AppImage ./LibreOfficeDev.AppDir -n -u 'zsync|http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/LibreOfficeDev-daily-x86_64.AppImage.zsync'
 mv LibreOfficeDev-*.AppImage.zsync LibreOfficeDev-daily-x86_64.AppImage.zsync
 
 echo ""
