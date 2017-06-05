@@ -13,7 +13,7 @@ High-quality voice chat (think "phone conference on stereoids"). The AppImage pr
 You can use [Mumble-1.3.0.glibc2.15-x86_64.AppImage](https://bintray.com/probono/AppImages/download_file?file_path=Mumble-1.3.0.glibc2.15-x86_64.AppImage) as a client for Linux. The official client is available for Windows and macOS, too. Furthermore, there's third party clients for Android and iOS,
  too.
 
-[Click to connect](mumble://mumble.redeclipse.net/AppImage%20project?title=Red%20Eclipse%20Community%20Mumble%20Server&version=1.2.0)
+For more information, see https://mumble.redeclipse.net.
 
 ```
 Server: mumble.redeclipse.net
