@@ -60,13 +60,10 @@ chmod a+x ./AppRun
 
 cd ..
 
-# (64-bit)
-wget -c "https://downloads.sourceforge.net/project/portable/64bit/AppImageAssistant%200.9.3-64bit"
-# or (32-bit)
-wget -c "http://downloads.sourceforge.net/project/portable/AppImageAssistant%200.9.3"
-
-chmod a+x ./AppImageAssistant*
-./AppImageAssistant* ./ooo.AppDir/ ooo.AppImage
+wget -c "https://github.com/AppImage/AppImageKit/releases/download/9/appimagetool-x86_64.AppImage"
+chmod a+x appimagetool-x86_64.AppImage
+# --comp xz to get a smaller but somewhat slower-launching AppImage
+./appimagetool-x86_64.AppImage ./ooo.AppDir/
 ```
 
 ## Daily builds
@@ -142,7 +139,7 @@ cd ..
 
 # TODO: Integrate Update Information for AppImageUpdate binary delta updates
 
-wget -c "https://github.com/probonopd/AppImageKit/releases/download/7/appimagetool-x86_64.AppImage"
+wget -c "https://github.com/AppImage/AppImageKit/releases/download/9/appimagetool-x86_64.AppImage"
 chmod a+x appimagetool-x86_64.AppImage
 # --comp xz to get a smaller but somewhat slower-launching AppImage
 ./appimagetool-x86_64.AppImage ./LibreOfficeDev.AppDir -u 'zsync|http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/LibreOfficeDev-daily-x86_64.AppImage.zsync'
