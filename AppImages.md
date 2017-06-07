@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **CutePeaks** [Releases](https://github.com/labsquare/CutePeaks/releases) (thanks dridk)
  * **icestudio** [Releases](https://github.com/FPGAwars/icestudio/releases) (thanks Jesus89)
  * **Pixsrt** [Releases](https://github.com/thorpelawrence/pixsrt/releases) (thanks thorpelawrence)
  * **tubCloud Client** [Releases](https://updates.tubcloud.tu-berlin.de/)
@@ -211,7 +212,6 @@ This section lists AppImages available for download from upstream projects or ve
  * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **WorldForge** [releases](http://www.worldforge.org/index.php/downloads/)
  * **Ipe** [Releases](https://bintray.com/otfried/generic/ipe)
- * **Fastqt** [0.1 Release](https://github.com/labsquare/fastQt/releases) (thanks dridk)
 
 We ask upstreams to not just publish the resulting AppImages, but also the scripts used to generate them. 
 
