@@ -46,7 +46,7 @@ This page describes how to use the public [openSUSE Build Service](https://build
 
 ## Hello world
 
-On the https://build.opensuse.org/ homepage, click on "New Image".
+On the https://build.opensuse.org/ homepage, click on "New Image". You must be logged in to see this button.
 
 ![New Image](https://user-images.githubusercontent.com/2480569/26893574-00534da0-4bbc-11e7-82b2-24646c3d6ff0.png)
 
