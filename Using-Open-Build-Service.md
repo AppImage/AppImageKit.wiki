@@ -44,6 +44,20 @@ This page describes how to use the public [openSUSE Build Service](https://build
 
 * Once you have an account, log in using it and click on "Home Project" in the upper-right corner. Every user has a home project. Think if it as a collection of source code packages that you build AppImages (and possibly other types of packages) from. Later on, you can add additional projects, and invite collaborators to them
 
+## Hello world
+
+On the https://build.opensuse.org/ homepage, click on "New Image".
+
+![New Image](https://user-images.githubusercontent.com/2480569/26893574-00534da0-4bbc-11e7-82b2-24646c3d6ff0.png)
+
+Then select AppImage, and click "Create Appliance".
+
+![screenshot_20170607_195852](https://user-images.githubusercontent.com/2480569/26893577-00aac72e-4bbc-11e7-8fbf-457b3be82e19.png)
+
+Done! An AppImage of Leafpad, a simple text editor, will be built. You can use this template as a starting point to customize for other applications.
+
+The following sections describe how to do the same manually.
+
 ## Setting up an AppImage target for the project
 
 You need to tell OBS that for all source code packages in your home project you want to generate AppImages. To enable a target for AppImage, you can either use the command line tool `osc meta prj -e ...` or use the OBS web interface:
