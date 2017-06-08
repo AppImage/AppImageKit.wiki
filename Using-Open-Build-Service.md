@@ -16,7 +16,7 @@ OBS support for AppImages was officially announced at the openSUSE Conference 20
 
 ![openSUSE chairman loves AppImage](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_45.jpg)
 
-openSUSE chairman loves AppImage: See his [talk](https://www.youtube.com/watch?v=BrWB2OZ9h2Y) ([slides](https://speakerdeck.com/sysrich/opensuse-conference-2017-the-t-rex-was-the-hero-of-jurassic-park)).
+openSUSE chairman loves AppImage: See his [talk](https://media.ccc.de/v/1320-opensuse-jurrassic-park) ([slides](https://speakerdeck.com/sysrich/opensuse-conference-2017-the-t-rex-was-the-hero-of-jurassic-park)).
 
 ### What is Open Build Service
 
