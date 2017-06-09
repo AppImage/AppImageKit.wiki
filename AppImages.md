@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Cerebral-Debugger** [Releases](https://github.com/cerebral/cerebral-debugger/releases) (thanks reflog)
  * **Scenarios** [Releases](https://github.com/stoplightio/desktop/releases) (thanks marbemac)
  * **grand-view** [Releases](https://github.com/bompi88/grand-view/releases) (thanks bompi88)
  * **CutePeaks** [Releases](https://github.com/labsquare/CutePeaks/releases) (thanks dridk)
