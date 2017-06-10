@@ -209,6 +209,7 @@ Feel free to put yours here, too.
 * https://build.opensuse.org/package/binaries/home:probono/DSRemote?repository=AppImage
 * https://build.opensuse.org/package/binaries/home:probono/Qactus?repository=AppImage
 * https://build.opensuse.org/package/binaries/home:probono/leafpad?repository=AppImage
+* https://github.com/olav-st/screencloud/blob/master/deploy/linux/appimage.yml
 
 ## Continuous builds with GitHub and OBS
 
