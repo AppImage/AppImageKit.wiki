@@ -16,12 +16,21 @@ To bundle daily LibreOffice builds (this also sets a private settings directory 
 set +e
 
 APP=LibreOfficeDev
+
+# Determine version
 DLD=$(wget -q "http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/" -O - | grep -o -e ">mas.*Linux_x86-64_deb.tar.gz" | cut -d ">" -f 2)
 OOODOWNLOADLINK='http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/'${DLD}
 VERSION1=$(echo "$DLD" | cut -d "_" -f 4)
 VERSION2=$(echo "$DLD" | cut -d "_" -f 2)
 export VERSION="${VERSION1}.${VERSION2}"
 echo "$VERSION"
+FILES=$(wget -q "http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/" -O - | grep -e ".*_deb.*gz" | cut -d '"' -f 6 | grep -v sdk)
+
+# Get all download URLs
+for FILE in $FILES ; do
+  URLS="$URLS http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/$FILE"
+done
+echo $URLS
 
 if [ -e ./$APP/$APP.AppDir ] ; then
   rm -rf ./$APP/$APP.AppDir || true
@@ -29,7 +38,7 @@ fi
 mkdir -p ./$APP/$APP.AppDir
 cd ./$APP || exit
 
-wget -c "$OOODOWNLOADLINK"
+wget -c "$URLS"
 
 tar xfvz ./*.tar.gz
 
