@@ -3,7 +3,7 @@ https://github.com/AppImage/AppImages/blob/master/recipes/libreoffice/Recipe
 
 ## Daily builds
 
-To bundle daily LibreOffice builds (this also sets a private settings directory for each build):
+To bundle daily LibreOffice builds with all languages (this also sets a private settings directory for each build):
 
 ```
 #!/bin/bash -x
@@ -38,7 +38,7 @@ fi
 mkdir -p ./$APP/$APP.AppDir
 cd ./$APP || exit
 
-wget -c "$URLS"
+wget -c $URLS
 
 tar xfvz ./*.tar.gz
 
@@ -84,10 +84,10 @@ cd ..
 
 # TODO: Integrate Update Information for AppImageUpdate binary delta updates
 
-wget -c "https://github.com/AppImage/AppImageKit/releases/download/9/appimagetool-x86_64.AppImage"
+wget -c "https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage"
 chmod a+x appimagetool-x86_64.AppImage
 # --comp xz to get a smaller but somewhat slower-launching AppImage
-./appimagetool-x86_64.AppImage ./LibreOfficeDev.AppDir -n -u 'zsync|http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/LibreOfficeDev-daily-x86_64.AppImage.zsync'
+./appimagetool-x86_64.AppImage ./LibreOfficeDev.AppDir -n -u 'zsync|http://dev-builds.libreoffice.org/daily/master/Linux-rpm_deb-x86_64@70-TDF/current/LibreOfficeDev-daily-x86_64.AppImage.zsync' --comp xz
 mv LibreOfficeDev-*.AppImage.zsync LibreOfficeDev-daily-x86_64.AppImage.zsync
 
 echo ""
