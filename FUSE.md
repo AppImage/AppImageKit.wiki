@@ -53,6 +53,8 @@ sudo mount -o loop Some.AppImage /mnt
 
 If that does not work, you might have an experimental [type 2 AppImage](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#type-2-image-format). These can directly be extracted. Run the AppImage with `--appimage-extract` to extract the contents of the AppImage.
 
+Note: `appimagetool-*.AppImage` can be extracted starting with [release version 9](https://github.com/AppImage/AppImageKit/releases/tag/9)
+
 ## Docker
 
 When running an AppImage from a Docker container you will get the following error:
@@ -77,6 +79,6 @@ rm -rf squashfs-root/
 [...]
 ```
 
-If extracting does not work (with the same error message as above), it means you have a really outdated copy of appimagetool. In this case, please go to our release page and download a newer release.
+Note: `appimagetool-*.AppImage` can be extracted starting with [release version 9](https://github.com/AppImage/AppImageKit/releases/tag/9)
 
-If you still want to use the AppImage directly if you're not in a container (e.g. on your local machine), you can combine this with some detection code that [attempts to find out if you're in a container or not](https://stackoverflow.com/a/23575107).
+If you want to decide whether to use the AppImage directly or extracted depending on whether you're in a container or not, for example in a build script, you can combine this with some [detection code](https://stackoverflow.com/a/23575107).
