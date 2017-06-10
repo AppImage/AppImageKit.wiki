@@ -44,10 +44,14 @@ find . -name "*.tar.gz" -exec tar xfvz {} \;
 
 cd $APP.AppDir/ || exit
 
+DEBS=$(find ../ -name "*.deb")
+for DEB in $DEBS; do
+  ar p "$DEB" data.tar.gz | tar zx
+done
+
 # Do not hardcode the version in the path
 mv $(readlink -f "./opt/libreofficedev*") ./opt/libreofficedev
 
-find ../ -name "*.deb" -exec dpkg -x \{\} . \;
 
 find . -name startcenter.desktop -exec cp \{\} . \;
 
