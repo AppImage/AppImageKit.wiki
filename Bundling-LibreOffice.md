@@ -40,7 +40,7 @@ cd ./$APP || exit
 
 wget -c $URLS
 
-tar xfvz ./*.tar.gz
+find . -name "*.tar.gz" -exec tar xfvz {} \;
 
 cd $APP.AppDir/ || exit
 
