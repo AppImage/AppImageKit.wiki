@@ -86,6 +86,8 @@ ln -s ./opt/libreofficedev/program/soffice ./AppRun
 
 cd ..
 
+sudo find *.AppDir/ -type f -executable -or -name *.so* -exec strip {} \;
+
 # TODO: Integrate Update Information for AppImageUpdate binary delta updates
 
 wget -c "https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage"
