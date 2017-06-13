@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 cu
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **RedmineTimeTracker** [Releases](https://github.com/ujiro99/RedmineTimeTracker/releases) (thanks ujiro99)
  * **MellowPlayer** [Releases](https://github.com/ColinDuquesnoy/MellowPlayer/releases) (thanks ColinDuquesnoy)
  * **CuarzoBrowser** [Releases](https://github.com/CuarzoSoftware/CuarzoBrowser/releases) (thanks juanlatorre)
  * **Cerebral-Debugger** [Releases](https://github.com/cerebral/cerebral-debugger/releases) (thanks reflog)
