@@ -107,5 +107,6 @@ echo "Then you should be able to run AppImageUpdate and only download"
 echo "the few MB that have changed from build to build."
 echo ""
 ```
-
-A more advanced version of this script can be found at https://github.com/antoniofaccioli/libreoffice-appimage
+## References
+* A more advanced version of this script can be found at https://github.com/antoniofaccioli/libreoffice-appimage
+* ESC decision http://nabble.documentfoundation.org/Libreoffice-qa-minutes-of-ESC-call-td4216506.html
