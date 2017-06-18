@@ -4,7 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 cu
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
- * **Mead* [Releases](https://github.com/perry-mitchell/mead/releases) (thanks perry-mitchell)
+ * **Mead** [Releases](https://github.com/perry-mitchell/mead/releases) (thanks perry-mitchell)
  * **Medium Desktop** [Releases](https://github.com/ex0dus-0x/medium-desktop/releases) (thanks ex0dus-0x)
  * **Brainsick® Code Compiler** [Releases](https://www.brainsick.cc/getting-started/) (thanks Iain Nicol)
  * **Peerio Desktop** [Releases](https://github.com/PeerioTechnologies/peerio-desktop/releases) (thanks anri-asaturov)
