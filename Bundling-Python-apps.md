@@ -7,7 +7,7 @@ To find out what Python files a Python app (let's say "SpiderOak") accesses, you
 Instead, it is advised that you use workingenv.py, a script that sets up an isolated environment into which you can install your Python app and its dependencies that are not part of the standard library. 
 
 ```bash
-wget http://svn.colorstudy.com/home/ianb/workingenv/workingenv.py
+pip2 install workingenv
 python workingenv.py MyNewEnvironment
 cd MyNewEnvironment/
 SITEPY=$(find -name site.py | head -n 1)
