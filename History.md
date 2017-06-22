@@ -22,7 +22,7 @@ This page contains a brief overview over the historyof the AppImage project, as 
 
 **November 2015** - [Linus Torvalds endorses AppImage](https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS), calling it "just very cool"
 
-**January 2017** - [linux-appimages.org](linux-appimages.org) is launched as part of the openDesktop.org software catalog
+**January 2017** - [linux-appimages.org](https://linux-appimages.org/) is launched as part of the openDesktop.org software catalog
 
 **May 2017** - [Open Build Service supports AppImage](https://speakerdeck.com/probonopd/opensuse-conference-2017-obs-b-appimage), can now build and host AppImages, as is demonstrated live at openSUSE Conference 2017
 
