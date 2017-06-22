@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 cu
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **Akiee** [Releases](http://rockiger.com/en/akiee/) (thanks Rockiger)
  * **Tockler** [Releases](https://github.com/MayGo/tockler/releases) (thanks MayGo)
  * **Kate PDF Converter** [Releases](https://github.com/christian-mv/kate_pdf_converter/releases) (thanks christian-mv)
  * **Eyestalker** [Releases](https://github.com/tbrouns/eyestalker/releases) (thanks tbrouns)
