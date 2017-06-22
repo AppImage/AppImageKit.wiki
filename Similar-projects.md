@@ -123,7 +123,13 @@ There are 2 sample applications available for download. The applications are not
 
 (Canonical)
 
-Now claimed by Canonical to be cross-distro, but appears to be mainly a frontend to a central App Store with Canonical as the gatekeeper and ubuntu-core as a required runtime. (Detailed analysis to be written) https://www.happyassassin.net/2016/06/16/on-snappy-and-flatpak-business-as-usual-in-the-canonical-propaganda-department/
+Now claimed by Canonical to be cross-distro, but appears to be mainly a frontend to a central App Store with Canonical as the gatekeeper and ubuntu-core as a required runtime.
+
+Snappy appears to be about ensuring Canonical control first and foremost. A Contributor License Agreement (CLA) needs to be signed to contribute. The Canonical store seems to have a pre-eminent, centralistic place in the Snappy ecosystem. While Canonical claims everyone can operate a store, each device is allowed to have one store only. If I understand it correctly, everything runs on certificates that Canonical centrally controls and plans to monetize. Also, everything is supposed to run "confined" by the system and apparently if an application needs extra rights, this becomes a subject of commercial discussion with Canonical.
+
+In contrast, AppImage is designed as a de-central system which gives all the power to application authors and end users, with no central intermediaries in between.
+
+https://www.happyassassin.net/2016/06/16/on-snappy-and-flatpak-business-as-usual-in-the-canonical-propaganda-department/
 
 ## Autopackage
 
