@@ -1,7 +1,7 @@
 A list of AppImages on the net. Feel free to add your projects to the top of this list.
 
 ## Upstream AppImages
-cu
+
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
  * **QjackCtl** [Releases](http://download.opensuse.org/repositories/home:/rncbc/AppImage/) (thanks rncbc)
