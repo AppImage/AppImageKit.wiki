@@ -8,7 +8,7 @@ In the over a decade experience with application bundles the kernel has proven n
 
 ### Library filenames
 
-The names of libraries should reflect the version as given by upstream. For example, `libarchive` is currently at version 3, so it should be called `libarchive.so.3` on all distributions. Currently it is not, resulting in the necessity for each application using it to bundle a private version, since the application cannot rely on the system-provided one, even if it is in fact version 3. The upstream developers say they can do nothing about this since the library filename is decided by distributions.
+The names of libraries should reflect the version as given by upstream. Currently it is not, resulting in the necessity for each application using it to bundle a private version, since the application cannot rely on the system-provided one. The upstream developers say they can do nothing about this since the library filename is decided by distributions.
 
 Example:
 * Ubuntu 12.04 has `libarchive.so.12` desipte it being version 3.x
