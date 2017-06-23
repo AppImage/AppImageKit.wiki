@@ -103,6 +103,8 @@ X11 libraries, Xlib, and the X protocol C-language Binding (XCB) should be handl
 * libX11.so.6 (uncertain if really all distributions bundle it)
 * libxcb.so.1 (uncertain if really all distributions bundle it)
 * libxcb-dri3.so.0 (uncertain if really all distributions bundle it)
+* libSM.so.6
+* Many other libX...
 
 ### OpenGL and Direct Rendering Manager (DRM)
 
