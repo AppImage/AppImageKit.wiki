@@ -4,6 +4,8 @@ openSUSE Chairman Richard Brown pointed out the need for this in a [talk](https:
 
 ![](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_50.jpg)
 
+This is not to say that the "least common denominator" approach does not work. In fact, the arguably two most successful "Desktop Linux" applications, LibreOffice and Firefox, are built on old build systems and bundle many libraries in order to be able to deliver one set of binaries to (almost) all "Desktop Linux" systems, independent of distributions, and have been doing this for quite some time now. But given some sane platform decisions, life could be made much easier for application developers who want to target the "Desktop Linux" platform.
+
 This page is here to collect ideas on what would be worthwhile to standardize on. It is meant as a basis to get the discussion started rather than finalized recommendations. You are welcome to edit this page to add factual information, but  if you fundamentally disagree with the direction of this page please [talk to us first](https://github.com/AppImage/AppImageKit/wiki/Chat) before editing this page.
 
 ## Kernel
