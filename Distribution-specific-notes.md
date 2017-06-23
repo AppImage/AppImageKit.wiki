@@ -1,5 +1,9 @@
 To make "Desktop Linux" a viable platform to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences. This page is here to collect ideas on what would be worthwhile to standardize on.
 
+## Kernel
+
+In the more than a decade experience with AppImage, the kernel never was an issue, since the interface between the kernel and userland is stable, and Linus Torvalds is heavily defending a stable userland interface. So no action required as far as AppImage is concerned. Applications should ensure they can run on a vanilla kernel without extra patches.
+
 ## Paths
 
 Despite there being the FHS, filesystem paths are different on different reason for no apparent reason. They should be standardized between all distributions.
