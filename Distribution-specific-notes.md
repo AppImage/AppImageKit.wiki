@@ -8,13 +8,17 @@ In the over a decade experience with application bundles the kernel has proven n
 
 ### Library filenames
 
-The names of libraries should reflect the version as given by upstream. Currently it is not, resulting in the necessity for each application using it to bundle a private version, since the application cannot rely on the system-provided one. The upstream developers say they can do nothing about this since the library filename is decided by distributions.
+The names of libraries should reflect the version as given by upstream. Currently it is not, resulting in the necessity for each application using it to bundle a private version, since the application cannot rely on the system-provided one. 
 
 Example:
 * Ubuntu 12.04 has `libarchive.so.12` desipte it being version 3.x
 * Ubuntu 14.04 has `libarchive.so.13` desipte it being version 3.x
 
-This should be changed so that every distribution that carries any version of libarchive version 3.x would contain `libarchive.so.3.xxx` and a symlink to `libarchive.so.3`, so that applications could rely on being able to link against `libarchive.so.3`. 
+This should be changed so that every distribution that carries any version of libarchive version 3.x would contain `libarchive.so.3.xxx` and a symlink to `libarchive.so.3`, so that applications could rely on being able to link against `libarchive.so.3`.
+ 
+The libarchive upstream developers say they can do nothing about this since the library filename is decided by distributions.
+
+> We might be able to make the number more consistent across platforms, but it would require someone to do the research into how cmake and autoconf generate build numbers on the many different platforms.
 
 References:
 https://github.com/libarchive/libarchive/issues/817
