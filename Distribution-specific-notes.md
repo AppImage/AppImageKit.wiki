@@ -6,6 +6,21 @@ In the over a decade experience with application bundles the kernel has proven n
 
 ## Paths
 
+### Library filenames
+
+The names of libraries should reflect the version as given by upstream. For example, `libarchive` is currently at version 3, so it should be called `libarchive.so.3` on all distributions. Currently it is not, resulting in the necessity for each application using it to bundle a private version, since the application cannot rely on the system-provided one, even if it is in fact version 3. The upstream developers say they can do nothing about this since the library filename is decided by distributions.
+
+Example:
+* Ubuntu 12.04 has `libarchive.so.12` desipte it being version 3.x
+* Ubuntu 14.04 has `libarchive.so.13` desipte it being version 3.x
+
+This should be changed so that every distribution that carries any version of libarchive version 3.x would contain `libarchive.so.3.xxx` and a symlink to `libarchive.so.3`, so that applications could rely on being able to link against `libarchive.so.3`. 
+
+References:
+https://github.com/libarchive/libarchive/issues/817
+
+### Library paths
+
 Despite there being the FHS, filesystem paths are different on different reason for no apparent reason. They should be standardized between all distributions.
 
 Example:
