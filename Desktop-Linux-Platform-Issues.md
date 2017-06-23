@@ -1,5 +1,9 @@
 To make "Desktop Linux" a viable platform (as in: Windows, macOS) to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences. 
 
+![](https://c1.staticflickr.com/9/8704/16793281720_49418bc05d.jpg)
+
+Credit: [MuseScore (CC BY 2.0)](https://www.flickr.com/photos/musescore/16793281720)
+
 openSUSE Chairman Richard Brown pointed out the need for this in a [talk](https://speakerdeck.com/sysrich/opensuse-conference-2017-the-t-rex-was-the-hero-of-jurassic-park) at openSUSE Conference 2017:
 
 ![](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_50.jpg)
