@@ -1,5 +1,16 @@
 To make "Desktop Linux" a viable platform to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of things that can be expected to be "there", in a consistant way, without unnecessary differences. This page is here to collect ideas on what would be worthwhile to standardize on
 
+## Paths
+
+Despite there being the FHS, filesystem paths are different on different reason for no apparent reason. They should be standardized between all distributions.
+
+Example:
+* Debian, Ubuntu: `/lib/i386-linux-gnu/`, `/lib/x86_64-linux-gnu/`
+* openSUSE: `/lib/`, `/lib64/`
+
+References:
+* https://wiki.debian.org/Multiarch
+
 ## Basic libraries
 
 ### libc
