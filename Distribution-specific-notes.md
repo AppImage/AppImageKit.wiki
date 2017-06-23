@@ -104,6 +104,7 @@ X11 libraries, Xlib, and the X protocol C-language Binding (XCB) should be handl
 * libxcb.so.1 (uncertain if really all distributions bundle it)
 * libxcb-dri3.so.0 (uncertain if really all distributions bundle it)
 * libSM.so.6
+* libXp.so.6 (currently not available on Fedora default installations)
 * Many other libX...
 
 ### OpenGL and Direct Rendering Manager (DRM)
@@ -153,7 +154,7 @@ These would ideally never have to be linked against directly:
 ### Image formats
 
 Currently every distribution names these differently:
-* libtiff
+* libtiff (Fedora and openSUSE lack `libtiff.so.4`)
 * libpng
 * libjpeg
 
@@ -171,14 +172,14 @@ References:
 * https://github.com/probonopd/linuxdeployqt/issues/35#issuecomment-256213517
 * https://github.com/probonopd/AppImages/pull/114
 
+### PCRE
+
+libpcre should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of this should be guaranteed to still run with later versions of this
+
+* openSUSE lacks libpcre.so.3
+
 ## Avoiding dependecies
 
 Certain distribution functionality/libraries should be purely optional. Software compiled on distributions should never require these as hard dependencies, but should rather check whether these are available, and fall back gracefully if they are not there.
 
 * `libselinux1`. Currently some software compiled on CentOS requires `libselinux1` even if SELinux is not used or wanted
-
-## Distribution specific notes
-
-* openSUSE lacks libpcre.so.3
-* Fedora lacks libXp.so.6
-* Fedora and openSUSE lack libtiff.so.4 (but can be symlinked cleverly)
