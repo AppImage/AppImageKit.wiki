@@ -192,7 +192,7 @@ libpcre should be handled by the distribution and they should provide a clearly 
 
 * openSUSE lacks libpcre.so.3
 
-## Avoiding dependecies
+## Weeak dependencies
 
 Certain distribution functionality/libraries should be purely optional. Software compiled on distributions should never require these as hard dependencies, but should rather check whether these are available, and fall back gracefully if they are not there.
 
