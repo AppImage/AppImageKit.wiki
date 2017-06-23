@@ -75,7 +75,7 @@ https://www.gnu.org/software/libc/
 
 Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in the oldest still-supported available distributions, and the library should be only very infrequently and only if there are severe reasons that really require an update.
 
-* `libstdc++.so.6`
+* libstdc++.so.6
 
 References:
 https://gcc.gnu.org/wiki/Libstdc++
