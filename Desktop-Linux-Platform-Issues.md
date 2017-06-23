@@ -4,7 +4,7 @@ openSUSE Chairman Richard Brown pointed out the need for this in a [talk](https:
 
 ![](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_50.jpg)
 
-This page is here to collect ideas on what would be worthwhile to standardize on. It is meant as a basis to get the discussion started rather than finalized recommendations.
+This page is here to collect ideas on what would be worthwhile to standardize on. It is meant as a basis to get the discussion started rather than finalized recommendations. You are welcome to edit this page to add factual information, but  if you fundamentally disagree with the direction of this page please [talk to us first](https://github.com/AppImage/AppImageKit/wiki/Chat) before editing this page.
 
 ## Kernel
 
