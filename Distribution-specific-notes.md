@@ -84,6 +84,26 @@ https://gcc.gnu.org/wiki/Libstdc++
 
 This should be abstracted in a way so that software compiled against OpenSSL would work against whatever version of OpenSSL comes with the system. Currently software compiled against a certain "letter" version (e.g., "f", "l") of OpenSSL will fail when another version of OpenSSL is available on the system. Applications written against earlier versions of it should be guaranteed to still run with later versions of this.
 
+Currently applications cannot rely on these:
+* libssl.so.1
+* libssl.so.1.0.0
+* libcrypto.so.1
+* libcrypto.so.1.0.0
+
+They should be standardized across all distributions. Then applications could rely on these from the system rather than having to privately bundle their own copies.
+
+References:
+* https://github.com/probonopd/AppImages/commit/6c7473d8cdaaa2572248dcc53d7f617a577ade6b
+* http://stackoverflow.com/questions/32644157/forcing-a-binary-to-use-a-specific-newer-version-of-a-shared-library-so
+
+### X11 libraries, Xlib, XCB
+
+X11 libraries, Xlib, and the X protocol C-language Binding (XCB) should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
+
+* libX11.so.6 (uncertain if really all distributions bundle it)
+* libxcb.so.1 (uncertain if really all distributions bundle it)
+* libxcb-dri3.so.0 (uncertain if really all distributions bundle it)
+
 ### OpenGL and Direct Rendering Manager (DRM)
 
 OpenGL and the and Direct Rendering Manager (DRM) should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
@@ -94,7 +114,60 @@ OpenGL and the and Direct Rendering Manager (DRM) should be handled by the distr
 References:
 * https://dri.freedesktop.org/wiki/DRM/
 
-###
+### ALSA and PulseAudio
+
+Sound should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
+
+* libasound.so.2
+* PulseAudio libraries (tbd)
+
+### Gtk+ and Gdk
+
+Gtk+ and Gdk should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
+
+Ideally, there would be a defined library to develop against, e.g., `libgtk.so.2` for Gtk+2 and `libgtk.so.3` and applications would be compiled against those instead of a multitude of individual libraries that make up "Gtk+".
+
+Example:
+* libgdk_pixbuf-2.0.so.0
+* Many more (are they defined somewhere)
+
+# GLib
+
+GLib should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older version than what is available in the oldest still-supported available distributions, and the library should be only very infrequently and only if there are severe reasons that really require an update. Applications written against earlier versions of this should be guaranteed to still run with later versions of this.
+
+* libglib-2.0.so.0
+
+### Fonts and font rendering
+
+Fonts and font rendering libraries should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
+
+* libfontconfig.so.1
+
+These would ideally never have to be linked against directly:
+* libpangoft2-1.0.so.0
+* libpangocairo-1.0.so.0
+* libpango-1.0.so.0
+
+### Image formats
+
+Currently every distribution names these differently:
+* libtiff
+* libpng
+* libjpeg
+
+They should be named the same in all distributions. Then applications could rely on these from the system rather than having to privately bundle their own copies.
+
+### NSS
+
+Currently distributions ship incompatible versions of:
+* libnss3.so
+* libsoftokn3.so
+
+They should be standardized across all distributions. Then applications could rely on these from the system rather than having to privately bundle their own copies.
+
+References:
+* https://github.com/probonopd/linuxdeployqt/issues/35#issuecomment-256213517
+* https://github.com/probonopd/AppImages/pull/114
 
 ## Avoiding dependecies
 
