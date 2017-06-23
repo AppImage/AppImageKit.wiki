@@ -162,8 +162,16 @@ They should be named the same in all distributions. Then applications could rely
 
 ### NSS
 
-Currently distributions ship incompatible versions of:
+Currently distributions ship no or incompatible versions of:
 * libnss3.so
+* libnssutil3.so
+* libsmime3.so
+* libssl3.so
+* libfreebl3.so
+* libfreeblpriv3.so
+* libnssckbi.so
+* libnssdbm3.so
+* libnsssysinit.so
 * libsoftokn3.so
 
 They should be standardized across all distributions. Then applications could rely on these from the system rather than having to privately bundle their own copies.
