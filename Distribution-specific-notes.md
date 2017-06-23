@@ -25,6 +25,12 @@ This should be abstracted in a way so that software compiled against OpenSSL wou
 
 (to be continued)
 
+## Avoiding dependecies
+
+Certain distribution functionality/libraries should be purely optional. Software compiled on distributions should never require these as hard dependencies, but should rather check whether these are available, and fall back gracefully if they are not there.
+
+* `libselinux1`. Currently some software compiled on CentOS requires `libselinux1` even if SELinux is not used or wanted
+
 ## Distribution specific notes
 
 * openSUSE lacks libpcre.so.3
