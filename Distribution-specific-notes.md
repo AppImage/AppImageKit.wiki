@@ -131,7 +131,7 @@ Example:
 * libgdk_pixbuf-2.0.so.0
 * Many more (are they defined somewhere)
 
-# GLib
+### GLib
 
 GLib should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older version than what is available in the oldest still-supported available distributions, and the library should be only very infrequently and only if there are severe reasons that really require an update. Applications written against earlier versions of this should be guaranteed to still run with later versions of this.
 
