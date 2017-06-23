@@ -1,4 +1,4 @@
-To make "Desktop Linux" a viable platform to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of things that can be expected to be "there", in a consistant way, without unnecessary differences. This page is here to collect ideas on what would be worthwhile to standardize on
+To make "Desktop Linux" a viable platform to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences. This page is here to collect ideas on what would be worthwhile to standardize on.
 
 ## Paths
 
@@ -17,7 +17,7 @@ Applications should be able to rely on certain basic infrastructure libraries to
 
 ### glibc
 
-Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in commonly available distributions.
+Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in the oldest still-supported available distributions, and the library should be only very infrequently and only if there are severe reasons that really require an update.
 
 * ld-linux.so.2
 * ld-linux-x86-64.so.2
@@ -47,6 +47,15 @@ These files are all part of the GNU C Library which should never be bundled. Lis
 
 References:
 https://www.gnu.org/software/libc/
+
+### libstdc++.so.6
+
+Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in the oldest still-supported available distributions, and the library should be only very infrequently and only if there are severe reasons that really require an update.
+
+* `libstdc++.so.6`
+
+References:
+https://gcc.gnu.org/wiki/Libstdc++
 
 ### OpenSSL
 
