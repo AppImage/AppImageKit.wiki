@@ -1,3 +1,19 @@
- * openSUSE lacks libpcre.so.3
- * Fedora lacks libXp.so.6
- * Fedora and openSUSE lack libtiff.so.4 (but can be symlinked cleverly)
+To make "Desktop Linux" a viable platform to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of things that can be expected to be "there", in a consistant way, without unnecessary differences. This page is here to collect ideas on what would be worthwhile to standardize on
+
+## Basic libraries
+
+### libc
+
+Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in commonly available distributions.
+
+### OpenSSL
+
+This should be abstracted in a way so that software compiled against OpenSSL would work against whatever version of OpenSSL comes with the system. Currently software compiled against a certain "letter" version (e.g., "f", "l") of OpenSSL will fail when another version of OpenSSL is available on the system.
+
+(to be continued)
+
+## Distribution specific notes
+
+* openSUSE lacks libpcre.so.3
+* Fedora lacks libXp.so.6
+* Fedora and openSUSE lack libtiff.so.4 (but can be symlinked cleverly)
