@@ -2,7 +2,7 @@ To make "Desktop Linux" a viable platform to develop against, we either need to 
 
 ## Kernel
 
-In the more than a decade experience with AppImage, the kernel never was an issue, since the interface between the kernel and userland is stable, and Linus Torvalds is heavily defending a stable userland interface. So no action required as far as AppImage is concerned. Applications should ensure they can run on a vanilla kernel without extra patches.
+In the over a decade experience with application bundles the kernel has proven never to be an issue, since the interface between the kernel and userland is stable, and Linus Torvalds is heavily defending a stable userland interface. So no action required as far as AppImage is concerned. Applications should ensure they can run on a vanilla kernel without extra patches.
 
 ## Paths
 
