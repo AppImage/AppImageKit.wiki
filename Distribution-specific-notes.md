@@ -15,9 +15,38 @@ References:
 
 Applications should be able to rely on certain basic infrastructure libraries to be provided by all distributions in the default installation. They should be standardized between all distributions.
 
-### libc
+### glibc
 
 Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in commonly available distributions.
+
+* ld-linux.so.2
+* ld-linux-x86-64.so.2
+* libanl.so.1
+* libBrokenLocale.so.1
+* libcidn.so.1
+* libcrypt.so.1
+* libc.so.6
+* libdl.so.2
+* libm.so.6
+* libmvec.so.1
+* libnsl.so.1
+* libnss_compat.so.2
+* libnss_db.so.2
+* libnss_dns.so.2
+* libnss_files.so.2
+* libnss_hesiod.so.2
+* libnss_nisplus.so.2
+* libnss_nis.so.2
+* libpthread.so.0
+* libresolv.so.2
+* librt.so.1
+* libthread_db.so.1
+* libutil.so.1
+
+These files are all part of the GNU C Library which should never be bundled. List was generated from a fresh build of glibc 2.25.
+
+References:
+https://www.gnu.org/software/libc/
 
 ### OpenSSL
 
