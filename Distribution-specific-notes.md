@@ -13,6 +13,8 @@ References:
 
 ## Basic libraries
 
+Applications should be able to rely on certain basic infrastructure libraries to be provided by all distributions in the default installation. They should be standardized between all distributions.
+
 ### libc
 
 Ideally this library would be frozen indefinitely. Why is it necessary to still keep adding symbols to it, making software compiled against later versions fail on earlier versions? If freezing this is not realistic, then at least build systems should use older versions than what is available in commonly available distributions.
