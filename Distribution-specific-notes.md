@@ -1,3 +1,5 @@
+![](https://speakerd.s3.amazonaws.com/presentations/bd181e22b0f9417f983c600747c1b708/slide_50.jpg)
+
 To make "Desktop Linux" a viable platform to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences. This page is here to collect ideas on what would be worthwhile to standardize on.
 
 ## Kernel
