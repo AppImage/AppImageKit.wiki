@@ -207,6 +207,11 @@ Certain distribution functionality/libraries should be purely optional. Software
 
 * `libselinux1`. Currently some software compiled on CentOS requires `libselinux1` even if SELinux is not used or wanted
 
+## ELF handling in desktop environments
+
+Desktop environments should handle ELF files with missing executable bits more gracefully.
+https://github.com/AppImage/AppImageKit/issues/374
+
 ## Relevant forums
 
 Where should we discuss this? Please add ideas here.
