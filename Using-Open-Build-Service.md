@@ -139,11 +139,15 @@ __Question:__ From which repositories can rpms be installed? Only my own or thos
 
 ```
 app: APPIMAGE_NAME
-# binpatch: true
 
 ingredients:
   packages:
-    - RPM_PACKAGE_NAME
+    - PACKAGE_NAME
+
+script:
+  - cd $BUILD_APPDIR/
+  - cp $BUILD_APPDIR/usr/share/applications/NAME.desktop $BUILD_APPDIR
+  - cp $BUILD_APPDIR/usr/share/pixmaps/NAME.png $BUILD_APPDIR
 ```
 
 #### Simple example building from source
