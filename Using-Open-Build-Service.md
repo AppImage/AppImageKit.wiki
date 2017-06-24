@@ -253,5 +253,6 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 
 ## Issues
 * https://github.com/openSUSE/open-build-service/issues/3279 appimage.yml fails when no build: packages: key is present
+* https://github.com/openSUSE/open-build-service/issues/3280 "latest" zsnyc symlink does not get correct name
 
 Short link to this page: https://git.io/obs-ai
