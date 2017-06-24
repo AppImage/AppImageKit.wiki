@@ -162,6 +162,9 @@ These would ideally never have to be linked against directly:
 * libpangoft2-1.0.so.0
 * libpangocairo-1.0.so.0
 * libpango-1.0.so.0
+* libpangomm-1.4.so.1
+
+With increasing frequency, we are running into `symbol lookup error: /usr/lib64/libpangoft2-1.0.so.0: undefined symbol: hb_buffer_set_cluster_level`. Why?
 
 ### Image formats
 
