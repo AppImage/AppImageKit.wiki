@@ -139,10 +139,11 @@ __Question:__ From which repositories can rpms be installed? Only my own or thos
 
 ```
 app: APPIMAGE_NAME
+binpatch: true
 
 ingredients:
   packages:
-    - PACKAGE_NAME
+    - RPM_PACKAGE_NAME
 
 script:
   - cd $BUILD_APPDIR/
