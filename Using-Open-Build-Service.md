@@ -256,6 +256,7 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 * For AppImages released on OBS by the original application author or group (i.e., "upstream builds"), metadata about successfully built AppImages could be pushed to openDesktop.org, so that they would appear on sites like https://www.linux-appimages.org and https://www.linux-apps.com automatically
 * Remove the need to upload a (pointless, as in no additional information) `_service` file
 * Make rpm-to-AppImage easier by removing the need for the FIXMEs in https://build.opensuse.org/package/view_file/home:probono/VLC/appimage.yml?expand=1
+* Find a way to automate the building of all Tumbleweed source packages that are built against LEAP as well
 
 ## Issues
 * https://github.com/openSUSE/open-build-service/issues/3279 appimage.yml fails when no build: packages: key is present
