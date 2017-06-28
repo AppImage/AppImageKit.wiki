@@ -108,6 +108,15 @@ References:
 * https://github.com/probonopd/AppImages/commit/6c7473d8cdaaa2572248dcc53d7f617a577ade6b
 * http://stackoverflow.com/questions/32644157/forcing-a-binary-to-use-a-specific-newer-version-of-a-shared-library-so
 
+### Kerberos
+
+The following libraries currently cannot be safely assumed to be part of every distribution:
+* libkrb5.so.26
+* libkrb5.so.3
+* libkrb5support.so.0
+
+Distributions should agree on `libkrb.so.5` being the name for Kerberos 5. Then applications could rely on these from the system rather than having to privately bundle their own copies.
+
 ### X11 libraries, Xlib, XCB
 
 X11 libraries, Xlib, and the X protocol C-language Binding (XCB) should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
