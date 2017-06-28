@@ -166,6 +166,15 @@ These would ideally never have to be linked against directly:
 
 With increasing frequency, we are running into `symbol lookup error: /usr/lib64/libpangoft2-1.0.so.0: undefined symbol: hb_buffer_set_cluster_level`. Why?
 
+### HarfBuzz
+
+Bundling HarfBuzz seems to cause `symbol lookup error: /usr/lib64/libpangoft2-1.0.so.0: undefined symbol: hb_buffer_set_cluster_level`. 
+
+HarfBuzz should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
+
+References:
+https://www.freedesktop.org/wiki/Software/HarfBuzz/
+
 ### Image formats
 
 Currently every distribution names these differently:
