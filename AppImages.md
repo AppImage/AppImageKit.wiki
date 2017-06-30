@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **PrusaControl** [Releases](http://prusacontrol.org/) (thanks Tibor Vavra and Prusa Research)
  * **Sabaki** [Releases](https://github.com/yishn/Sabaki/releases) (thanks yishn)
  * **Arkona II** [Releases](https://github.com/uzudil/arkona2/releases) (thanks uzudil)
  * **mki3dgame** [Releases](https://github.com/mki1967/mki3dgame/releases) (thanks mki1967)
