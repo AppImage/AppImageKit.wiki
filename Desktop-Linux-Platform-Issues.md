@@ -217,7 +217,8 @@ References:
 
 libpcre should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of this should be guaranteed to still run with later versions of this
 
-* openSUSE lacks libpcre.so.3
+* openSUSE (as of 2017) lacks libpcre.so.3 but provides libpcre.so.1
+* Ubuntu (as of 2017) lacks libpcre.so.1 but provides libpcre.so.3
 
 ## Weak dependencies
 
