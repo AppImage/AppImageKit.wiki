@@ -3,7 +3,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 ## Upstream AppImages
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
-
+ * **ScreenCloud** [Releases](http://download.opensuse.org/repositories/home:/olav-st:/branches:/OBS:/AppImage:/Templates/AppImage/) (thanks olav-st)
  * **QOwnNotes** [Releases](http://www.qownnotes.org/installation#AppImage) (thanks pbekerle)
  * **OpenOrienteering Mapper** [Releases](https://build.opensuse.org/package/binaries/home:dg0yt:branches:home:dg0yt:staging/openorienteering-mapper-unstable?repository=AppImage) (thanks dg0yt)
  * **PrusaControl** [Releases](http://prusacontrol.org/) (thanks Tibor Vavra and Prusa Research)
