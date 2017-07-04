@@ -216,6 +216,7 @@ Feel free to put yours here, too.
 * https://build.opensuse.org/package/binaries/home:probono/leafpad?repository=AppImage
 * https://github.com/olav-st/screencloud/blob/master/deploy/linux/appimage.yml
 * https://build.opensuse.org/package/view_file/home:pbek:QOwnNotes/desktop/appimage.yml?expand=1
+* https://build.opensuse.org/package/view_file/home:olav-st:branches:OBS:AppImage:Templates/ScreenCloud/appimage.yml?expand=1
 
 ## Continuous builds with GitHub and OBS
 
