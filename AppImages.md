@@ -4,6 +4,7 @@ A list of AppImages on the net. Feel free to add your projects to the top of thi
 
 This section lists AppImages available for download from upstream projects or vendors. Upstream means that you get the AppImage directly from the original authors of the software with no intermediaries like distributions.
 
+ * **AHGequip** [Releases](https://github.com/TroopTrack/AHGequip/releases) (thanks TroopTrack)
  * **Filmulator** [Releases](https://github.com/CarVac/filmulator-gui/) (thanks CarVac)
  * **ScreenCloud** [Releases](http://download.opensuse.org/repositories/home:/olav-st:/branches:/OBS:/AppImage:/Templates/AppImage/) (thanks olav-st)
  * **QOwnNotes** [Releases](http://www.qownnotes.org/installation#AppImage) (thanks pbekerle)
