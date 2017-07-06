@@ -123,7 +123,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **MrWriter** [Releases](http://unruhschuh.github.io/MrWriter/) (thanks unruhschuh)
  * **ms-teams-linux** [Releases](https://github.com/karmainside/ms-teams-linux) (thanks karmainside)
  * **Mudlet** [Releases](http://www.mudlet.org/download/#linux)
- * **MuseScore** [Releases](https://musescore.org/en/download#AppImage) [Nightlies](https://bintray.com/musescore) [Pull Request](https://github.com/musescore/MuseScore/pull/2362) (thanks shoogle)
+ * **MuseScore** [Releases](https://musescore.org/en/download#AppImage) [Nightlies](https://musescore.org/en/download#Nightly-versions) [Pull Request](https://github.com/musescore/MuseScore/pull/2362) (thanks shoogle)
  * **mycard** [Releases](https://github.com/mycard/mycard/releases) (thanks zh99998)
  * **My eReuse.org & Support** [Releases](https://github.com/eReuse/desktop-app/releases) (thanks JNadeu)
  * **MyPaint** [Continuous builds](https://travis-ci.org/mypaint/mypaint) (thanks achadwick)
