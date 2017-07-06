@@ -1,4 +1,4 @@
-A list of AppImages on the net. Feel free to add your projects to the top of this list.
+A list of AppImages on the net. Feel free to add your projects alphabetically to this list.
 
 ## Upstream AppImages
 
