@@ -95,6 +95,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **james** [Upcoming Releases](https://github.com/james-proxy/james/blob/431854348181b11132631a0b62e0eb8a1a8ea907/CHANGELOG.md) (thanks tomitm)
  * **JetBrains Toolbox App** [Early Access Program](https://confluence.jetbrains.com/display/ToolboxApp/JetBrains+Toolbox+App+-+Early+Access+Program) (thanks kropp)
  * **jiMUD** [Releases](https://github.com/icewolfz/jiMUD/releases) (thanks icewolfz)
+ * **JumpFm** [Releases](https://github.com/Gilad-Kutiel-App/jumpfm/releases) (thanks gkutiel)
  * **Kaku** [Releases](https://github.com/EragonJ/Kaku/releases) (thanks EragonJ)
  * **Kate PDF Converter** [Releases](https://github.com/christian-mv/kate_pdf_converter/releases) (thanks christian-mv)
  * **Kdenlive** [Alpha](https://kdenlive.org/2016/10/kdenlive-packages-available-for-testing/) (thanks j-b-m)
