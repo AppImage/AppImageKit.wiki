@@ -195,6 +195,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **--shots** [Releases](https://github.com/binjospookie/--shots/releases) (thanks binjospookie)
  * **Siril** [Releases](https://free-astro.org/download/Siril-0.9.6.glibc2.14-x86_64.AppImage) (thanks free-astro.org)
  * **Skrifa** [Releases](https://github.com/Skrifa/Skrifa/releases) (thanks HyuchiaDiego)
+ * **Skycoin** [Releases](https://www.skycoin.net/downloads/)
  * **Sky for Linux** (Skype for Business/Lync compatible client) [Releases](https://tel.red/linux.php)
  * **Simply Fortran** [Releases](http://simplyfortran.com/linux/download/) (unfortunately inside a .tar.gz)
  * **Snoost Client** [Releases](https://www.snoost.com/about/client/)
