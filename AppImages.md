@@ -25,6 +25,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **blubVolley** [Releases](https://www.blub-game.com/download.html)
  * **Brainsick® Code Compiler** [Releases](https://www.brainsick.cc/getting-started/) (thanks Iain Nicol)
  * **Buttercup** [Releases](https://github.com/buttercup-pw/buttercup/releases) (thanks sallar)
+ * **Calculist** [Releases](https://github.com/calculist/calculist-desktop) (thanks danallison)
  * **Caprine** [Releases](https://github.com/sindresorhus/caprine/releases) (thanks sindresorhus)
  * **Carrot Man** [Releases on twitch.io](https://yousry.itch.io/carrot-man) (thanks yousry) (needs glibc++ 3.4.22)
  * **Cerebral-Debugger** [Releases](https://github.com/cerebral/cerebral-debugger/releases) (thanks reflog)
