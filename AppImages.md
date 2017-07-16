@@ -217,6 +217,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Subsurface** [releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
  * **Subvertise** [Releases](https://github.com/nullism/subvertise/releases) (thanks nullism)
  * **SuperProductivity** [Releases](https://github.com/johannesjo/super-productivity#linux) (thanks johannesjo)
+ * **Switch Reloaded** [Continuous builds](https://travis-ci.org/tim-sueberkrueb/switch-reloaded) (thanks tim-sueberkrueb)
  * **sylk-webrtc** [Releases](http://sylkserver.com/download/) https://github.com/AGProjects/sylk-webrtc (thanks saghul)
  * **sys-journald** [Test](http://test.webstratege.fr/sys-journald-0.1.1-1-x86_64.AppImage) (thanks papajoker)
  * **TagFlow** [Beta](http://www.tagflow.ch/en/linux.html)
