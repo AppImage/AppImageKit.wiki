@@ -257,4 +257,5 @@ English translation:
 * http://www.valdyas.org/fading/index.cgi/2016/06/17 and comments on https://www.reddit.com/r/linux/comments/4oihga/appimages_snaps_xdgappswflatpaks/
 * https://plus.google.com/+DirkHohndel/posts/cFZLu9bEGx2
 * Antithesis: http://kmkeen.com/maintainers-matter/
+* c't Linux 2017: Praxis und Root-Know-How für den Linux-Alltag (German) https://books.google.de/books?id=mOmNDQAAQBAJ&pg=PA20&dq=appimage#v=onepage&q=appimage&f=false
 * https://github.com/probonopd/AppImageKit/files/327061/evolution.pdf Caution: Might be humorous. Or not.
