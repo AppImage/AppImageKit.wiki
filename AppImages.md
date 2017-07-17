@@ -87,6 +87,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **IG:dm Messenger** [Releases](https://github.com/ifedapoolarewaju/igdm/releases) (thanks ifedapoolarewaju)
  * **IIT Madras Network Auth** [Releases](https://github.com/shahidhk/iitm-network-auth-app/releases) (thanks shahidhk)
  * **ImagePlay** [Releases](http://imageplay.io/#download) (thanks schmk2)
+ * **Imagine** [Releases](https://github.com/meowtec/Imagine/releases) (thanks meowtec)
  * **infinite-electron** eBook reader [Releases](https://github.com/InfiniteLibrary/infinite-electron/releases) (thanks ekmartin)
  * **Insomnia** [Releases](https://insomnia.rest/download/) (thanks gschier)
  * **InstaTech Client** [Releases](https://instatech.org/Downloads)
