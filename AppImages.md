@@ -198,6 +198,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **ScienceFair** [Releases](https://github.com/codeforscience/sciencefair/releases) (thanks blahah)
  * **ScreenCloud** [Releases](http://download.opensuse.org/repositories/home:/olav-st:/branches:/OBS:/AppImage:/Templates/AppImage/) (thanks olav-st)
  * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release) (thanks jghali)
+ * **SerialPlot** [Releases](https://hackaday.io/project/5334-serialplot-realtime-plotting-software) (thanks Hasan Yavuz Özderya)
  * **--shots** [Releases](https://github.com/binjospookie/--shots/releases) (thanks binjospookie)
  * **Siril** [Releases](https://free-astro.org/download/Siril-0.9.6.glibc2.14-x86_64.AppImage) (thanks free-astro.org)
  * **Skrifa** [Releases](https://github.com/Skrifa/Skrifa/releases) (thanks HyuchiaDiego)
