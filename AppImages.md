@@ -122,7 +122,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **MellowPlayer** [Releases](https://github.com/ColinDuquesnoy/MellowPlayer/releases) (thanks ColinDuquesnoy)
  * **Memory – The Minor Planets** [Releases on twitch.io](https://yousry.itch.io/memory-the-minor-planets) (thanks yousry)
  * **Microsoft PowerShell** [Alpha releases](https://travis-ci.org/PowerShell/PowerShell/) (thanks andschwa)
- * **MIRTK** [Releases](https://bintray.com/schuhschuh/AppImages/MIRTK/master#files) (thanks schuhschuh)
+ * **MIRTK Medical Image Registration ToolKit** [Releases](https://bintray.com/schuhschuh/AppImages/MIRTK/master#files) (thanks schuhschuh)
  * **MisRCON** [Releases](https://github.com/csprance/MisRCON/releases) (thanks csprance)
  * **mki3dgame** [Releases](https://github.com/mki1967/mki3dgame/releases) (thanks mki1967)
  * **Molotov** [Releases](http://www.molotov.tv/download) (unfortunately inside .tar.gz2)
