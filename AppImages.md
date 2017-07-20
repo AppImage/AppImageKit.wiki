@@ -157,6 +157,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Patchwork** [Releases](https://github.com/ssbc/patchw) (thanks ssbc)
  * **PatternPaint** [Continuous builds](https://travis-ci.org/Blinkinlabs/PatternPaint/) (thanks cibomahto)
  * **Peerio Desktop** [Releases](https://github.com/PeerioTechnologies/peerio-desktop/releases) (thanks anri-asaturov)
+ * **Pencil2D** animation/drawing software [Releases](https://github.com/pencil2d/pencil) (thanks J5lx)
  * **Peruse** KDE comic book viewer (KDE **not** needed to run!) [Releases](https://peruse.kde.org/) (thanks leinir)
  * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678) (thanks Carmelo_DrRaw)
  * **pipam** [Releases](https://github.com/pipam/pipam/releases) (thanks facekapow)
