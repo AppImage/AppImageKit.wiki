@@ -38,6 +38,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **COOL** game [Releases on twitch.io](https://yousry.itch.io/cool) (thanks yousry)
  * **CuarzoBrowser** [Releases](https://github.com/CuarzoSoftware/CuarzoBrowser/releases) (thanks juanlatorre)
  * **CubicSDR** [Releases](https://github.com/cjcliffe/CubicSDR/releases)
+ * **Cumulus** [Releases](https://github.com/vadrian89/cumulus-qt) (thanks vadrian89)
  * **Crypter** [Releases](https://github.com/HR/Crypter/releases) (thanks HR)
  * Ultimaker **Cura** [Releases](https://software.ultimaker.com/?show=), [Open Beta](http://software.ultimaker.com/Cura_open_beta/), and [Experimental](https://github.com/Ultimaker/Cura/issues/718#issuecomment-255679536) (thanks awhiemstra)
  * **CutePeaks** [Releases](https://github.com/labsquare/CutePeaks/releases) (thanks dridk)
