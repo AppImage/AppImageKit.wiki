@@ -57,6 +57,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Drassil** [Releases](http://app.drassil.net/site/en/download-apps) (thanks Yehonal)
  * **Drawpile** [Releases](http://drawpile.net/download/) (thanks callaa)
  * **easel-driver-linux** for Inventables X-Carve [Releases](https://github.com/mastercactapus/easel-driver-linux/releases) (thanks mastercactapus)
+ * **EKO** sound editor [Continuous builds](https://travis-ci.org/psemiletov/eko) (thanks psemiletov)
  * **ElectronPass** [Continuous builds](https://travis-ci.org/electronpass/electronpass-desktop) (thanks zigapk)
  * **electron-simple-updater** [Releases](https://github.com/megahertz/electron-simple-updater/releases) (thanks megahertz)
  * **Embedded IDE** [Releases](https://github.com/martinribelotta/embedded-ide/releases) (thanks martinribelotta)
