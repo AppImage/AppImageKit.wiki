@@ -204,6 +204,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release) (thanks jghali)
  * **SerialPlot** [Releases](https://hackaday.io/project/5334-serialplot-realtime-plotting-software) (thanks Hasan Yavuz Özderya)
  * **--shots** [Releases](https://github.com/binjospookie/--shots/releases) (thanks binjospookie)
+ * **SigmaSpectra** earthquake analysis [Continuous builds](https://travis-ci.org/arkottke/sigmaspectra) (thanks arkottke)
  * **Siril** [Releases](https://free-astro.org/download/Siril-0.9.6.glibc2.14-x86_64.AppImage) (thanks free-astro.org)
  * **Skrifa** [Releases](https://github.com/Skrifa/Skrifa/releases) (thanks HyuchiaDiego)
  * **Skycoin** [Releases](https://www.skycoin.net/downloads/)
