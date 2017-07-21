@@ -23,6 +23,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Billy** [Releases](https://github.com/haimich/billy/releases) (thanks haimich)
  * **Blackmagic Fusion** [Releases](https://www.blackmagicdesign.com/products/fusion)
  * **blubVolley** [Releases](https://www.blub-game.com/download.html)
+ * **BNB** Run and serve your web apps in .dev domains on your develop machine [Releases](https://github.com/layerssss/bnb/releases) (thanks layerssss)
  * **Brainsick® Code Compiler** [Releases](https://www.brainsick.cc/getting-started/) (thanks Iain Nicol)
  * **Buttercup** [Releases](https://github.com/buttercup-pw/buttercup/releases) (thanks sallar)
  * **Calculist** [Releases](https://github.com/calculist/calculist-desktop) (thanks danallison)
