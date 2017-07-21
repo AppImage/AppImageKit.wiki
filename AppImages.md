@@ -242,6 +242,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Universal Love** [Releases on twitch.io](https://tebell.itch.io/universal-love/) (thanks tebell)
  * **Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
  * **Unreel** [Releases](https://github.com/linux-man/unreel/releases) (thanks linux-man)
+ * **Upterm** IDE in the world of terminals [Releases](https://github.com/railsware/upterm/releases) (thanks vlad-shatskyi)
  * **Vespucci** [Releases](http://vespucciproject.org/#download) (thanks dpfoose)
  * **Vessel** [Releases](https://github.com/aaroncox/vessel/releases) (thanks aaroncox)
  * **VidCutter** [Releases](https://github.com/ozmartian/vidcutter/releases) (thanks ozmartian)
