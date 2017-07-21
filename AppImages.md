@@ -116,7 +116,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Lepton** [Releases](https://github.com/hackjutsu/Lepton/releases) (thanks hackjutsu)
  * **LibrePCB** [Nightlies](https://bintray.com/librepcb) (thanks ubruhin)
  * **Liri Calculator** [Continuous builds](https://travis-ci.org/lirios/calculator) (thanks pierremtb)
- * **Lisk Nano** [Releases](https://github.com/LiskHQ/lisk-nano/releases) (thanks slaweet)
+ * **Lisk Nano** Blockchain Application Platform [Releases](https://github.com/LiskHQ/lisk-nano/releases) (thanks slaweet)
  * **LiveZilla** [Releases](http://www.livezilla.net/downloads/en/)
  * **Mead** [Releases](https://github.com/perry-mitchell/mead/releases) (thanks perry-mitchell)
  * **Medium Desktop** [Releases](https://github.com/ex0dus-0x/medium-desktop/releases) (thanks ex0dus-0x)
