@@ -215,6 +215,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Simply Fortran** [Releases](http://simplyfortran.com/linux/download/) (unfortunately inside a .tar.gz)
  * **Snoost Client** [Releases](https://www.snoost.com/about/client/)
  * **SortPixels** [Releases](https://github.com/thorpelawrence/SortPixels_Qt/releases) (thanks thorpelawrence)
+ * **spectrum-editor** Text editor with ZX Spectrum theme [Releases](https://github.com/thorpelawrence/spectrum-editor/releases) (thanks thorpelawrence)
  * **Spotify Web Player for Linux** [Releases](https://github.com/Quacky2200/Spotify-Web-Player-for-Linux/releases) (thanks Quacky2200)
  * **Stacer** [Releases](https://github.com/oguzhaninan/Stacer/releases) (thanks oguzhaninan)
  * **Standard Notes** [Releases](https://standardnotes.org/) (thanks mobitar)
