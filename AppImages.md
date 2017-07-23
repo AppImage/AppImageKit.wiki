@@ -113,6 +113,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **LabPowerQt** [Releases](https://github.com/crapp/labpowerqt/releases) (thanks crapp)
  * **Langly** [Releases](https://github.com/christofferok/langly/releases) (thanks christofferok)
  * **LaserWeb** [Releases](https://github.com/LaserWeb/LaserWeb4-Binaries/releases) (thanks jorgerobles)
+ * **LDView** render LDraw files, e.g., to STL for 3D printing [Continuous builds](http://download.opensuse.org/repositories/home:/pbartfai/AppImage/) (thanks pbartfai)
  * **LeoCAD** [Continuous builds](https://travis-ci.org/leozide/leocad/) (thanks leozide)
  * **Lepton** [Releases](https://github.com/hackjutsu/Lepton/releases) (thanks hackjutsu)
  * **LibrePCB** [Nightlies](https://bintray.com/librepcb) (thanks ubruhin)
