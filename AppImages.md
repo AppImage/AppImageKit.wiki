@@ -41,7 +41,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **CubicSDR** [Releases](https://github.com/cjcliffe/CubicSDR/releases)
  * **Cumulus** [Releases](https://github.com/vadrian89/cumulus-qt) (thanks vadrian89)
  * **Crypter** [Releases](https://github.com/HR/Crypter/releases) (thanks HR)
- * Ultimaker **Cura** [Releases](https://software.ultimaker.com/?show=), [Open Beta](http://software.ultimaker.com/Cura_open_beta/), and [Experimental](https://github.com/Ultimaker/Cura/issues/718#issuecomment-255679536) (thanks awhiemstra)
+ * Ultimaker **Cura** [Releases](https://software.ultimaker.com/?show=), [Open Beta](http://software.ultimaker.com/Cura_open_beta/) (thanks awhiemstra)
  * **CutePeaks** [Releases](https://github.com/labsquare/CutePeaks/releases) (thanks dridk)
  * **CuteReport** [Demos and Releases](https://cute-report.com/en/download)
  * **danmaQ** (Chinese) [Beta](https://github.com/bigeagle/danmaQ/releases) (thanks bigeagle )
