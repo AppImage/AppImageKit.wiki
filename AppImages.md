@@ -202,6 +202,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **RepRaptor** [Continuous builds](https://travis-ci.org/NeoTheFox/RepRaptor) (thanks NeoTheFox)
  * **Ricin Messenger** [Releases](https://ricin.im/downloads.html) (thanks SkyzohKey)
  * **Sabaki** [Releases](https://github.com/yishn/Sabaki/releases) (thanks yishn)
+ * **sACN** tool for ACN lighting control protocol [Releases](https://github.com/docsteer/sacnview/releases) (thanks marcusbirkin)
  * **Salt My Meat** [Releases on twitch.io](https://tebell.itch.io/salt-my-meat/) (thanks tebell)
  * **Scenarios** [Releases](https://github.com/stoplightio/desktop/releases) (thanks marbemac)
  * **ScienceFair** [Releases](https://github.com/codeforscience/sciencefair/releases) (thanks blahah)
