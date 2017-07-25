@@ -47,6 +47,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **danmaQ** (Chinese) [Beta](https://github.com/bigeagle/danmaQ/releases) (thanks bigeagle )
  * **Dat Desktop** [Releases](https://github.com/datproject/dat-desktop/releases) (thanks maxogden)
  * **DB Browser for SQLite** [Continuous builds](https://travis-ci.org/sqlitebrowser/sqlitebrowser) (thanks justinclift)
+ * **dbKoda** database development tool [Releases](https://www.dbkoda.com/#downloads)
  * **DeDop Studio** [Releases](https://github.com/DeDop/dedop-studio/releases) (thanks hans-permana)
  * **DeviceInterface** [Releases](https://github.com/free-easy/DeviceInterface/releases) (thanks free-easy)
  * **devination** [Releases](https://github.com/devination-docs/devination/releases) (thanks JorisM)
