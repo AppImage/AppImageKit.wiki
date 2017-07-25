@@ -173,6 +173,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Pixsrt** [Releases](https://github.com/thorpelawrence/pixsrt/releases) (thanks thorpelawrence)
  * **Plover** [Releases](https://github.com/openstenoproject/plover/releases) (thanks benoit-pierre)
  * **PokeNurse** [Releases](https://github.com/vinnymac/PokeNurse/releases) (thanks vinnymac)
+ * **Pomello** turns your Trello cards into Pomodoro® tasks [Releases](https://pomelloapp.com/download)
  * **Popcorn Time** [Releases](https://github.com/amilajack/popcorn-time-desktop/releases) (thanks amilajack)
  * **PrexView Studio** [Releases](https://github.com/prexview/prexview-studio/releases) (thanks prexview)
  * **Primitive** [Releases on twitch.io](https://tebell.itch.io/primitive) (thanks tebell)
