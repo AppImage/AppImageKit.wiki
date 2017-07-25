@@ -86,6 +86,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **halland-proxy** [Releases](https://github.com/niklasi/halland-proxy/releases) (thanks niklasi)
  * **HDRmerge** [Continuous builds](https://github.com/jcelaya/hdrmerge) (thanks aferrero2707)
  * **Hyper** [Releases](https://github.com/zeit/hyper/releases) (thanks zeit)
+ * **Home Assistant Electron** home automation [Releases](https://github.com/matthinc/HomeAssistantElectron/releases/) (thanks  matthinc)
  * **IBM Data Science Experience Desktop** [Beta](https://datascience.ibm.com/desktop) (thanks snehag28)
  * **icestudio** [Releases](https://github.com/FPGAwars/icestudio/releases) (thanks Jesus89)
  * **IG:dm Messenger** [Releases](https://github.com/ifedapoolarewaju/igdm/releases) (thanks ifedapoolarewaju)
