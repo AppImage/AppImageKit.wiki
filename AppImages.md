@@ -260,6 +260,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **VidCutter** [Releases](https://github.com/ozmartian/vidcutter/releases) (thanks ozmartian)
  * **VioletBug** [Releases](https://github.com/belltown/violetbug/releases) (thanks belltown)
  * **Voltra Music Player** [Private Beta](https://voltra.co/) (signup needed)
+ * **VTerm** yet another terminal emulator [Releases](https://github.com/vterm/vterm/releases) (thanks LucaT1)
  * **Webcamoid** [Releases](https://github.com/webcamoid/webcamoid/releases) (thanks hipersayanX)
  * **Webrecorder Player** [Releases](https://github.com/webrecorder/webrecorderplayer-electron/releases) (thanks rhizome-ops)
  * **welle.io** [Continuous builds](https://travis-ci.org/AlbrechtL/welle.io) (thanks AlbrechtL)
