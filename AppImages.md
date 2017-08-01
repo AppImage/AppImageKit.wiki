@@ -241,6 +241,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **sylk-webrtc** [Releases](http://sylkserver.com/download/) https://github.com/AGProjects/sylk-webrtc (thanks saghul)
  * **sys-journald** [Test](http://test.webstratege.fr/sys-journald-0.1.1-1-x86_64.AppImage) (thanks papajoker)
  * **TagFlow** [Beta](http://www.tagflow.ch/en/linux.html)
+ * **TagTime** Time Tracking [Releases](https://github.com/mykter/TagTime-desktop/releases) (thanks mykter)
  * **Taisei** shoot-em-up game [Releases](http://download.opensuse.org/repositories/home:/lachs0r:/taisei/AppImage/) (thanks lachs0r)
  * **Teleprompter** [Releases](https://github.com/imaginaryfilms/Teleprompter-Electron/releases) (thanks javiercordero)
  * **Tiled Map Editor** [Releases](https://thorbjorn.itch.io/tiled) (thanks thorbjorn)
