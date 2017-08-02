@@ -164,6 +164,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Otter browser** [Weekly builds](https://sourceforge.net/projects/otter-browser/files/) (thanks Emdek)
  * **OwnCloud Client** [OBS builds](http://download.opensuse.org/repositories/home:/ocfreitag/AppImage/) ([discussion](https://central.owncloud.org/t/appimage-for-desktop-client-test-it-now/7885)) (thanks ocfreitag)
  * **PacketSender** [Releases](https://packetsender.com/download) (thanks dannagle)
+ * **Papagayo-NG** Lipsync [Releases](https://gumroad.com/l/papagayo-ng) (thanks Morevna)
  * **Patchwork** [Releases](https://github.com/ssbc/patchw) (thanks ssbc)
  * **PatternPaint** [Continuous builds](https://travis-ci.org/Blinkinlabs/PatternPaint/) (thanks cibomahto)
  * **Peerio Desktop** [Releases](https://github.com/PeerioTechnologies/peerio-desktop/releases) (thanks anri-asaturov)
