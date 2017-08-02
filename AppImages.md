@@ -204,6 +204,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Redmine Tracker** [Releases](https://github.com/Strnadj/redmine_tracker/releases) (thanks Strnadj)
  * **RedTimer** [Releases](https://github.com/fathomssen/redtimer/releases) (thanks fathomssen)
  * **ReliefValve** [Releases](https://github.com/l3laze/ReliefValve/releases) (thanks l3laze)
+ * **Repetier-Host** 3d printer software [Releases](https://www.repetier.com/download-now/)
  * **RepRaptor** [Continuous builds](https://travis-ci.org/NeoTheFox/RepRaptor) (thanks NeoTheFox)
  * **Ricin Messenger** [Releases](https://ricin.im/downloads.html) (thanks SkyzohKey)
  * **Sabaki** [Releases](https://github.com/yishn/Sabaki/releases) (thanks yishn)
