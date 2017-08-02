@@ -158,18 +158,15 @@ Example:
 
 #### Versioning scheme
 
-GTK+ should follow semver.
-
-nkiesel nails it in https://lwn.net/Articles/691131/
-
-> My understanding is once a new "dot 0" release comes out, the current release will be declared the stable release for the current series. So if 4.6 is the current release when 5.0 comes out, then 4.6 is the stable release for GTK 4. Thus, 4.0, 4.2, and 4.4 are "RC" releases for GTK 4. Any application that only wants to deal with stable releases should only upgrade to GTK 4 once GTK 5.0 is released.
->
-> This does not sound too bad. However, there is the psychological problem of such applications always using the "previous" release. So innocent bystanders will see "GTK 5.0 released with all those new cool features", followed by "app FOO upgraded from GTK 3 to GTK 4". Therefore, GTK should make it very clear in it's press release that GTK 5.0 is just the _first release candidate_ of GTK 5 and not intended to be used by external applications.
-
-In this example, I would propose "GTK 5" to be called that only after it has a stable API and _should_ be used by external applications. This would be more in line with the idea of a sane, dependable platform to build on. Everything that is still a moving target and has no API guarantees should not be worthy of a new major version number.
+GTK+ should follow [semver](http://semver.org).
 
 According to https://blog.gtk.org/2016/09/01/versioning-and-long-term-stability-promise-in-gtk/, "Updates within long-term stable series will be ABI stable". This is good, but in order to minimize developer confusion about which GTK+ version can be relied on, only such long-term stable series should get major version numbers.
 
+nkiesel nails it in https://lwn.net/Articles/691131/
+
+> However, there is the psychological problem of such applications always using the "previous" release. So innocent bystanders will see "GTK 5.0 released with all those new cool features", followed by "app FOO upgraded from GTK 3 to GTK 4". Therefore, GTK should make it very clear in it's press release that GTK 5.0 is just the _first release candidate_ of GTK 5 and not intended to be used by external applications.
+
+In this example, I would propose "GTK 5" to be called that only after it has a stable API and _should_ be used by external applications. This would be more in line with the idea of a sane, dependable platform to build on. Everything that is still a moving target and has no API guarantees should not be worthy of a new major version number.
 
 ### GLib
 
