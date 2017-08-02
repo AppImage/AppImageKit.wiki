@@ -230,6 +230,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Steam ROM Manager** [Releases](https://github.com/FrogTheFrog/steam-rom-manager/releases) (thanks FrogTheFrog)
  * **Stellar Portal** [Releases](https://github.com/pakokrew/stellar-portal/releases) (thanks pakokrew)
  * **Stemn** [Releases](https://github.com/Stemn/Stemn-Desktop/releases/) (thanks MrBlenny)
+ * **Stencila** office suite for reproducible research [Releases](https://github.com/stencila/desktop/releases) (thanks michael)
  * **StickyPlatforms** [Releases](https://github.com/ranjak/StickyPlatforms/releases) (thanks ranjak)
  * **StopGo** [32-bit and 64-bit releases](http://makerbox.org.nz/stopgo/) (thanks notklaatu)
  * **Strata** [Continuous Travis builds](https://travis-ci.org/arkottke/strata) | [script that bundles the Travis CI output as an AppImage](https://github.com/arkottke/strata/blob/master/scripts/appimage.sh)
