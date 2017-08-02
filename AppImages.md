@@ -158,6 +158,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **OpenShot** [releases and continuous builds](http://www.openshot.org/download/) (thanks jonoomph)
  * **OpenTodoList** [Releases](https://www.rpdev.net/wordpress/apps/opentodolist/) (thanks mhoeher)
  * **OpenToonz** [Releases](https://gumroad.com/l/opentoonz-linux#)
+ * **OpenXcom** game [Releases](https://openxcom.org/downloads-milestones/) (thanks knapsu)
  * **Optifmus** [Releases](https://gitlab.com/ciemat-psa/Optifmus) (thanks JaviBonilla)
  * **OTPManager** [Releases](https://github.com/Adpa18/OTPManager-build/releases) (thanks Adpa18)
  * **Otter browser** [Weekly builds](https://sourceforge.net/projects/otter-browser/files/) (thanks Emdek)
