@@ -125,6 +125,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **LiveZilla** [Releases](http://www.livezilla.net/downloads/en/)
  * **Mandelbulber2** 3D fractal explorer [Releases](http://download.opensuse.org/repositories/home:/lachs0r:/mandelbulber2/AppImage/) (thanks lachs0r)
  * **Mead** [Releases](https://github.com/perry-mitchell/mead/releases) (thanks perry-mitchell)
+ * **Media Mate** media server/player/downloader [Releases](https://github.com/willyb321/media_mate/releases) (thanks willyb321)
  * **Medium Desktop** [Releases](https://github.com/ex0dus-0x/medium-desktop/releases) (thanks ex0dus-0x)
  * **Medley** [Releases](http://medleytext.net/)
  * **MellowPlayer** [Releases](https://github.com/ColinDuquesnoy/MellowPlayer/releases) (thanks ColinDuquesnoy)
