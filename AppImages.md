@@ -67,6 +67,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Emu Player** [Releases](https://emustream.tv/download.html)
  * **EncryptPad** [Releases](https://github.com/evpo/EncryptPad/releases) (thanks evpo)
  * **EPL-Viz** [Releases](https://github.com/epl-viz/EPL-Viz/releases) (thanks mensinda)
+ * **ER Designer** ER Diagrams [Releases](https://github.com/felix557700/erdesigner/releases) (thanks felix557700)
  * **esptool-gui** [Continuous builds](http://travis-ci.org/Rodmg/esptool-gui/) (thanks Rodmg)
  * **Etcher** [32/64bit Releases](http://www.etcher.io/) and [script](https://github.com/resin-io/etcher/blob/master/scripts/build/linux.sh)
  * **Evothings Studio** [Beta](https://evothings.com/download-beta/)
