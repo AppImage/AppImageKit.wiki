@@ -34,6 +34,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Chigraph** [Continuous builds](https://github.com/russelltg/chigraph/releases) (thanks russelltg)
  * **Chronos** [Releases](https://github.com/web-pal/Chronos/releases) (thanks Architektor)
  * **CIAA IDE Suite** [Releases](https://github.com/martinribelotta/embedded-ide-builder/releases) (thanks martinribelotta)
+ * **CoCoMusic** Chinese music player [Releases](https://github.com/fengT-T/CoCoMusic) (thanks fengT-T)
  * **Collate** [Releases](https://collatenotes.com/)
  * **ComputingModel** [Continuous builds](https://travis-ci.org/alisw/ComputingModel) (thanks yschutz)
  * **COOL** game [Releases on twitch.io](https://yousry.itch.io/cool) (thanks yousry)
