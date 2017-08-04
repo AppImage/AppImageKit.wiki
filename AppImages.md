@@ -253,6 +253,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Teleprompter** [Releases](https://github.com/imaginaryfilms/Teleprompter-Electron/releases) (thanks javiercordero)
  * **Tiled Map Editor** [Releases](https://thorbjorn.itch.io/tiled) (thanks thorbjorn)
  * **Tockler** [Releases](https://github.com/MayGo/tockler/releases) (thanks MayGo)
+ * **Tomorrow Exchange** cryptocurrency wallet and distributed exchange [Releases](https://github.com/uvarovserge/tomorrowex-client/releases) (thanks uvarovserge)
  * **TournamenterApp** [Releases](https://github.com/ivanseidel/TournamenterApp/releases) (thanks ivanseidel)
  * **Transcribe** [Releases](https://github.com/p-edelman/Transcribe/releases) (thanks p-edelman)
  * **tubCloud Client** [Releases](https://updates.tubcloud.tu-berlin.de/)
