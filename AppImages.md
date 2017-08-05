@@ -75,6 +75,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Exponent Development Environment** [Releases](https://github.com/exponentjs/xde/releases/) (thanks jesseruder)
  * **Eyestalker** [Releases](https://github.com/tbrouns/eyestalker/releases) (thanks tbrouns)
  * **Freeter** [Releases](https://freeter.io/download)
+ * **FIFA Autobuyer** Autobuyer for FIFA 17 game [Releases](https://github.com/hunterjm/fifa-autobuyer/releases) (thanks hunterjm)
  * **Filmulator** [Releases](https://github.com/CarVac/filmulator-gui/) (thanks CarVac)
  * **FastQt** [Releases](https://github.com/labsquare/fastQt/releases) (thanks dridk)
  * **flexVDI Client** [Releases](http://flexvdi.com/en/downloads) (thanks Javier Celaya)
