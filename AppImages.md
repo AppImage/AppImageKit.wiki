@@ -64,6 +64,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **ElectronPass** [Continuous builds](https://travis-ci.org/electronpass/electronpass-desktop) (thanks zigapk)
  * **electron-simple-updater** [Releases](https://github.com/megahertz/electron-simple-updater/releases) (thanks megahertz)
  * **Embedded IDE** [Releases](https://github.com/martinribelotta/embedded-ide/releases) (thanks martinribelotta)
+ * **Emoty** Messenger client for RetroShare network [Releases](https://github.com/Emotyco/Emoty-Desktop/releases/)
  * **Emulator for the Microsoft Bot Framework** [Releases](https://github.com/Microsoft/BotFramework-Emulator/releases)
  * **Emu Player** [Releases](https://emustream.tv/download.html)
  * **EncryptPad** [Releases](https://github.com/evpo/EncryptPad/releases) (thanks evpo)
