@@ -241,7 +241,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **StopGo** [32-bit and 64-bit releases](http://makerbox.org.nz/stopgo/) (thanks notklaatu)
  * **Strata** [Continuous Travis builds](https://travis-ci.org/arkottke/strata) | [script that bundles the Travis CI output as an AppImage](https://github.com/arkottke/strata/blob/master/scripts/appimage.sh)
  * **Stremio** video player for streaming services [Releases](http://www.strem.io/four)
- * **stretchly** [Releases](https://github.com/hovancik/stretchly/releases) (thanks hovancik)
+ * **stretchly** break time reminder [Releases](https://github.com/hovancik/stretchly/releases) (thanks hovancik)
  * **Subsurface** [Releases](https://subsurface-divelog.org/downloads/) and [snapshots](https://subsurface-divelog.org/downloads/daily/) (thanks dirkhh)
  * **Subvertise** [Releases](https://github.com/nullism/subvertise/releases) (thanks nullism)
  * **SuperProductivity** [Releases](https://github.com/johannesjo/super-productivity#linux) (thanks johannesjo)
