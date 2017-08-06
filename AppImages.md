@@ -151,6 +151,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **My eReuse.org & Support** [Releases](https://github.com/eReuse/desktop-app/releases) (thanks JNadeu)
  * **MyPaint** [Continuous builds](https://travis-ci.org/mypaint/mypaint) (thanks achadwick)
  * **nbb** [Releases](https://files.kuudere.moe/nbb/linux/) (thanks pikdum)
+ * **Neon Wallet** wallet for the NEO blockchain [Releases](https://github.com/CityOfZion/neon-wallet/releases) (thanks Ejhfast)
  * **Neovim** [Releases](https://github.com/neovim/neovim/releases) (thanks AdnoC)
  * **Nextcloud Client** [Beta](https://download.nextcloud.com/desktop/prereleases/Linux/) ([discussion](https://help.nextcloud.com/t/nextcloud-desktop-client-appimage/13307)) (thanks rullzer)
  * **nfeh** [Releases](https://github.com/fa7ad/nfeh/releases) (thanks fa7ad)
