@@ -159,6 +159,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **notes** [Continuous builds](https://travis-ci.org/nuttyartist/notes/) (thanks nuttyartist)
  * **nteract** [Releases](https://github.com/nteract/nteract/releases) (thanks rgbkrk)
  * **nuclear** [Releases](https://github.com/nukeop/nuclear/releases/) (thanks nukeop)
+ * **Onshape Desktop Shell** CAD [Releases](https://github.com/develar/onshape-desktop-shell/releases) (thanks develar)
  * **OpenBlok** [Releases](https://github.com/mmatyas/openblok/releases) (thanks mmatyas)
  * **OpenOrienteering Mapper** [Releases](https://build.opensuse.org/package/binaries/home:dg0yt:branches:home:dg0yt:staging/openorienteering-mapper-unstable?repository=AppImage) (thanks dg0yt)
  * **OpenShot** [releases and continuous builds](http://www.openshot.org/download/) (thanks jonoomph)
