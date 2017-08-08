@@ -46,6 +46,25 @@ Example:
 References:
 * https://wiki.debian.org/Multiarch
 
+### Certificates
+
+Should be installed to a standard location that is the same in all distributions. Currently this is not the case and where certificates go is apparently entirely random by distribution, as of mid-2017:
+
+```
+"/etc/ssl/certs/ca-certificates.crt", // Debian/Ubuntu/Gentoo etc.
+"/etc/pki/tls/certs/ca-bundle.crt",   // Fedora/RHEL
+"/etc/ssl/ca-bundle.pem",             // OpenSUSE
+"/etc/pki/tls/cacert.pem",            // OpenELEC
+"/etc/ssl/certs",               // SLES10/SLES11, https://golang.org/issue/12139
+"/system/etc/security/cacerts", // Android
+```
+Source: https://serverfault.com/questions/62496/ssl-certificate-location-on-unix-linux
+
+The result is that if we bundle something like `libgnutls`, then it fails to find the certificates if the target system happens to store them in a different place. 
+
+Workaround:
+Patch whatever consumes certificates (e.g., `libgnutls`) to look in all known places. Example: https://github.com/darealshinji/vlc-AppImage/issues/1#issuecomment-321041496
+
 ## Basic libraries
 
 Applications should be able to rely on certain basic infrastructure libraries to be provided by all distributions in the default installation. They should be standardized between all distributions.
@@ -116,6 +135,9 @@ The following libraries currently cannot be safely assumed to be part of every d
 * libkrb5support.so.0
 
 Distributions should agree on `libkrb.so.5` being the name for Kerberos 5. Then applications could rely on these from the system rather than having to privately bundle their own copies.
+
+Workaround:
+Patch `libcurl` so that it does not need Kerberos. https://github.com/AppImage/AppImages/blob/c9e6b6b365fcd97e2980c0844c478904c030a25a/recipes/meta/Recipe#L194
 
 ### X11 libraries, Xlib, XCB
 
