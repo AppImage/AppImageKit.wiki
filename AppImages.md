@@ -224,6 +224,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **ScreenCloud** [Releases](http://download.opensuse.org/repositories/home:/olav-st:/branches:/OBS:/AppImage:/Templates/AppImage/) (thanks olav-st)
  * **Scribus** [1.5.1 Release](http://wiki.scribus.net/canvas/1.5.1_Release) (thanks jghali)
  * **SerialPlot** [Releases](https://hackaday.io/project/5334-serialplot-realtime-plotting-software) (thanks Hasan Yavuz Özderya)
+ * **Shadowsocks-Qt5** network testing tool [Releases](https://github.com/shadowsocks/shadowsocks-qt5) (thanks librehat) ([blog](https://librehat.wordpress.com/2017/08/07/shadowsocks-qt5-appimage/))
  * **--shots** [Releases](https://github.com/binjospookie/--shots/releases) (thanks binjospookie)
  * **SigmaSpectra** earthquake analysis [Continuous builds](https://travis-ci.org/arkottke/sigmaspectra) (thanks arkottke)
  * **Siril** [Releases](https://free-astro.org/download/Siril-0.9.6.glibc2.14-x86_64.AppImage) (thanks free-astro.org)
