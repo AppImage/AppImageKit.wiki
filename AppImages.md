@@ -486,9 +486,7 @@ This list can be updated using
 
 ## Central repository
 
-Besides this page, there is no central repository of all AppImages yet.
-
-If there is enough interest, we might provide an "AppImage Hub" where upstreams can point to their AppImage releases in a directory, with aspects like testing on many distributions and possibly certain quality thresholds enforced. Such an "AppImage Hub" would of course be entirely optional, like Docker Hub is to Docker.
+Let's make an [AppImageHub](https://github.com/AppImage/AppImageHub) where upstreams can submit their AppImages to a directory, with automated and crowd-sourced reviews, and with aspects like testing so that certain quality thresholds enforced. AppImageHub will of course be entirely optional, like Docker Hub is to Docker.
 
 ## 3rd party websites
 
