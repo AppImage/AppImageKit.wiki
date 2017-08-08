@@ -1,4 +1,6 @@
-To make "Desktop Linux" a viable platform (as in: Windows, macOS) to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences. 
+To make "Desktop Linux" a viable platform (as in: Windows, macOS) to develop against, we either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences.
+
+__Please do not make substantial edits to this page before reaching a consensus in the discussion on https://github.com/AppImage/AppImageKit/issues/445.__
 
 ![](https://c1.staticflickr.com/9/8704/16793281720_49418bc05d.jpg)
 
