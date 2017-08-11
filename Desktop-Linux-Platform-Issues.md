@@ -267,7 +267,7 @@ libpcre should be handled by the distribution and they should provide a clearly 
 
 Certain distribution functionality/libraries should be purely optional. Software compiled on distributions should never require these as hard dependencies, but should rather check whether these are available, and fall back gracefully if they are not there.
 
-* `libselinux1`. Currently some software compiled on CentOS requires `libselinux1` even if SELinux is not used or wanted
+* `libselinux.so.1`. Currently some software compiled on CentOS requires `libselinux.so.1` even if SELinux is not used or wanted
 
 ## ELF handling in desktop environments
 
