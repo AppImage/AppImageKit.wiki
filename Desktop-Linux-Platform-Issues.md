@@ -282,7 +282,7 @@ In the realm of security, distribution vendors are going different paths (Red Ha
 
 Security enhancements in the operating system should not require applications to link to libraries like `libselinux.so.1`.
 
-Workaround: Bundle `libselinux.so.1` with every application that needs it. Or replace it by a dummy library that resolves all of its symbols but just does nothing.
+Workaround: Bundle `libselinux.so.1` with every application that needs it (but since it depends on `libpcre.so.3` we need also bundle that because distributions can't be relied on to ship the correct version under the same name). Or, better, replace it by a dummy library that resolves all of its symbols but just does nothing.
 
 ## Relevant forums
 
