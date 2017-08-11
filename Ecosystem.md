@@ -31,7 +31,7 @@ The following components, loosely coupled (in the sense that they may be used, b
 
 While AppImages are intended to be built and hosted by the original authors of applications (upstream), it would still be useful to collect information about AppImages in a central database. This database should ideally be crowdsourced, in the sense that the data should be fetched directly from the upstream application authors; ideally directly from the AppImages published by them on the Internet. The data should be made available for use by by software catalog websites and software centers (syndication). [It looks like](https://github.com/probonopd/AppImageKit/issues/48) AppStream can be used for this. For comparison, [Docker Hub](https://hub.docker.com/) is a central registry of available Docker images, but as far as I know, the images must be hosted on Docker Hub in order to be listed in the registry.
 
-See https://github.com/AppImage/AppImageHub for an initial implementation. Your contributions are welcome.
+__See https://github.com/AppImage/AppImageHub for an initial implementation.__ Your contributions are welcome.
 
 ## Software catalog websites
 
@@ -39,9 +39,13 @@ Software catalog websites (such as [Freecode](http://freecode.com/), [Qt Apps](h
 
 For comparison, [Docker Hub](https://hub.docker.com/) is a catalog website, but as far as I know, there are no APIs for third-party software catalog websites.
 
+__See https://www.linux-appimages.org/ for an initial third-party implementation.__
+
 ## Software centers
 
 Software centers (such as [Gnome Software](https://wiki.gnome.org/Apps/Software), [KDE Discover](https://github.com/KDE/discover), etc.) perform similar functions as software catalog websites but are native applications, coming with desktop distributions. In addition, they allow for easy installation/removal/update of applications. Software centers would need to be updated or get a plugin to access the information from the central registry of available AppImages. In addition, they could query AppImages that are already present on the local machine. Software centers could use the information provided to display applications to the user, download them, and update them using zsync-based binary deltas (a sample implementation of which is available in [AppImageUpdate](https://github.com/probonopd/AppImageKit/tree/master/AppImageUpdate.AppDir)).
+
+__Working on getting KDE Discover to display AppImages using a knsrc file.__ Your contributions are welcome.
 
 ## AppImage build farms
 
@@ -50,8 +54,10 @@ AppImages need to be built by either taking pre-existing binaries or binary pack
 The AppImage build farm would [watch a git repository for changes](https://help.github.com/articles/about-webhooks/), and if changes occur, start a build on a build slave, and build an AppImage. This would be very similar to what [Travis CI](https://travis-ci.org/getting_started) can do for GitHub repositories already today, but with the difference that the AppImage build farm would not have to be limited to GitHub repositories, but could also hook into the CI systems of large projects like KDE, Gnome, etc., and would use e.g., a preconfigured default container to build on that would come with the latest compilers, CMake, etc. by default in order to speed up builds. Different containers could be provided, e.g., a CentOS 6 Docker container already containing recent builds of Qt and KF5 for building KDE applications. By utilizing build systems such as [Emerge](https://github.com/KDE/emerge), existing metadata required for building could be utilized and the builds could be automated as much as possible.
 For comparison, [Docker Hub](https://hub.docker.com/) also acts as a build farm - users can provide a Dockerfile, Docker Hub executes the instructions therein to produce a Docker image.
 
-See https://git.io/obs-ai for how to use AppImage with the Open Build Service.
+__See https://git.io/obs-ai for how to use AppImage with the Open Build Service__.
 
 ## Embeddable updater library
 
 Not everyone will use software centers provided by the distribution. Hence, it would be beneficial to have a library like https://sparkle-project.org/ that application authors could include in their application, which would perform binary delta updates on using zsync-based binary deltas (could be a simple GUI frontend to the existing [AppImageUpdate](https://github.com/probonopd/AppImageKit/tree/master/AppImageUpdate.AppDir) backend). Variants could be provided e.g., for GTK+, GNOME, Qt, and KDE applications.
+
+__See https://github.com/AppImage/AppImageUpdate which will be turned into a library__. Your contributions are welcome.
