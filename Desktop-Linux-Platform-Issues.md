@@ -276,9 +276,11 @@ https://github.com/AppImage/AppImageKit/issues/374
 
 ## SELinux
 
-In the realm of security, distribution vendors are going different paths (Red Hat using NSA-originated SELinux and others using AppArmor or other technologies. Which is fine, as long as these systems don't spill over into each and every application, as is the case with `libselinux.so.1`, which gets linked into each application compiled on Red Hat based systems like CentOS.
+In the realm of security, distribution vendors are going different paths (Red Hat using NSA-originated SELinux and others using AppArmor or other technologies. Which is fine, as long as these systems don't spill over into each and every application, as is the case with `libselinux.so.1`, which gets linked into each application compiled on Red Hat based systems like CentOS, while it is not available on some other systems.
 
 Security enhancements in the operating system should not require applications to link to libraries like `libselinux.so.1`.
+
+Workaround: Bundle `libselinux.so.1` with every application that needs it. Or replace it by a dummy library that resolves all of its symbols but just does nothing.
 
 ## Relevant forums
 
