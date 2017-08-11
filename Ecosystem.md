@@ -4,7 +4,7 @@ AppImage itself is a simple format for bundling application binaries.
 
 In contrast to other bundling systems, it is designed to enable upstream application authors to be in full control over the entire end-user software deployment experience.
 
-An AppImage is basically a self-mounting ISO file that contains an application and everything it needs to run which cannot be expected to be part of the target system(s). See the work-in-progress [AppImageSpec](https://github.com/AppImage/AppImageSpec).
+An AppImage is basically a self-mounting ISO file that contains an application and everything it needs to run which cannot be expected to be part of the target system(s). See [AppImageSpec](https://github.com/AppImage/AppImageSpec).
 
 So now we have a practical solution for upstream projects to provide binaries for Linux, but the user still has to:
 
@@ -32,6 +32,8 @@ The following components, loosely coupled (in the sense that they may be used, b
 While AppImages are intended to be built and hosted by the original authors of applications (upstream), it would still be useful to collect information about AppImages in a central database. This database should ideally be crowdsourced, in the sense that the data should be fetched directly from the upstream application authors; ideally directly from the AppImages published by them on the Internet. The data should be made available for use by by software catalog websites and software centers (syndication). [It looks like](https://github.com/probonopd/AppImageKit/issues/48) AppStream can be used for this.
 
 For comparison, [Docker Hub](https://hub.docker.com/) is a central registry of available Docker images, but as far as I know, the images must be hosted on Docker Hub in order to be listed in the registry.
+
+See https://github.com/AppImage/AppImageHub for an initial implementation. Your contributions are welcome.
 
 ## Software catalog websites
 
