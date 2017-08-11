@@ -289,3 +289,7 @@ Workaround: Bundle `libselinux.so.1` with every application that needs it (but s
 Where should we discuss this? Please add ideas here.
 
 * https://cfp.all-systems-go.io/en/ASG2017/cfp/session/new
+
+## References
+
+* https://github.com/ebassi/halting_problem/blob/master/content/gnome/dev-v-ops.md
