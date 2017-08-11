@@ -269,6 +269,8 @@ Certain distribution functionality/libraries should be purely optional. Software
 
 * `libselinux.so.1`. Currently some software compiled on CentOS requires `libselinux.so.1` even if SELinux is not used or wanted
 
+Workaround: dummy libraries that resolves all of their symbols but just do nothing.
+
 ## ELF handling in desktop environments
 
 Desktop environments should handle ELF files with missing executable bits more gracefully.
