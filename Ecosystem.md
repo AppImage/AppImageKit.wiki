@@ -29,9 +29,7 @@ The following components, loosely coupled (in the sense that they may be used, b
 
 ## A central registry of available AppImages
 
-While AppImages are intended to be built and hosted by the original authors of applications (upstream), it would still be useful to collect information about AppImages in a central database. This database should ideally be crowdsourced, in the sense that the data should be fetched directly from the upstream application authors; ideally directly from the AppImages published by them on the Internet. The data should be made available for use by by software catalog websites and software centers (syndication). [It looks like](https://github.com/probonopd/AppImageKit/issues/48) AppStream can be used for this.
-
-For comparison, [Docker Hub](https://hub.docker.com/) is a central registry of available Docker images, but as far as I know, the images must be hosted on Docker Hub in order to be listed in the registry.
+While AppImages are intended to be built and hosted by the original authors of applications (upstream), it would still be useful to collect information about AppImages in a central database. This database should ideally be crowdsourced, in the sense that the data should be fetched directly from the upstream application authors; ideally directly from the AppImages published by them on the Internet. The data should be made available for use by by software catalog websites and software centers (syndication). [It looks like](https://github.com/probonopd/AppImageKit/issues/48) AppStream can be used for this. For comparison, [Docker Hub](https://hub.docker.com/) is a central registry of available Docker images, but as far as I know, the images must be hosted on Docker Hub in order to be listed in the registry.
 
 See https://github.com/AppImage/AppImageHub for an initial implementation. Your contributions are welcome.
 
