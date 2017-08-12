@@ -269,7 +269,7 @@ Certain distribution functionality/libraries should be purely optional. Software
 
 * `libselinux.so.1`. Currently some software compiled on CentOS requires `libselinux.so.1` even if SELinux is not used or wanted
 
-Workaround: dummy libraries that resolves all of their symbols but just do nothing.
+Workaround: dummy libraries that resolves all of their symbols but just do nothinge.g., https://github.com/AppImage/AppImages/issues/83#issuecomment-321966519
 
 ## ELF handling in desktop environments
 
@@ -282,7 +282,7 @@ In the realm of security, distribution vendors are going different paths (Red Ha
 
 Security enhancements in the operating system should not require applications to link to libraries like `libselinux.so.1`.
 
-Workaround: Bundle `libselinux.so.1` with every application that needs it (but since it depends on `libpcre.so.3` we need also bundle that because distributions can't be relied on to ship the correct version under the same name). Or, better, replace it by a dummy library that resolves all of its symbols but just does nothing.
+Workaround: Bundle `libselinux.so.1` with every application that needs it (but since it depends on `libpcre.so.3` we need also bundle that because distributions can't be relied on to ship the correct version under the same name). Or, better, replace it by a dummy library that resolves all of its symbols but just does nothing, e.g., https://github.com/AppImage/AppImages/issues/83#issuecomment-321966519
 
 ## Relevant forums
 
