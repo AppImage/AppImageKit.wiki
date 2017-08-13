@@ -290,9 +290,11 @@ Workaround: Bundle `libselinux.so.1` with every application that needs it (but s
 
 ## Individual distributions' platform promises
 
+Some distributions make their own platform promises. Whether this can be part of the solution or adds to the complexity remains to be determined. Of course, this is insufficient. We need platform promises for "Desktop Linux".
+
 ### Red Hat Enterprise Linux
 
-https://access.redhat.com/articles/rhel-abi-compatibility describes the Red Hat Enterprise Linux platform guarantees. While this is certainly a step in the right direction, it covers only Red Hat Enterprise Linux and not the broader Desktop Linux platform.
+https://access.redhat.com/articles/rhel-abi-compatibility describes the Red Hat Enterprise Linux platform guarantees.
 
 > Limit linking applications to the core libraries at compatibility level 1. The core libraries (see Appendix A) are intended to preserve binary compatibility across three consecutive major releases.
 > 
