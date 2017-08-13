@@ -288,6 +288,46 @@ Security enhancements in the operating system should not require applications to
 
 Workaround: Bundle `libselinux.so.1` with every application that needs it (but since it depends on `libpcre.so.3` we need also bundle that because distributions can't be relied on to ship the correct version under the same name). Or, better, replace it by a dummy library that resolves all of its symbols but just does nothing, e.g., https://github.com/AppImage/AppImages/issues/83#issuecomment-321966519
 
+## Individual distributions' platform promises
+
+### Red Hat Enterprise Linux
+
+https://access.redhat.com/articles/rhel-abi-compatibility describes the Red Hat Enterprise Linux platform guarantees. While this is certainly a step in the right direction, it covers only Red Hat Enterprise Linux and not the broader Desktop Linux platform.
+
+> Limit linking applications to the core libraries at compatibility level 1. The core libraries (see Appendix A) are intended to preserve binary compatibility across three consecutive major releases.
+> 
+> Provide compatibility libraries for applications that have been built with libraries that are not at the desired compatibility level, provided the bundled libraries themselves only use the interfaces provided by the core libraries.
+> 
+> Compatibility level 1: APIs and ABIs are stable across three major releases (starting with RHEL 7)
+> 
+> -alsa-lib
+> -elfutils-libelf
+> -glibc
+> -glibc-utils
+> -gtk2
+> -hesiod
+> -krb5-libs
+> -libgcc
+> -libgfortran
+> -libgomp
+> -libstdc++
+> -libtbbmalloc_proxy.so
+> -libtbbmalloc.so
+> -libtbb.so
+> -libusb
+> -libvirt-client
+> -libxml2
+> -libxslt
+> -mesa-libGL
+> -mesa-libGLU
+> -motif
+> -pam
+> -SDL
+
+This means that we can trust that if you build against these libraries and bundle everything else privately, then your application is expected to work at least in RHEL 7, 8, and 9.
+
+Note that gtk3 at this point is in "Compatibility level 2: APIs and ABIs are stable within one major release (RHEL 7)". Which means that a gtk3 application might break in RHEL 8. You cannot trust it yet.
+
 ## Relevant forums
 
 Where should we discuss this? Please add ideas here.
