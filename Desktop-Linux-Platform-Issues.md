@@ -300,33 +300,11 @@ https://access.redhat.com/articles/rhel-abi-compatibility describes the Red Hat 
 > 
 > Compatibility level 1: APIs and ABIs are stable across three major releases (starting with RHEL 7)
 > 
-> -alsa-lib
-> -elfutils-libelf
-> -glibc
-> -glibc-utils
-> -gtk2
-> -hesiod
-> -krb5-libs
-> -libgcc
-> -libgfortran
-> -libgomp
-> -libstdc++
-> -libtbbmalloc_proxy.so
-> -libtbbmalloc.so
-> -libtbb.so
-> -libusb
-> -libvirt-client
-> -libxml2
-> -libxslt
-> -mesa-libGL
-> -mesa-libGLU
-> -motif
-> -pam
-> -SDL
+> alsa-lib elfutils-libelf glibc glibc-utils gtk2 hesiod krb5-libs libgcc libgfortran libgomp libstdc++ libtbbmalloc_proxy.so libtbbmalloc.so libtbb.so libusb libvirt-client libxml2 libxslt mesa-libGL mesa-libGLU motif pam SDL
 
 This means that we can trust that if you build against these libraries and bundle everything else privately, then your application is expected to work at least in RHEL 7, 8, and 9.
 
-Note that gtk3 at this point is in "Compatibility level 2: APIs and ABIs are stable within one major release (RHEL 7)". Which means that a gtk3 application might break in RHEL 8. You cannot trust it yet.
+Note that gtk3 at this point is in "Compatibility level 2: APIs and ABIs are stable within one major release (RHEL 7)". Which means that a gtk3 application might break in RHEL 8. Which also means that application developers should not use it before it also enters compatibility level 1, or else they cannot be sure that their application will continue working in the foreseeable future.
 
 ## Relevant forums
 
