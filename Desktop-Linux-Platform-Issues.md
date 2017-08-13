@@ -265,7 +265,7 @@ libpcre should be handled by the distribution and they should provide a clearly 
 * openSUSE (as of 2017) lacks libpcre.so.3 but provides libpcre.so.1
 * Ubuntu (as of 2017) lacks libpcre.so.1 but provides libpcre.so.3
 
-According to https://twitter.com/Det_Conan_Kudo/status/896508995044880384 PCRE sonames are wrong in debian, and hence, probably Ubuntu. According to the source, it cannot be fixed "because now it's the ABI contract of Debian."
+According to https://twitter.com/Det_Conan_Kudo/status/896508995044880384 PCRE sonames are wrong in debian, and hence, probably Ubuntu. According to the source, it cannot be fixed "because now it's the ABI contract of Debian." According to https://github.com/AppImage/AppImages/issues/83#issuecomment-322044692, "`libpcre.so.3` is a historical Debian/Ubuntu screwup. Everywhere else it is `libpcre.so.1`."
 
 ## Weak dependencies
 
