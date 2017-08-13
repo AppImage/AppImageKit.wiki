@@ -289,6 +289,12 @@ Security enhancements in the operating system should not require applications to
 
 Workaround: Bundle `libselinux.so.1` with every application that needs it (but since it depends on `libpcre.so.3` we need also bundle that because distributions can't be relied on to ship the correct version under the same name). Or, better, replace it by a dummy library that resolves all of its symbols but just does nothing, e.g., https://github.com/AppImage/AppImages/issues/83#issuecomment-321966519
 
+## FUSE
+
+Although working out-of-the box in >95% of desktop distributions in the default installation, there are still 5% where this is not the case.
+
+Distributions should ensure that FUSE is working out of the box and that all permissions are set correctly for regular users.
+
 ## Individual distributions' platform promises
 
 Some distributions make their own platform promises. Whether this can be part of the solution or adds to the complexity remains to be determined. Of course, this is insufficient. We need platform promises for "Desktop Linux".
