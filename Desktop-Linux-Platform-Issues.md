@@ -272,8 +272,9 @@ According to https://twitter.com/Det_Conan_Kudo/status/896508995044880384 PCRE s
 Certain distribution functionality/libraries should be purely optional. Software compiled on distributions should never require these as hard dependencies, but should rather check whether these are available, and fall back gracefully if they are not there.
 
 * `libselinux.so.1`. Currently some software compiled on CentOS requires `libselinux.so.1` even if SELinux is not used or wanted
+* `libapparmor.so.1`. According to https://twitter.com/Det_Conan_Kudo/status/896733648619270144, this equally applies to AppArmor. According to the source, apparently binaries on Ubuntu, SUSE and Debian link to it
 
-Workaround: dummy libraries that resolves all of their symbols but just do nothinge.g., https://github.com/AppImage/AppImages/issues/83#issuecomment-321966519
+Workaround: dummy libraries that resolves all of their symbols but just do nothing, e.g., https://github.com/AppImage/AppImages/issues/83#issuecomment-321966519
 
 ## ELF handling in desktop environments
 
