@@ -269,6 +269,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **Unicode Converter** [Releases](https://github.com/nirooj56/unicode/releases) (thanks [Cycotech Inc.](http://cycotech.github.io/))
  * **Universal Love** [Releases on twitch.io](https://tebell.itch.io/universal-love/) (thanks tebell)
  * **Unofficial Desktop for YNAB** [Releases](https://github.com/toolkit-for-ynab/unofficial-desktop-for-ynab/releases) (thanks blargity)
+ * **Unofficial Sonos Controller for Linux** music system [Releases](https://github.com/pascalopitz/unoffical-sonos-controller-for-linux/releases) (thanks pascalopitz)
  * **Unreel** [Releases](https://github.com/linux-man/unreel/releases) (thanks linux-man)
  * **Upterm** IDE in the world of terminals [Releases](https://github.com/railsware/upterm/releases) (thanks vlad-shatskyi)
  * **Vespucci** [Releases](http://vespucciproject.org/#download) (thanks dpfoose)
