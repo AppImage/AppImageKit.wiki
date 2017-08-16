@@ -201,7 +201,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **QOwnNotes** [Releases](http://www.qownnotes.org/installation#AppImage) (thanks pbekerle)
  * **Qsampler** [Releases](http://download.opensuse.org/repositories/home:/rncbc/AppImage/) (thanks rncbc)
  * **Qsynth** [Releases](http://download.opensuse.org/repositories/home:/rncbc/AppImage/) (thanks rncbc)
- * **Qt-DAB** [Continuous builds](https://travis-ci.org/JvanKatwijk/qt-dab) (thanks JvanKatwijk)
+ * **Qt-DAB** Player for DAB+ (Digital Audio Broadcasting) [Continuous builds](https://travis-ci.org/JvanKatwijk/qt-dab) (thanks JvanKatwijk)
  * **Qtractor** [Releases](http://download.opensuse.org/repositories/home:/rncbc/AppImage/) (thanks rncbc)
  * **Quark** [Releases](https://github.com/freemountain/quark/releases) (thanks freemountain)
  * **quizgenerator** [Releases](https://github.com/janekolszak/quizgenerator/releases) (thanks janekolszak)
@@ -280,7 +280,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **VTerm** yet another terminal emulator [Releases](https://github.com/vterm/vterm/releases) (thanks LucaT1)
  * **Webcamoid** [Releases](https://github.com/webcamoid/webcamoid/releases) (thanks hipersayanX)
  * **Webrecorder Player** [Releases](https://github.com/webrecorder/webrecorderplayer-electron/releases) (thanks rhizome-ops)
- * **welle.io** [Continuous builds](https://travis-ci.org/AlbrechtL/welle.io) (thanks AlbrechtL)
+ * **welle.io** Player for DAB+ (Digital Audio Broadcasting) [Continuous builds](https://travis-ci.org/AlbrechtL/welle.io) (thanks AlbrechtL)
  * **WhatsDesktop** [Releases](https://github.com/mawie81/whatsdesktop/releases) (thanks mawie81)
  * **Wild Media Server** [Trial](http://www.wildmediaserver.com/download.php) of commercial Windows application running in WINE inside the AppImage
  * **Wire** [Releases](https://wire.com/download/)
