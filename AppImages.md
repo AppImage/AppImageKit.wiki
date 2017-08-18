@@ -17,7 +17,6 @@ This section lists AppImages available for download from upstream projects or ve
  * **Arkona II** [Releases](https://github.com/uzudil/arkona2/releases) (thanks uzudil)
  * **avidemux** [nightlies](http://www.avidemux.org/nightly/appImage/) (thanks mean00)
  * **Baiji Manga Viewer** [Releases](https://github.com/shizkun/manga-viewer/releases) (thanks shizkun)
- * **BCE BOS Client** (Chinese) [Releases](https://github.com/mudio/bos/releases) (thanks mudio)
  * **Beamdog Client** [Releases](http://client.beamdog.com/download/latest) (thanks Alexei Pepers) (__bug__ in 2.0.4: `line 43: exec: : not found` - please report it to upstream)
  * **Belle** [Releases](https://github.com/fr33mind/Belle/releases) (thanks fr33mind)
  * **Billy** [Releases](https://github.com/haimich/billy/releases) (thanks haimich)
