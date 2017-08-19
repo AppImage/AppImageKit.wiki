@@ -179,7 +179,6 @@ This section lists AppImages available for download from upstream projects or ve
  * **Peruse** KDE comic book viewer (KDE **not** needed to run!) [Releases](https://peruse.kde.org/) (thanks leinir)
  * **PhotoFlow** [Experimental](https://discuss.pixls.us/t/photoflow-appimage-package-ready-for-testing/1678) (thanks Carmelo_DrRaw)
  * **pipam** [Releases](https://github.com/pipam/pipam/releases) (thanks facekapow)
- * **Pitivi** [snapshots](http://pitivi.ecchi.ca/bundles/) (thanks tvb)
  * **PixivDeck** [Releases](https://github.com/akameco/PixivDeck/releases) (thanks akameco)
  * **Pixsrt** [Releases](https://github.com/thorpelawrence/pixsrt/releases) (thanks thorpelawrence)
  * **Plover** [Releases](https://github.com/openstenoproject/plover/releases) (thanks benoit-pierre)
