@@ -1,4 +1,6 @@
-# This list is no longer maintained. Please head to https://appimage.github.io/apps/ instead.
+# This list is no longer maintained. Please head to the [AppImageHub](https://appimage.github.io/apps/) central directory of AppImages available instead.
+
+Do not delete this page yet -- not all applications have made it into the AppImageHub yet.
 
 ## Upstream AppImages
 
