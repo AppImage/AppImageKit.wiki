@@ -1,4 +1,4 @@
-A list of AppImages on the net. Feel free to add your projects alphabetically to this list.
+# This list is no longer maintained. Please head to https://appimage.github.io/apps/ instead.
 
 ## Upstream AppImages
 
