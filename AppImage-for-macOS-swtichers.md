@@ -7,7 +7,7 @@ This page lists the AppImage terms to its macOS equivalents. It should help macO
 |`.desktop` file|`Info.plist` file|
 |`*.metainfo.xml` file|`Info.plist` file (more elaborate version thereof)|
 |`usr/` inside the AppDir|`Resources/` inside the `.app`|
-|[Sparkle Framework](https://sparkle-project.org/)|[AppImageUpdate](https://github.com/AppImage/AppImageUpdate)|
-|[Sparkle appcast](https://sparkle-project.org/)|No direct equivalent, but [update information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information)|
-|[Launch Services](https://developer.apple.com/documentation/coreservices/launch_services) to register applications in the system (e.g., MIME types, icons, etc.)|Optional `appimaged` daemon|
-|Mac App Store|No direct equivalent, but https://github.com/appimage/appimage.github.io central directory of available AppImages|
+|[AppImageUpdate](https://github.com/AppImage/AppImageUpdate)||[Sparkle Framework](https://sparkle-project.org/)
+|No direct equivalent, but [update information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information)|[Sparkle appcast](https://sparkle-project.org/)|
+|Optional `appimaged` daemon|[Launch Services](https://developer.apple.com/documentation/coreservices/launch_services) to register applications in the system (e.g., MIME types, icons, etc.)|
+|No direct equivalent, but https://github.com/appimage/appimage.github.io central directory of available AppImages|Mac App Store|
