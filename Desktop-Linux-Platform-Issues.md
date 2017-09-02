@@ -28,6 +28,10 @@ Example:
 * Ubuntu 12.04 has `libarchive.so.12` desipte it being version 3.x
 * Ubuntu 14.04 has `libarchive.so.13` desipte it being version 3.x
 
+Other example:
+* Mageia has `/usr/lib/pulseaudio/libpulsecommon-10.0.so`
+* App wants `libpulsecommon-4.0.so`
+
 This should be changed so that every distribution that carries any version of libarchive version 3.x would contain `libarchive.so.3.xxx` and a symlink to `libarchive.so.3`, so that applications could rely on being able to link against `libarchive.so.3`.
  
 The libarchive upstream developers say they can do nothing about this since the library filename is decided by distributions.
