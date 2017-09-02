@@ -1,3 +1,5 @@
+![dmg](https://user-images.githubusercontent.com/2480569/29998412-7f0f9416-902a-11e7-9d5f-472649e1af34.png)
+
 This page lists the AppImage terms to its macOS equivalents. It should help macOS to Linux switchers to "get" AppImage concepts quickly.
 
 |AppImage concept|Rough macOS equivalent|
