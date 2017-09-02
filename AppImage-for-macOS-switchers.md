@@ -1,4 +1,4 @@
-This page lists the AppImage terms to its macOS equivalents. It should help macOS to Linux swtichers to "get" AppImage concepts quickly.
+This page lists the AppImage terms to its macOS equivalents. It should help macOS to Linux switchers to "get" AppImage concepts quickly.
 
 |AppImage concept|Rough macOS equivalent|
 |---|---|
