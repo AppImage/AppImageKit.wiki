@@ -5,7 +5,7 @@ This page lists the AppImage terms to its macOS equivalents. It should help macO
 |`.AppImage` file|`.app` inside a `.dmg` file that mounts itself automatically when executed|
 |`.AppDir` directory|`.app` directory|
 |`.desktop` file|`Info.plist` file|
-|`*.metainfo.xml` file|`Info.plist` file (more elaborate version thereof)|
+|`*.metainfo.xml` file and `package.json` file (for Electron apps)|`Info.plist` file (more elaborate version thereof)|
 |`usr/` inside the AppDir|`Resources/` inside the `.app`|
 |[AppImageUpdate](https://github.com/AppImage/AppImageUpdate)|[Sparkle Framework](https://sparkle-project.org/)|
 |No direct equivalent, but [update information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information) in ELF section `.upd_info`|[Sparkle appcast](https://sparkle-project.org/)|
