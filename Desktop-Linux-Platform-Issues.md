@@ -303,6 +303,18 @@ Although working out-of-the box in >95% of desktop distributions in the default 
 
 Distributions should ensure that FUSE is working out of the box and that all permissions are set correctly for regular users.
 
+## Compilers
+
+Ideally, which version of a compiler was used to compile a binary should not determine which version of libraries the compiled binaries need. However, according to https://stackoverflow.com/a/42705277, the GCC version used determines the minimum version of `libstdc++.so.6`:
+
+>  Sometimes you don't control the target machine (e.g. your library  needs to run on a locked-down enterprise system). In such a case you  will need to recompile your code using the version of GCC that  corresponds to their GLIBCXX version. In that case, you can do the following:  
+> 1.  Look up the latest version of GLIBCXX supported by the target machine: strings /usr/lib/libstdc++.so.6 \| grep GLIBC ... Say the version is 3.4.19. 
+> 2. Use https://gcc.gnu.org/onlinedocs/libstdc++/manual/abi.html to find the corresponding GCC version. In our case, this is [4.8.3, 4.9.0).
+
+So, in practice, if you want your binary to run on say, all still-supported Ubuntu LTS releases (14.04 at the point of this writing), then you _must not_ use a compiler newer than GCC 4.8.3. 
+
+Question: Can the compiler version be decoupled from the libraries used by the resulting binaries by using a cross-compiler? If so, how?
+
 ## Individual distributions' platform promises
 
 Some distributions make their own platform promises. Whether this can be part of the solution or adds to the complexity remains to be determined. Of course, this is insufficient. We need platform promises for "Desktop Linux".
