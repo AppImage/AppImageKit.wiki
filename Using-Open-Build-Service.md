@@ -36,6 +36,10 @@ There are different ways to build AppImages. Why is using Open Build Service int
 * OBS automatically signs AppImages using the user's key on OBS
 * OBS automatically embeds update information into AppImages to enable binary delta updates using AppImageUpdate. This means that if in a 100 MB AppImage only 1 MB changed between versions, then the user has to download only 1 MB rather than 100 MB
 
+## The osc command line tool
+
+While OBS can be used entirely through the web interface, it can be beneficial to use the `osc` command line tool. It is available as an AppImage from https://download.opensuse.org/repositories/openSUSE:/Tools/AppImage/.
+
 ## Setting up an account and a project
 
 This page describes how to use the public [openSUSE Build Service](https://build.opensuse.org/) instance. If you use your own instance, things will probably be similar but may not be identical.
@@ -268,5 +272,9 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 * https://github.com/openSUSE/open-build-service/issues/3280 "latest" zsnyc symlink does not get correct name
 * https://github.com/openSUSE/open-build-service/issues/3281 files get named wrongly
 * https://github.com/openSUSE/open-build-service/issues/3302 provide download page
+
+## References
+* https://download.opensuse.org/repositories/openSUSE:/Tools/AppImage/
+* http://openbuildservice.org/help/manuals/obs-user-guide/cha.obs.package_formats.html#id11575
 
 Short link to this page: https://git.io/obs-ai
