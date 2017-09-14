@@ -38,7 +38,7 @@ There are different ways to build AppImages. Why is using Open Build Service int
 
 ## The osc command line tool
 
-While OBS can be used entirely through the web interface, it can be beneficial to use the `osc` command line tool. It is available as an AppImage from https://download.opensuse.org/repositories/openSUSE:/Tools/AppImage/.
+While OBS can be used entirely through the web interface, it can be beneficial to use the `osc` command line tool. It is available as an AppImage from https://download.opensuse.org/repositories/openSUSE:/Tools/AppImage/. Since this page is mainly geared toward beginners, it mainly describes the web interface. However, using the command line tool may offer a quicker route for more experienced OBS users.
 
 ## Setting up an account and a project
 
