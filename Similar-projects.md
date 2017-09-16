@@ -88,7 +88,7 @@ Unlike AppImageKit, Limba allows applications to have dependencies to other pack
 
  > Limba uses OverlayFS to combine an application with its dependencies before running it, as well as mount namespaces and shared subtrees. 
 
-As cool as this is, it is not available and will not be for a while in mature distributions such as CentOS 6 and 7.
+As cool as this is, it is not available and will not be for a while in older distribution releases such as CentOS 6.
 
  > Since the software components are located in separate directories under /opt/software, an application will not automatically find its dependencies, or be able to locate its own files. Therefore, each application has to be run by a special tool, which merges the directory trees of the main application and it’s dependencies together using OverlayFS.
 
