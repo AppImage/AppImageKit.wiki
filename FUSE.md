@@ -19,13 +19,11 @@ For example, on __openSUSE__:
 sudo zypper install fuse
 ```
 
-As of May 2017, it is necessary on the Tumbleweed (at least on the Live ISO) to also run
+In order to use `fusermount` on OpenSUSE with the default (?) "secure" file permission settings (see `/etc/permissions.secure`), your login needs to be part of the `trusted` group. To add yourself, run
 ```
-chmod a+x /usr/bin/fusermount
-chown root /usr/bin/fusermount
-chmod u+s /usr/bin/fusermount
+sudo usermod -a -G trusted `whoami`
 ```
-Quite possibly this is a Tumbleweed bug.
+Then log out and log in for the change to take effect.
 
 For example, on __CentOS/RHEL__:
 
