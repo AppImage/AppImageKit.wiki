@@ -53,7 +53,11 @@ myapp.desktop should contain (as a minimum):
 Name=MyApp
 Exec=myapp
 Icon=myapp
+Type=Application
+Categories=Utilities;
 ```
+
+Be sure to pick one of the [Registered Categories](https://standards.freedesktop.org/menu-spec/latest/apa.html), and be sure that your desktop file passes validation by using `desktop-file-validate your.desktop`.
 
 Then, run `appimagetool` on the AppDir in order to turn it into an AppImage. You can get it from this repository's [Releases](https://github.com/probonopd/AppImageKit/releases) page (it comes as an AppImage itself; yes, we eat our own dogfood).
 
