@@ -22,7 +22,7 @@ If time left:
 * Spend 2 hours trying to understand how bittorrent works and how much it really differs from the above, and whether the two could be merged (timeboxed to 2 hours) 
 * Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store)
 
-Total: about 8 days
+Total: about 10 working days
 
 ## Impediments
 
