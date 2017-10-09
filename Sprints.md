@@ -1,4 +1,4 @@
-# Sprint 1: AppImageUpdate (01.10.-14.10.2017)
+# Sprint 1: AppImageUpdate (01.10.-18.10.2017)
 
 ## User Stories
 1. "I as a user want to download an AppImage from the OCS Desktop app, the openDesktop.org stores an/or the original author's download page, and run it through AppImageUpdate in order to update to the latest version"
