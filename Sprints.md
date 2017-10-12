@@ -1,4 +1,4 @@
-# Sprint 1: AppImageUpdate (01.10.-18.10.2017)
+# Sprint 1: AppImageUpdate (02.10.-20.10.2017)
 
 ## User Stories
 1. "I as a user want to download an AppImage from the OCS Desktop app, the openDesktop.org stores an/or the original author's download page, and run it through AppImageUpdate in order to update to the latest version"
@@ -9,20 +9,18 @@
 
 ## Architecture and estimation
 
-* __mock libappimageupdate__: To find out how to consume this from Electron ✔
-* __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) 4 days
-* __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library - 1 days
-* __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 0.5 days
-* (Qt based? - ideally small at runtime. Statically comiled Qt? FLTK if it looks native? Vala/GTK+ 2?) __AppImageUpdate__: Write a GUI tool using libappimageupdate that can serve as a drop-in replacement for the old AppImageUpdate GUI tool  - 1 days
-* __Unit tests__: 1-2 days
-* __Electron AppImageUpdate demo code__ on how to call libappimageupdate from within an Electron-based app to a) update "itself" b) update another AppImage. We need to find out how to do this asap, ideally using a mock libappimageupdate
+* __mock libappimageupdate__: To find out how to consume this from OCS-Store ✔
+* __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) and Unit tests -- 7 days
+* __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library, and test it with unit/functionality tests -- 2 days
+* __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 1 days
+* (Qt based? - ideally small at runtime. Statically comiled Qt? FLTK if it looks native? Vala/GTK+ 2?) __AppImageUpdate__: Write a GUI tool using libappimageupdate that can serve as a drop-in replacement for the old AppImageUpdate GUI tool -- 1 days
 
 If time left:
 
 * Spend 2 hours trying to understand how bittorrent works and how much it really differs from the above, and whether the two could be merged (timeboxed to 2 hours) 
 * Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store)
 
-Total: about 10 working days
+Total: about 12 working days
 
 ## Impediments
 
