@@ -21,8 +21,3 @@ If time left:
 * Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store)
 
 Total: about 12 working days
-
-## Impediments
-
-1. Clarify how to call a library from Electron <- suggested a daemon solution, wants D-Bus then, not sure how it's gonna work (otherwise, I guess he'll just call a binary)
-1. C++11 - can it use the libstdc++ that comes with CentOS 6.8? - Otherwise we would have to bundle our own and decide at runtime whether it is newer or older than the one in the system, and act accordingly <- https://edwards.sdsu.edu/research/c11-on-centos-6/
