@@ -67,3 +67,11 @@ We try to help upstream application authors as good as we can, please open an is
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) How can I contribute?
 
 Curious about AppImage development? Want to contribute? We welcome pull requests addressing any of the open issues and/or other bugfixes and/or feature additions. In the case of complex feature additions, it is best to contact us first, before you spend much time. See our [list of issues](https://github.com/probonopd/AppImageKit/issues) and get in touch with us in `#AppImage` on `irc.freenode.net`.
+
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Can I build armhf or arm64 AppImages?
+
+...
+
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Can I build multiple-arch (say x86_64 + armhf) AppImages ?
+
+...
