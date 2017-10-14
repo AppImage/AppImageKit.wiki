@@ -113,6 +113,16 @@ Please __DO NOT__ put an AppImage into another archive like a `.zip` or `.tar.gz
 
 By default, AppRun sets some variables such as `LD_LIBRARY_PATH` before executing the payload application. While this is sufficient in most cases, it may lead to issues if the payload application launches other applications that reside in the base system, that is, outside of the AppImage. KDevelop is an example of such an application. In these cases, the [appimage-exec-wrapper](https://quickgit.kde.org/?p=scratch%2Fbrauch%2Fappimage-exec-wrapper.git&a=tree) library can be used together with the AppImage distribution mechanism. Place the library somewhere in your AppImage and point `LD_PRELOAD` to it before launching your application. Whenever your application invokes a child process through `execv()` or `execve()`, this wrapper will intercept the call and see if the child process lies outside of the bundled appdir. If it does, the wrapper will attempt to undo any changes done to environment variables before launching the process, since you probably did not intend to launch it with e.g. the `LD_LIBRARY_PATH` you previously set for your application. [linuxdeployqt](https://github.coam/probonopd/linuxdeployqt), on the other hand, does entirely without setting `LD_LIBRARY_PATH` by [setting the RPATH in libraries and executables relative to $ORIGIN](https://nixos.org/patchelf.html).
 
+## Processor architectures
+
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Can I build armhf or arm64 AppImages?
+
+__Yes__, you can compile the AppImageKit tools for those architectures. The [Open Build Service](https://github.com/AppImage/AppImageKit/wiki/Using-Open-Build-Service) has support for it.
+
+### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) Can I build multiple-arch (say x86_64 + armhf) AppImages ?
+
+__No__, you need one AppImage for each architecture. [FatELF](https://icculus.org/fatelf/) could solve this, but is not merged into the mainline kernel, so it is currently not an option.
+
 ## Distributing AppImages
 
 Even under open source licenses, distributing and/or using code in source or binary form may create certain legal obligations, such as the distribution of the corresponding source code and build instructions for GPL licensed binaries, and displaying copyright statements and disclaimers. As the author of an application which you are distributing as an AppImage, you are responsible to obey all licenses for any third-party dependencies that you include in your AppImage, and ensure that their licenses and source code are made available, where required, together with the release binaries. AppImageKit itself is released under the permissive MIT license.
