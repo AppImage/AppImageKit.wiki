@@ -21,3 +21,28 @@ If time left:
 * Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store)
 
 Total: about 12 working days
+
+### GUI integration
+
+Applications making use of libappimageupdate should implement one of two cases
+
+__Case 1: An application that "updates itself" (example: Krita).__ Role model is Sparkle Framework on the Mac. Implement a "Check for updates..." menu item that, when selected by the user, checks for updates and has a GUI similar to this:
+
+![sparkle1](https://user-images.githubusercontent.com/2480569/31623386-8c950a70-b29f-11e7-894f-a257b5cc8bd9.png)
+![sparkle2](https://user-images.githubusercontent.com/2480569/31623387-8cb381e4-b29f-11e7-98c7-e199235950e6.png)
+![sparkle3](https://user-images.githubusercontent.com/2480569/31623388-8cfa5b32-b29f-11e7-9e91-d1ddcb1e2fdf.png)
+
+__Case 1: An application that "updates other AppImages" (example: OCS-Store app).__ Role model is Mac App Store on the Mac. Make the application find AppImages that exist on the user's system in certain directories, and offer a GUI similar to this:
+
+![mas1](https://user-images.githubusercontent.com/2480569/31623458-c9320bea-b29f-11e7-88e1-213e3a16635f.jpg)
+![mas2](https://user-images.githubusercontent.com/2480569/31623460-c9574234-b29f-11e7-993e-dd9feee63900.jpg)
+
+Only in the case of errors, give additional information to the user and tell what happened in an error dialog box:
+
+![error](https://user-images.githubusercontent.com/2480569/31623482-ddcedaba-b29f-11e7-9089-9488b107ef78.png)
+
+As a bonus, place an icon into the dock and a progress bar into the icon like this:
+
+![dld](https://user-images.githubusercontent.com/2480569/31623517-f8a1ab88-b29f-11e7-9501-34eee939103c.jpg)
+
+There is APIs for that on the Linux desktop: See https://github.com/AppImage/AppImageKit/issues/256
