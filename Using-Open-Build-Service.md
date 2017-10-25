@@ -274,7 +274,7 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 * https://github.com/openSUSE/open-build-service/issues/3302 provide download page
 
 ## References
-* Presentation by Andi Sugandi https://t.co/dxVVAhdC76?amp=1
+* Presentation by Andi Sugandi https://github.com/andisugandi/openSUSE-Asia-Summit-2017/tree/master/Slides
 * https://download.opensuse.org/repositories/openSUSE:/Tools/AppImage/
 * http://openbuildservice.org/help/manuals/obs-user-guide/cha.obs.package_formats.html#id11575
 
