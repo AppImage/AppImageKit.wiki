@@ -22,13 +22,15 @@ If time left:
 
 Total: about 12 working days
 
-# Sprint 2: AppImageUpdate (20.10.-03.11.2017)
+# Sprint 2: AppImageUpdate (23.10.-10.11.2017)
 
-* __libappimageupdate__: Finish the library and document its use for Akira to integrate into OCS-Store desktop app
-* __appimageupdate__: Fix the remaining issues so that a) AppImageUpdate can update itself b) errors are properly handled with clear error messages
-* Spend 2 hours trying to understand how bittorrent works and how much it really differs from the above, and whether the two could be merged (timeboxed to 2 hours) 
-* Make it easy to embed AppImageUpdate could be embedded into AppImages for a self-updating experience similar to Sparkle Framework for macOS
-* Work with Akira to integrate into OCS-Store desktop app
+* __libappimageupdate__: Finish the library and document its use for Akira to integrate into OCS-Store desktop app: 5 days
+* __appimageupdate__: Fix the remaining issues so that a) AppImageUpdate can update itself b) errors are properly handled with clear error messages 2 days
+* Make it easy to embed AppImageUpdate could be embedded into AppImages for a self-updating experience similar to Sparkle Framework for macOS: 1 day
+* Work with Akira to integrate into OCS-Store desktop app 2-3 days
+* Improve standalone tools' UX and feature completeness (zsync2 CLI and AppImageUpdate CLI/GUI) 2 days
+
+Total: 10 working days
 
 # Concepts
 
