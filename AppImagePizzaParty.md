@@ -10,7 +10,7 @@ Please enter below:
 
 
 | Nick | Will participate | Dates that work |
-| ------------- |:-------------:| -----:|
+| ------------- | -------------| ----- |
 | probonopd | yes | 24.11., 26.11., 1.12., 3.12., 23.11., or 30.11. (the last 2 not before 7pm) |
 | ...     | ... |  ... |
 | ... | ... | ... |
