@@ -6,14 +6,14 @@ Everyone from #AppImage on irc.freenode.net is invited (Pizza, drinks, but not t
 
 Location: Ulm, Germany. Probably http://www.tanivera.de/ulm/ or http://losteria.de/restaurant/ulm/
 
-Date: 24.11., 26.11., 1.12., 3.12., 23.11., or 30.11. (the last 2 not before 7pm)
+Date (to be decided): 24.11.(FRI), 26.11.(SUN), 1.12.(FRI), 3.12.(SUN), 23.11.(THU) or 30.11.(THU) (the last 2 not before 7pm)
 
 Please enter below:
 
 
 | Nick | Will participate | Dates that work |
 | ------------- | -------------| ----- |
-| probonopd | yes | 24.11., 26.11., 1.12., 3.12., 23.11., or 30.11. (the last 2 not before 7pm) |
+| probonopd | yes | 24.11.(FRI), 26.11.(SUN), 1.12.(FRI), 3.12.(SUN), 23.11.(THU) or 30.11.(THU) (the last 2 not before 7pm) |
 | -kp- | very likely | same-same as above |
 | ... | ... | ... |
 | ... | ... | ... |
