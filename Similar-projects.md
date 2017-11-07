@@ -20,9 +20,9 @@ In a recent episode of the German podcast [RadioTux Magazin November 2016
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Desktop GUI apps                         | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      |
-| Command line tools                       | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :x: No                                       |
+| Command line (CLI) tools                       | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :x: No                                       |
 | Server processes                         | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :x: No                                       |
-| Correct Application Theming              | :white_check_mark: Yes (if done correctly)                  | :x: No                                       |                                          |
+| Correct Application Theming              | :white_check_mark: Yes (if done correctly)                  | :x: No                                       | tbd                                         |
 | Shared Runtimes/Libraries                | :white_check_mark: Yes			(but only with the base system)    | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      |
 | **Sandboxing**                           |                                          |                                          |                                          |
 | Can run without enforced Sandboxing      | :white_check_mark: Yes                                      | :x: No                                       | :x: No                                       |
