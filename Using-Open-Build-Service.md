@@ -278,4 +278,5 @@ __Question:__ Is there a way to include the git commit hash and/or tag in the ve
 * https://download.opensuse.org/repositories/openSUSE:/Tools/AppImage/
 * http://openbuildservice.org/help/manuals/obs-user-guide/cha.obs.package_formats.html#id11575
 * klik support in openSUSE? Mon, 31 Jul 2006 https://www.mail-archive.com/opensuse-factory@opensuse.org/msg03105.html
+
 Short link to this page: https://git.io/obs-ai
