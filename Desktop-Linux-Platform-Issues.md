@@ -235,8 +235,8 @@ Bundling HarfBuzz seems to cause `symbol lookup error: /usr/lib64/libpangoft2-1.
 HarfBuzz should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
 
 References:
-https://www.freedesktop.org/wiki/Software/HarfBuzz/
-https://abi-laboratory.pro/tracker/timeline/harfbuzz/
+* https://www.freedesktop.org/wiki/Software/HarfBuzz/
+* https://abi-laboratory.pro/tracker/timeline/harfbuzz/
 
 ### Image formats
 
