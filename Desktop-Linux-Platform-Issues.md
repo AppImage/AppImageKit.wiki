@@ -35,7 +35,8 @@ The libarchive upstream developers say they can do nothing about this since the 
 > We might be able to make the number more consistent across platforms, but it would require someone to do the research into how cmake and autoconf generate build numbers on the many different platforms.
 
 References:
-https://github.com/libarchive/libarchive/issues/817
+* https://github.com/libarchive/libarchive/issues/817
+* https://abi-laboratory.pro/tracker/timeline/libarchive/
 
 Other example:
 * Mageia has `/usr/lib/pulseaudio/libpulsecommon-10.0.so`
@@ -132,6 +133,7 @@ They should be standardized across all distributions. Then applications could re
 References:
 * https://github.com/probonopd/AppImages/commit/6c7473d8cdaaa2572248dcc53d7f617a577ade6b
 * http://stackoverflow.com/questions/32644157/forcing-a-binary-to-use-a-specific-newer-version-of-a-shared-library-so
+* https://abi-laboratory.pro/tracker/timeline/openssl/
 
 According to https://twitter.com/Det_Conan_Kudo/status/896508995044880384 OpenSSL, the upstream project "bumps the soname on every version release". According to the source, "Downstream, we fix this. This provides the added value of literally being able to upgrade OpenSSL in a relatively safe way without busting the world in the process".
 
