@@ -236,6 +236,7 @@ HarfBuzz should be handled by the distribution and they should provide a clearly
 
 References:
 https://www.freedesktop.org/wiki/Software/HarfBuzz/
+https://abi-laboratory.pro/tracker/timeline/harfbuzz/
 
 ### Image formats
 
