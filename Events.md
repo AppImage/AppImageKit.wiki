@@ -1,5 +1,7 @@
 This page lists events of interest to AppImage or events that AppImage contributors may be considering to attend.
 
+## 2018, Europe
+
 | Date | Event | Country and city | AppImage participation | CfP deadline | 
 | --- | --- | --- | --- | --- |
 | 2018-05-25-27 | [openSUSE Conference](https://events.opensuse.org/) | ? | ? | ? |
