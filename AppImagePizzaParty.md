@@ -8,6 +8,8 @@ Location: Ulm, Germany. Probably http://www.tanivera.de/ulm/ or http://losteria.
 
 Date (to be decided): 24.11.(FRI), 26.11.(SUN), 1.12.(FRI), 3.12.(SUN), 23.11.(THU) or 30.11.(THU) (the last 2 not before 7pm)
 
+## Current candidate: 1.12.
+
 Please enter below:
 
 
