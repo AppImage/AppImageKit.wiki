@@ -232,7 +232,8 @@ With increasing frequency, we are running into `symbol lookup error: /usr/lib64/
 
 ### HarfBuzz
 
-Bundling HarfBuzz seems to cause `symbol lookup error: /usr/lib64/libpangoft2-1.0.so.0: undefined symbol: hb_buffer_set_cluster_level` (suggesting that the version of HarfBuzz that is being bundled is too old for the lib64/libpangoft2-1.0.so.0 on the system; which means that we need to bundle HarfBuzz then we also must bundle libpangoft2-1.0.so.0). 
+Bundling HarfBuzz seems to cause `symbol lookup error: /usr/lib64/libpangoft2-1.0.so.0: undefined symbol: hb_buffer_set_cluster_level` (suggesting that the version of HarfBuzz that is being bundled is too old for the lib64/libpangoft2-1.0.so.0 on the system; which means that we need to bundle HarfBuzz then we also must bundle libpangoft2-1.0.so.0).
+Not bundling HarfBuzz seems to cause `symbol lookup error: /lib64/libharfbuzz.so.0: undefined symbol: FT_Get_Var_Blend_Coordinates` on Solus 3, indicating that the HarfBuzz from the system needs a newer FreeType than what we are bundling
 
 HarfBuzz should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of these should be guaranteed to still run with later versions of these.
 
@@ -240,6 +241,8 @@ References:
 * https://www.freedesktop.org/wiki/Software/HarfBuzz/
 * https://abi-laboratory.pro/tracker/timeline/harfbuzz/
 * https://abi-laboratory.pro/index.php?view=navigator&symbol=hb_buffer_set_cluster_level#result
+* https://github.com/AppImage/AppImages/issues/110#issuecomment-345295909
+* https://abi-laboratory.pro/index.php?view=navigator&symbol=FT_Get_Var_Blend_Coordinates
 
 ### Image formats
 
