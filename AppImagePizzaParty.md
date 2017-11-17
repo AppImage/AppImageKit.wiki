@@ -14,7 +14,7 @@ Please enter below:
 | Nick | Will participate | Dates that work |
 | ------------- | -------------| ----- |
 | probonopd | yes | 24.11.(FRI), 26.11.(SUN), 1.12.(FRI), 3.12.(SUN), 23.11.(THU) or 30.11.(THU) (the last 2 not before 7pm) |
-| -kp- | very likely | same-same as above |
+| -kp- | very likely | all above, but not 26.11.(SUN) |
 | TA | yes | `.*` |
 | bart- | yes |26.11.(SUN) , 1.12.(FRI) |
 | ... | ... | ... |
