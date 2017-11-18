@@ -42,16 +42,29 @@ sudo apt install libfuse2:armhf
 
 If you don't want to install FUSE, you can either mount or extract the AppImage.
 
-To mount the AppImage and run the application, simply run
+### type-2 AppImage
+
+To extract the contents of the AppImage, simply run the AppImage with `--appimage-extract`.
+
+### type-1 AppImage
+
+If the above does not work, you may still have an older type-1 AppImage. To mount the AppImage and run the application, simply run
 
 ```
 sudo mount -o loop Some.AppImage /mnt
 /mnt/AppRun
 ```
 
-If that does not work, you might have an experimental [type 2 AppImage](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#type-2-image-format). These can directly be extracted. Run the AppImage with `--appimage-extract` to extract the contents of the AppImage.
+A type-1 AppImage is an ISO, so
 
-Note: `appimagetool-*.AppImage` can be extracted starting with [release version 9](https://github.com/AppImage/AppImageKit/releases/tag/9)
+```
+sudo apt install libarchive-tools # Or any other method to get `bsdtar`
+mkdir AppDir
+cd AppDir
+bsdtar xfp /home/me/Downloads/Some.AppImage
+./AppRun
+```
+also works.
 
 ## Docker
 
