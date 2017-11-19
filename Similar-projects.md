@@ -75,6 +75,16 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | Built into third-party application development tools | electron-builder                         | tbc                                      | GNOME Builder                            |
 | Developed since                          | 2004 (then called [klik](https://www.linux.com/news/one-click-installation-klik)) | 2010 (predecessor called Click Packages) | 2013 (predecessors called [Glick](https://people.gnome.org/~alexl/glick/)			[Glick2](https://people.gnome.org/~alexl/glick2/),			and [xdg-app](https://github.com/alexlarsson/xdg-app)) |
 
+## RISC OS, NeXTStep, Mac OS X, macOS, iOS
+
+[Jordan Hubbard](https://en.wikipedia.org/wiki/Jordan_Hubbard) [pointed out](https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS):
+
+> ![hubbard](https://user-images.githubusercontent.com/2480569/32990229-2bd57958-cd26-11e7-9ff8-5d003705a543.png)
+
+The closer equivalent to NeXTStep's application bundle format would be an application directory, which [according to Wikipedia](https://en.wikipedia.org/wiki/Application_directory) dates back to [RISC OS](https://en.wikipedia.org/wiki/RISC_OS) from 1987; so at the point of this writing more like 30 years ago. Which shows that the concept here is far from "new" and apparently something people have been thinking about for a very long time already.
+
+Conceptually, an AppImage is more like a "`.app` inside a self-mounting and self-executing `.dmg`", that is an application directory (following the ROX AppDir specification) inside a self-mounting filesystem image.
+
 ## "Revisiting How We Put Together Linux Systems"
 
 [Revisiting How We Put Together Linux Systems](http://0pointer.net/blog/revisiting-how-we-put-together-linux-systems.html) (Lennart Poettering)
