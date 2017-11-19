@@ -17,6 +17,8 @@ In a recent episode of the German podcast [RadioTux Magazin November 2016
 
 ## Comparison
 
+The purpose of this table is _not_ to show that AppImage is "better" than the other solutions, the point is to show that while similar in some aspects, there are still fundamental differences in objectives, scope, and features that justify the co-existence of AppImage with the other solutions.
+
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Desktop GUI apps                         | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      |
