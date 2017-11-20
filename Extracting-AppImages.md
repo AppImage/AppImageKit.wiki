@@ -2,15 +2,17 @@ All recent *`type 2`* AppImages (created with an *`appimagetool`* newer than Nov
 
 <pre>
 ./WhatEver-x86_64.AppImage --appimage-help
-AppImage Options:
-  
-   --appimage-help                 Prints this help
-   --appimage-offset               Prints the offset at which the embedded filesystem image starts, and then exits
-   --appimage-extract              Extracts the contents from the embedded filesystem image, then exit
-   --appimage-mount                Mounts the embedded filesystem image and prints the mount point, then waits until it is killed
-   --appimage-version              Prints the version of AppImageKit, then exits
-   --appimage-updateinformation    Prints the update information embedded into the AppImage, then exits
-   --appimage-signature            Prints the digital signature embedded into the AppImage, then exits
+AppImage options:
+
+--appimage-extract              Extract content from embedded filesystem image
+--appimage-help                 Print this help
+--appimage-mount                Mount embedded filesystem image and
+                                print mount point, then wait for kill with Ctrl-C
+--appimage-offset               Print byte offset to start of
+                                embedded filesystem image
+--appimage-signature            Print digital signature embedded in AppImage
+--appimage-updateinfo[rmation]  Print update info embedded in AppImage
+--appimage-version              Print version of AppImageKit
 </pre>
 
 If you run *`./WhatEver-x86_64.AppImage --appimage-extract`*, the AppImage will auto-extract its contents into [AppDir]() (currently as a sub-directory *`squashfs-root`* in the current location. Then just change into that directory to look around and see what elements the AppImage is composed from.
