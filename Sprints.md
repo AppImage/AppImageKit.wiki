@@ -9,7 +9,7 @@
 
 ## Architecture and estimation
 
-* __mock libappimageupdate__: To find out how to consume this from OCS-Store ✔
+* __mock libappimageupdate__: To find out how to consume this from OCS-Store :white_check_mark:
 * __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) and Unit tests -- 7 days
 * __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library, and test it with unit/functionality tests -- 2 days
 * __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 1 days
