@@ -32,6 +32,19 @@ Total: about 12 working days
 
 Total: 10 working days
 
+# Sprint 3: zsync2, zsyncmake2 (11.10.-29.11.2017)
+
+* Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2)
+* Work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
+* Implement `zsyncmake2` (last big feature for `zsync2`, also create a C++ API for third party applications), introducing "custom additional headers" which can be used e.g. by sites like openDesktop.org 
+* Finish self-update concept and incorporate feedback from potential users
+* Document in this wiki
+* Add self updating to `libappimageupdate` guide
+
+# Sprint 4: AppImageKit (30.10.-16.12.2017) (draft; not exhaustive)
+* Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
+* Work with Alexis on writing and improving a libappimage for use within AppImageKit and third party projects (like distributions and potentially other users like OCS-Desktop or OCS websites)
+
 # Concepts
 
 ### GUI integration
