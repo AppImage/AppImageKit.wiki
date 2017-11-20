@@ -20,3 +20,5 @@ Please enter below:
 | TA | yes | `.*` |
 | bart- | yes |26.11.(SUN) , 1.12.(FRI) |
 | ... | ... | ... |
+
+Next AppImagePizzaParty or AppImageHackathon in __Köln or Düsseldorf__? (Easier for boud)
