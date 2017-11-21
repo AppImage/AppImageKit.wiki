@@ -10,40 +10,49 @@
 ## Architecture and estimation
 
 * __mock libappimageupdate__: To find out how to consume this from OCS-Store :white_check_mark:
-* __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) and Unit tests -- 7 days
-* __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library, and test it with unit/functionality tests -- 2 days
-* __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 1 days
-* (Qt based? - ideally small at runtime. Statically comiled Qt? FLTK if it looks native? Vala/GTK+ 2?) __AppImageUpdate__: Write a GUI tool using libappimageupdate that can serve as a drop-in replacement for the old AppImageUpdate GUI tool -- 1 days
+* __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) and Unit tests -- 7 days :white_check_mark:
+* __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library, and test it with unit/functionality tests -- 2 days :white_check_mark:
+* __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 1 days :white_check_mark:
+* (Qt based? - ideally small at runtime. Statically comiled Qt? FLTK if it looks native? Vala/GTK+ 2?) __AppImageUpdate__: Write a GUI tool using libappimageupdate that can serve as a drop-in replacement for the old AppImageUpdate GUI tool -- 1 days :white_check_mark:
 
 If time left:
 
 * Spend 2 hours trying to understand how bittorrent works and how much it really differs from the above, and whether the two could be merged (timeboxed to 2 hours) 
-* Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store)
+* Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store) :white_check_mark:
 
 Total: about 12 working days
 
 # Sprint 2: AppImageUpdate (23.10.-10.11.2017)
 
-* __libappimageupdate__: Finish the library and document its use for Akira to integrate into OCS-Store desktop app: 5 days
-* __appimageupdate__: Fix the remaining issues so that a) AppImageUpdate can update itself b) errors are properly handled with clear error messages 2 days
+* __libappimageupdate__: Finish the library and document its use for Akira to integrate into OCS-Store desktop app: 5 days :white_check_mark:
+* __appimageupdate__: Fix the remaining issues so that a) AppImageUpdate can update itself b) errors are properly handled with clear error messages 2 days :white_check_mark:
 * Make it easy to embed AppImageUpdate could be embedded into AppImages for a self-updating experience similar to Sparkle Framework for macOS: 1 day
 * Work with Akira to integrate into OCS-Store desktop app 2-3 days
-* Improve standalone tools' UX and feature completeness (zsync2 CLI and AppImageUpdate CLI/GUI) 2 days
+* Improve standalone tools' UX and feature completeness (zsync2 CLI and AppImageUpdate CLI/GUI) 2 days :white_check_mark:
 
 Total: 10 working days
 
 # Sprint 3: zsync2, zsyncmake2 (11.10.-29.11.2017)
 
-* Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2)
-* Work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
-* Implement __zsyncmake2__ (last big feature for __zsync2__, also create a C++ API for third party applications), introducing "custom additional headers" which can be used e.g. by sites like openDesktop.org 
-* Finish self-update concept and incorporate feedback from potential users
-* Document in this wiki
-* Add self updating to __libappimageupdate__ guide
+* Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2) (5d)
+* Work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided (2d)
+* Implement __zsyncmake2__ (2-3d)
+  * Last big feature missing for __zsync2__
+  * Introducing "custom headers" (prefixed with `X-`) which can be used to store auxiliary information, e.g. by sites like openDesktop.org, or [AppImageUpdate for more efficient updates](https://github.com/AppImage/AppImageKit/issues/525)
+  * Ability to create a proper C++ API for use by third party applications (AppImageKit itself will probably make use of this)
+* Finish self update concept
+  * Incorporate feedback from potential users
+  * Document in the AppImage wiki (0.5d - 1d)
+  * Add self updating to existing libappimageupdate guide (0.5d)
+* Remaining time:
+  *Improve CMake configuration (fix issues, improve inter-operability)
 
 # Sprint 4: AppImageKit (30.10.-16.12.2017) (draft; not exhaustive)
 * Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
-* Work with Alexis on writing and improving a libappimage for use within AppImageKit and third party projects (like distributions and potentially other users like OCS-Desktop or OCS websites)
+* Work with Alexis on writing and improving a libappimage for use within AppImageKit and third party projects
+  * Expose common functionality like desktop integration
+  * Improve code quality, improve portability (e.g., by removing the dependency on glib)
+  * Potential users: Linux distributions, potentially also other users like OCS-Desktop or OCS websites
 
 # Concepts
 
