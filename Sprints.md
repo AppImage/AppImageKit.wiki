@@ -32,7 +32,7 @@ Total: about 12 working days
 
 Total: 10 working days
 
-# Sprint 3: zsync2, zsyncmake2 (11.10.-29.11.2017)
+# Sprint 3: zsync2, zsyncmake2 (11.11.-29.11.2017)
 
 * Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2) (5d)
 * Work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided (2d)
@@ -45,9 +45,10 @@ Total: 10 working days
   * Document in the AppImage wiki (0.5d - 1d)
   * Add self updating to existing libappimageupdate guide (0.5d)
 * Remaining time:
-  *Improve CMake configuration (fix issues, improve inter-operability)
+  * Improve CMake configuration (fix issues, improve inter-operability)
+  * Move AppImageUpdate information to [AppImage Wiki](https://github.com/AppImage/AppImageKit/wiki/) (reason: easier to find information on all things AppImage if it is not scattered around)
 
-# Sprint 4: AppImageKit (30.10.-16.12.2017) (draft; not exhaustive)
+# Sprint 4: AppImageKit (30.11.-16.12.2017) (draft; not exhaustive)
 * Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
 * Work with Alexis on writing and improving a libappimage for use within AppImageKit and third party projects
   * Expose common functionality like desktop integration
