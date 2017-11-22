@@ -20,12 +20,12 @@ For reference, you may open your favorites in the list below, ideally with a lin
 
 __Adding projects here and hoping that this will make AppImages magically appear will do nothing.__ Please be sure to read and understand the text above before adding applications here.
 
-Name | Done? | Description | Link to upstream issue |
+Name | Done? | Description | Link to upstream issue or pr |
 ---|---|---|---|
 Firefox||Web browser, high demand for an AppImage|https://bugzilla.mozilla.org/show_bug.cgi?id=296568 (please add a comment there if you are interested)|
 podofo||CLI utils to process PDF files||
-ImageMagick||CLI utils to process images||
-MuPDF||lean and fast PDF/EPUB/XPS/... viewer||
+ImageMagick||CLI utils to process images|https://github.com/ImageMagick/ImageMagick/pull/858|
+MuPDF||lean and fast PDF/EPUB/XPS/... viewer|https://github.com/ArtifexSoftware/mupdf/pull/4|
 mutool (by MuPDF)||CLI utils to process PDF files||
 QPDF||CLI tool to process PDF files||
 poppler-utils||CLI utils to process PDF files||
