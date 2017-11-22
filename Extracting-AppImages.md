@@ -1,4 +1,4 @@
-All recent *`type 2`* AppImages (created with an *`appimagetool`* newer than Nov 15, [commit #51fdac2](https://github.com/AppImage/AppImageKit/commit/51fdac2f5fabd4daf0fc8ae32d18b04e85bebcc7)) can be run with extra parameters, all with a naming pattern *`--appimage-<something>`. You can list them all by running it with *`--appimage-help`*:
+All recent *`type 2`* AppImages (created with an *`appimagetool`* newer than Nov 15, [commit #51fdac2](https://github.com/AppImage/AppImageKit/commit/51fdac2f5fabd4daf0fc8ae32d18b04e85bebcc7)) can be run with extra parameters, all with a naming pattern *`"*--appimage-<something>"`*. You can list them all by running it with *`--appimage-help`*:
 
 <pre>
 ./WhatEver-x86_64.AppImage --appimage-help
