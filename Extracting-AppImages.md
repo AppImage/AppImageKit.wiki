@@ -16,3 +16,7 @@ AppImage options:
 </pre>
 
 If you run *`./WhatEver-x86_64.AppImage --appimage-extract`*, the AppImage will auto-extract its contents into [AppDir]() (currently as a sub-directory *`squashfs-root`* in the current location. Then just change into that directory to look around and see what elements the AppImage is composed from.
+
+----
+
+<sup>(This is an ongoing development. More options may appear of the coming period. Check your newest AppImages to see what got added.)</sup>
