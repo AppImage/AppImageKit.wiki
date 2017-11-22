@@ -4,7 +4,7 @@ What should you do?
 
 1. Please understand that this project develops AppImageKit, a collection of tools __for application developers__ that enables them toto create their own AppImages for end users ("upstream packaging")
 
-2. Open feature requests with the respective upstream projects, or - _much better_ (if you are a developer and know how to do this) - pull requests that create an AppImage. [Here is a template](https://github.com/probonopd/linuxdeployqt#sending-pull-requests-on-github) that you may use.
+2. Open feature requests with the respective upstream projects (example: https://bugzilla.mozilla.org/show_bug.cgi?id=296568), or - _much better_ (if you are a developer and know how to do this) - pull requests that create an AppImage (example: https://github.com/qpdf/qpdf/pull/161). [Here is a template](https://github.com/probonopd/linuxdeployqt#sending-pull-requests-on-github) that you may use.
 3. Point them to `linxudeployqt` (especially its examples section) and the [AppImage Wiki](https://github.com/AppImage/AppImageKit/wiki/)
 4. Mention the project's willingness to help if they are running into trouble.
 
@@ -18,8 +18,11 @@ For reference, you may open your favorites in the list below, ideally with a lin
 
 ## Wishlist
 
+__Adding projects here and hoping that this will make AppImages magically appear will do nothing.__ Please be sure to read and understand the text above before adding applications here.
+
 Name | Done? | Description | Link to upstream issue |
 ---|---|---|---|
+Firefox||Web browser, high demand for an AppImage|https://bugzilla.mozilla.org/show_bug.cgi?id=296568 (please add a comment there if you are interested)|
 podofo||CLI utils to process PDF files||
 ImageMagick||CLI utils to process images||
 MuPDF||lean and fast PDF/EPUB/XPS/... viewer||
