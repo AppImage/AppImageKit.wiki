@@ -9,26 +9,35 @@
 
 ## Architecture and estimation
 
-* __mock libappimageupdate__: To find out how to consume this from OCS-Store :white_check_mark:
-* __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) and Unit tests -- 7 days :white_check_mark:
-* __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library, and test it with unit/functionality tests -- 2 days :white_check_mark:
-* __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 1 days :white_check_mark:
-* (Qt based? - ideally small at runtime. Statically comiled Qt? FLTK if it looks native? Vala/GTK+ 2?) __AppImageUpdate__: Write a GUI tool using libappimageupdate that can serve as a drop-in replacement for the old AppImageUpdate GUI tool -- 1 days :white_check_mark:
+* __mock libappimageupdate__: To find out how to consume this from OCS-Store  
+    :white_check_mark:
+* __libzsync2__: Convert the functionality of zsync-curl into libzsync (using libcurl), keeping librcksum and libzsync code, but rewriting frontend code), including new zsync2 CLI tool (demo app, drop-in replacement for zsync/zsync-curl) and Unit tests -- 7 days  
+    :white_check_mark:
+* __libappimageupdate__: Convert the functionality of the appimageupdate bash script into a C/C++ library, and test it with unit/functionality tests -- 2 days  
+    :white_check_mark:
+* __appimageupdate__: Write a CLI frontend for libappimageupdate providing the same functionality as the current tool - 1 days   
+    :white_check_mark:
+* (Qt based? - ideally small at runtime. Statically comiled Qt? FLTK if it looks native? Vala/GTK+ 2?) __AppImageUpdate__: Write a GUI tool using libappimageupdate that can serve as a drop-in replacement for the old AppImageUpdate GUI tool -- 1 days   
+    :white_check_mark:
 
 If time left:
 
 * Spend 2 hours trying to understand how bittorrent works and how much it really differs from the above, and whether the two could be merged (timeboxed to 2 hours) 
-* Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store) :white_check_mark:
+* Think about how AppImageUpdate could be embedded into AppImages, and how it could be detected by companion tools (such as the standalone AppImageUpdate or OCS-Store)   
+    :white_check_mark:
 
 Total: about 12 working days
 
 # Sprint 2: AppImageUpdate (23.10.-10.11.2017)
 
-* __libappimageupdate__: Finish the library and document its use for Akira to integrate into OCS-Store desktop app: 5 days :white_check_mark:
-* __appimageupdate__: Fix the remaining issues so that a) AppImageUpdate can update itself b) errors are properly handled with clear error messages 2 days :white_check_mark:
+* __libappimageupdate__: Finish the library and document its use for Akira to integrate into OCS-Store desktop app: 5 days   
+    :white_check_mark:
+* __appimageupdate__: Fix the remaining issues so that a) AppImageUpdate can update itself b) errors are properly handled with clear error messages 2 days   
+    :white_check_mark:
 * Make it easy to embed AppImageUpdate could be embedded into AppImages for a self-updating experience similar to Sparkle Framework for macOS: 1 day
 * Work with Akira to integrate into OCS-Store desktop app 2-3 days
-* Improve standalone tools' UX and feature completeness (zsync2 CLI and AppImageUpdate CLI/GUI) 2 days :white_check_mark:
+* Improve standalone tools' UX and feature completeness (zsync2 CLI and AppImageUpdate CLI/GUI) 2 days   
+    :white_check_mark:
 
 Total: 10 working days
 
