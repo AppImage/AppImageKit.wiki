@@ -2,7 +2,7 @@ As many excellent apps you will find in the AppImage format, you may still miss 
 
 What should you do?
 
-1. Please understand that this project develops AppImageKit, a collection of tools __for application developers__ that enables them toto create their own AppImages for end users ("upstream packaging")
+1. Please understand that this project develops AppImageKit, a collection of tools __for application developers__ that enables them to create their own AppImages for end users ("upstream packaging")
 
 2. Open feature requests with the respective upstream projects (example: https://bugzilla.mozilla.org/show_bug.cgi?id=296568), or - _much better_ (if you are a developer and know how to do this) - pull requests that create an AppImage (example: https://github.com/qpdf/qpdf/pull/161). [Here is a template](https://github.com/probonopd/linuxdeployqt#sending-pull-requests-on-github) that you may use.
 3. Point them to `linxudeployqt` (especially its examples section) and the [AppImage Wiki](https://github.com/AppImage/AppImageKit/wiki/)
