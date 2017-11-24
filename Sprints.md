@@ -45,9 +45,9 @@ Total: 10 working days
 
 * Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2) (5d)
 * Work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided (2d)
-* Implement __zsyncmake2__ (2-3d)
+* Implement __zsyncmake2__ (2-3d) :white_check_mark:
   * Last big feature missing for __zsync2__
-  * Introducing "custom headers" (prefixed with `X-`) which can be used to store auxiliary information, e.g. by sites like openDesktop.org, or [AppImageUpdate for more efficient updates](https://github.com/AppImage/AppImageKit/issues/525)
+  * Introducing "custom headers" (should (but don't have to) be prefixed with `X-`) which can be used to store auxiliary information, e.g. by sites like openDesktop.org, or [AppImageUpdate for more efficient updates](https://github.com/AppImage/AppImageKit/issues/525)
   * Ability to create a proper C++ API for use by third party applications (AppImageKit itself will probably make use of this)
 * Finish self update concept
   * Incorporate feedback from potential users
