@@ -1,11 +1,11 @@
-# Sprint 1: AppImageUpdate (02.10.-20.10.2017)
-
 ## User Stories
 1. "I as a user want to download an AppImage from the OCS Desktop app, the openDesktop.org stores an/or the original author's download page, and run it through AppImageUpdate in order to update to the latest version"
 1. "I as a user want to update an AppImage using the OCS Desktop app, regardless of where I had downloaded it from originally, and even if I copied it over network, USB, etc., in order not to have to manually manage repositories, etc."
 1. "I as an application author want to make my AppImage self-updateable from the menu, "Check for newer version and update..."
 1. "I as an application author who puts OCS-provided AppImages into openDesktop.org stores don't want to need to do anything special to have automatic updates work"
 1. "I as a zsync user want to be able to use the new infrastructure with existing zsync files and the old zsync with the new zync files to maximize compatibility"
+
+# Sprint 1: AppImageUpdate (02.10.-20.10.2017)
 
 ## Architecture and estimation
 
