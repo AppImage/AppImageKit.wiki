@@ -63,7 +63,7 @@ Total: 10 working days
   * Expose common functionality like desktop integration
   * Improve code quality, improve portability (e.g., by removing the dependency on glib)
   * Potential users: Linux distributions, potentially also other users like OCS-Desktop or OCS websites
- * (azubieta) `appimaged` overhaul 
+* (azubieta) `appimaged` overhaul 
   * Fix memory leaks
   * Make more efficient
   * Determine whether rewrite is needed
