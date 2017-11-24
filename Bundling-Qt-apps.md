@@ -1,6 +1,4 @@
-# linuxdeployqt
-
-The Linux Deployment Tool for Qt, [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/), takes an application as input and makes it self-contained by copying in the Qt libraries and plugins that the application uses into a bundle. This can optionally be put into an [AppImage](http://appimage.org/).
+# QStandardPaths issue
 
 __DO NOT USE__ [`QStringList QStandardPaths::standardLocations(QStandardPaths::AppDataLocation);`](http://doc.qt.io/qt-5/qstandardpaths.html)
 
@@ -10,6 +8,9 @@ You could use[ `QString QCoreApplication::applicationFilePath()`](http://doc.qt.
 
 As a result, it should work both in normal installations and in relocatable installations such as AppImages.
 
+# linuxdeployqt
+
+The Linux Deployment Tool for Qt, [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/), takes an application as input and makes it self-contained by copying in the Qt libraries and plugins that the application uses into a bundle. This can optionally be put into an [AppImage](http://appimage.org/).
 
 The rest of this page may be outdated.
 
