@@ -69,6 +69,8 @@ Total: 10 working days
   * Determine whether rewrite is needed
 * XDG thumbnailer spec conforming AppImage type-2 thumbnailer (note: should have no dependencies in addition to those in `AppImage.c` if possible so that we can re-use the code there)
 
+![icons](https://user-images.githubusercontent.com/2480569/33220924-fef74b7e-d143-11e7-9cff-57fefe713bdc.png)
+
 # Concepts
 
 ### GUI integration
