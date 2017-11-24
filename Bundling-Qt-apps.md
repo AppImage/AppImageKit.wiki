@@ -2,6 +2,15 @@
 
 The Linux Deployment Tool for Qt, [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/), takes an application as input and makes it self-contained by copying in the Qt libraries and plugins that the application uses into a bundle. This can optionally be put into an [AppImage](http://appimage.org/).
 
+__DO NOT USE__ [`QStringList QStandardPaths::standardLocations(QStandardPaths::AppDataLocation);`](http://doc.qt.io/qt-5/qstandardpaths.html)
+
+According to the [Qt documentation](http://doc.qt.io/qt-5/qstandardpaths.html), this resolves to `"~/.local/share/<APPNAME>", "/usr/local/share/<APPNAME>", "/usr/share/<APPNAME>"` but clearly `/usr` is not where these things are located in an AppImage.
+
+You could use[ `QString QCoreApplication::applicationFilePath()`](http://doc.qt.io/qt-5/qcoreapplication.html#applicationDirPath) instead and construct a _relative_ path to `../share/kaidan/images/` from there.
+
+As a result, it should work both in normal installations and in relocatable installations such as AppImages.
+
+
 The rest of this page may be outdated.
 
 # Other (legacy information)
