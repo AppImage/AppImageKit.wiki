@@ -329,7 +329,7 @@ GStreamer is a library for constructing graphs of media-handling components. Ide
 * Debian, Ubuntu: Some parts (e.g., `gst-plugin-scanner`) in `/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0`, other parts (e.g., plugins) in `/usr/lib/x86_64-linux-gnu/gstreamer1.0/`
 * Red Hat, CentOS, Fedora: Some parts (e.g., `gst-plugin-scanner`) in `/usr/libexec/gstreamer-1.0/`, other parts (e.g., plugins) in `/usr/lib64/gstreamer-1.0`
 
-Distributions should ensure that GStreamer is working out of the box and is installed in the same location on every distribution.
+Distributions should ensure that GStreamer is working out of the box and is installed in the same, upstream-determined, location on every distribution.
 
 ## Individual distributions' platform promises
 
