@@ -322,6 +322,15 @@ So, in practice, if you want your binary to run on say, all still-supported Ubun
 
 Question: Can the compiler version be decoupled from the libraries used by the resulting binaries by using a cross-compiler? If so, how?
 
+## GStreamer
+
+GStreamer is a library for constructing graphs of media-handling components. Ideally we could rely on this being "there" in the base operating system. However, different distributions insist on scattering around its files in the filesystem at different and crazy looking paths:
+
+* Debian, Ubuntu: Some parts (e.g., `gst-plugin-scanner`) in `/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0`, other parts (e.g., plugins) in `/usr/lib/x86_64-linux-gnu/gstreamer1.0/`
+* Red Hat, CentOS, Fedora: Some parts (e.g., `gst-plugin-scanner`) in `/usr/libexec/gstreamer-1.0/`, other parts (e.g., plugins) in `/usr/lib64/gstreamer-1.0`
+
+Distributions should ensure that GStreamer is working out of the box and is installed in the same location on every distribution.
+
 ## Individual distributions' platform promises
 
 Some distributions make their own platform promises. Whether this can be part of the solution or adds to the complexity remains to be determined. Of course, this is insufficient. We need platform promises for "Desktop Linux".
