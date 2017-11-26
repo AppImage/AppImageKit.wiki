@@ -14,22 +14,6 @@ There is a Chinese community interested in AppImage on QQ and TIM. This is not a
 
 ![gamux](https://user-images.githubusercontent.com/2480569/33239652-af18ab98-d2a6-11e7-9040-cd5b104ff2cc.png)
 
-## Mumble
-
-High-quality voice chat (think "phone conference on stereoids"). The AppImage project has a community on the Red Eclipse community mumble server, which you can join if you want to voice-chat with others.
-
-You can use [Mumble-1.3.0.glibc2.15-x86_64.AppImage](https://bintray.com/probono/AppImages/download_file?file_path=Mumble-1.3.0.glibc2.15-x86_64.AppImage) as a client for Linux. The official client is available for Windows and macOS, too. Furthermore, there's third party clients for Android and iOS,
- too.
-
-For more information, see https://mumble.redeclipse.net.
-
-```
-Server: mumble.redeclipse.net
-Port: 64738
-Name: Red Eclipse Community Mumble Server
-Username: <same as on IRC or GitHub>
-Enter room: AppImage project
-```
 
 ## Gitter.im
 
