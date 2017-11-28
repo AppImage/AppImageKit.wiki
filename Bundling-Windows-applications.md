@@ -7,12 +7,15 @@
 1. Create a version of WINE that runs from within an AppImage
 2. In order to support running 32-bit Windows executables on 64-bit Linux systems, make it possible to bundle _any and all 32-bit dependencies, down to ld-linux.so.2_ inside the AppImage so that it needs no 32-bit libraries to be installed on the target system
 3. Make it possible to use a read-only `$WINEPREFIX` that is stored inside the AppImage
+4. Minimize the AppImage
 
 # Plan of attack
 
 ## 1. Create a version of WINE that runs from within an AppImage
 
-For 64-bit WINE on 64-bit Linux this is relatively straightforward, but it will only be able to run 64-bit Windows executables, which are not always available, especially for legacy software that is often the reason for using WINE. Hence we will focus on 2.
+For 64-bit WINE on 64-bit Linux this is relatively straightforward. Here is an example, made by a third party, without our help: http://www.wildmediaserver.com/download.php (not developed by us) offers Linux versions which are basically Windows versions that bundle a minimal WINE subset.
+
+But this approach will only be able to run 64-bit Windows executables, which are not always available, especially for legacy software that is often the reason for using WINE. Hence we will focus on 2.
 
 ## 2. Bundle any and all 32-bit dependencies
 
@@ -44,7 +47,7 @@ in turn don't get loaded using the specified
 WINE developer Alexandre Julliard [answered on wine-devel](https://www.winehq.org/pipermail/wine-devel/2017-November/119944.html):
 
 > It's not possible in standard Wine, but you could probably hack
-`wine_exec_wine_binary()` in `libs/wine/config.c` to add your special magic.
+[`wine_exec_wine_binary()`](https://github.com/wine-mirror/wine/blob/a7ba4565878913b4497c5082b730c3ae34a9947c/libs/wine/config.c#L543-L607) in [`libs/wine/config.c`](https://github.com/wine-mirror/wine/blob/a7ba4565878913b4497c5082b730c3ae34a9947c/libs/wine/config.c) to add your special magic.
 
 :construction: This needs to be done. We would highly welcome contributions.
 
@@ -58,6 +61,12 @@ Since Windows and Windows applications are not designed to run from read-only lo
 
 * Prior to running WINE, copy `$WINEPREFIX` to the user's `$HOME` and change the permissions so that the directory is owned by `$USER`. This is what most other implementations do. However, for large Windows applications, this means consuming a lot of space, and it is not in line with the AppImage philosophy which mandates that applications are kept compressed and read-only inside the AppImage all the time. _So we should not use this approach_
 * Use an _overlay/union filesystem_ (similar to what is used on Linux Live ISOs) to make `$WINEPREFIX` appear writeable and owned by `$USER` by redirecting writes to a different (temporary) location. _We should use this approach_
+
+## 4. Minimize the AppImage
+
+Typically a WINE installation contains more files than a particular Windows executable requires during normal operation. Similarly, a typical Windows application installation contains more files than are needed for normal application execution (e.g., installers, uninstallers, updaters, temporary files etc). Hence, once we have a working `$WINEPREFIX`, we may want to reduce its footprint by removing everything that is not strictly needed for the execution of the application.
+
+One way to achieve this is to monitor execution using tools like `strace`, and remove all files that are not opened.
 
 # Step-by-step instructions
 
