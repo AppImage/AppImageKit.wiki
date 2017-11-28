@@ -48,7 +48,16 @@ WINE developer Alexandre Julliard [answered on wine-devel](https://www.winehq.or
 
 :construction: This needs to be done. We would highly welcome contributions.
 
+In the meantime, we may get around this limitation by placing a symlink to our custom `ld-linux.so.2` at a fixed location such as `/tmp`, but it is an ugly hack.
+
 ## 3. Make it possible to use a read-only `$WINEPREFIX`
+
+`$WINEPREFIX`, sometimes also called "WINE bottle", is the directory that contains the `drive_c` directory and configuration information for WINE. It is basically an isolated Windows environment that can hold one multiple applications together with the required dependencies, registry, etc. You can roughly think of it as a "simulated Windows hard disk".
+
+Since Windows and Windows applications are not designed to run from read-only locations (such as AppImages), WINE checks for `$WINEPREFIX` to be writeable and owned by the currently running `$USER`. This makes it impossible to use the same `$WINEPREFIX` in multi-user setups. There are two possible solutions to this:
+
+* Prior to running WINE, copy `$WINEPREFIX` to the user's `$HOME` and change the permissions so that the directory is owned by `$USER`. This is what most other implementations do. However, for large Windows applications, this means consuming a lot of space, and it is not in line with the AppImage philosophy which mandates that applications are kept compressed and read-only inside the AppImage all the time. _So we should not use this approach_
+* Use an _overlay/union filesystem_ (similar to what is used on Linux Live ISOs) to make `$WINEPREFIX` appear writeable and owned by `$USER` by redirecting writes to a different (temporary) location. _We should use this approach_
 
 # Step-by-step instructions
 
