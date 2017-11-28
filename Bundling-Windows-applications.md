@@ -70,6 +70,10 @@ One way to achieve this is to monitor execution using tools like `strace`, and r
 
 # Step-by-step instructions
 
+## 1. Create a version of WINE that runs from within an AppImage
+
+For 64-bit Windows executables using 64-bit WINE on 64-bit Linux machines, it is rather straightforward. __Section to be written__. But since WINE is often used to run legacy 32-bit Windows executables, skip to the next section which is much more complex.
+
 ## 2. Bundle any and all 32-bit dependencies
 
 Let's start by getting a 32-bit WINE build that is specifically made to run on many different distributions.
@@ -296,7 +300,6 @@ Seems to run cleanly! We now have an AppImage that can run 32-bit WINE on 64-bit
 
 :warning: __CAUTION:__ __This currently seems to work only for WINE itself and the tiny applications that come with it (like `notepad`), but not for complex real-world applications such as `QQ.exe`. More research is required.__ It is only __halfway__ working when moved over to another system. Depending on the dlls used by a payload application, we may need to pack more 32-bit libraries. Contributions welcome!
 
-
 ## 3. Make it possible to use a read-only `$WINEPREFIX`
 
 In order to be able to use a read-only `$WINEPREFIX` stored inside the AppImage and not owned by the currently running user, we need to use an _overlay/union filesystem_ (similar to what is used on Linux Live ISOs) to make `$WINEPREFIX` appear writeable and owned by `$USER` by redirecting writes to a different (temporary) location.
@@ -333,3 +336,7 @@ killall $HERE/usr/bin/unionfs-fuse && rm -r "$MNT_WINEPREFIX" # TODO: Move to at
 EOF
 chmod +x AppRun
 ```
+
+## 4. Minimize the AppImage
+
+Once everything runs well and has been tested thoroughly, we can remove files that are not necessary for the execution of the payload Windows executable in order to save some space. _Section to be written_
