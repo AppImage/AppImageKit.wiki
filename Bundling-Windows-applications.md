@@ -294,4 +294,4 @@ ARCH=x86_64 ./appimagetool-x86_64.AppImage WINE.AppDir/
 
 Seems to run cleanly! We now have an AppImage that can run 32-bit WINE on 64-bit Linux machines without requiring any 32-bit libraries to be installed on the target machine.
 
-__However, this seems to work only for WINE itself and the tiny applications that come with it (like `notepad`), but not for complex real-world applications such as `QQ.exe`. More research is required.__ It is only __halfway__ working when moved over to another system. Depending on the dlls used by a payload application, we may need to pack more 32-bit libraries.
+:warning: __CAUTION:__ __This currently seems to work only for WINE itself and the tiny applications that come with it (like `notepad`), but not for complex real-world applications such as `QQ.exe`. More research is required.__ It is only __halfway__ working when moved over to another system. Depending on the dlls used by a payload application, we may need to pack more 32-bit libraries. Contributions welcome!
