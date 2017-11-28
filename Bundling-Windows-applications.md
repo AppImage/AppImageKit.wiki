@@ -70,4 +70,228 @@ One way to achieve this is to monitor execution using tools like `strace`, and r
 
 # Step-by-step instructions
 
-To be written
+## 2. Bundle any and all 32-bit dependencies
+
+Let's start by getting a 32-bit WINE build that is specifically made to run on many different distributions.
+
+```
+mkdir -p WINE/WINE.AppDir
+cd WINE
+wget -c https://www.playonlinux.com/wine/binaries/linux-x86/PlayOnLinux-wine-2.22-linux-x86.pol
+cd WINE.AppDir
+tar xf ../*.pol
+mv wineversion/*/ usr/
+rm -r files/ playonlinux/ wineversion/
+```
+
+Let's try to run it. We will remove the need for `LD_LIBRARY_PATH` in a later step.
+
+```
+export LD_LIBRARY_PATH=/tmp/i386-linux-gnu/:/tmp/lib/i386-linux-gnu/:$(readlink -f ./usr/lib/)
+./usr/bin/winecfg 
+# ./usr/bin/winecfg: 46: exec: ./usr/bin/wine: not found
+```
+
+We will remove the need for `LD_LIBRARY_PATH` in a later step.
+
+The error is because on our system the 32-bit libraries are missing. We need to get them!
+The only question is, which ones do we need to install?
+
+```
+sudo apt-get install libfreetype6:i386 libxext6:i386 libxext6:i386 libudev1:i386 libncurses5:i386
+```
+
+Now it should run:
+
+```
+./usr/bin/winecfg 
+```
+
+Press "Cancel". Also in the subsequent tries.
+
+We can apparently safely ignere these error messages:
+
+```
+err:module:load_builtin_dll failed to load .so lib for builtin L"winebus.sys": libudev.so.0: cannot open shared object file: No such file or directory
+err:winedevice:async_create_driver failed to create driver L"WineBus": c0000142
+```
+
+Now we change the search path to `ld-linux.so.2`:
+
+```
+FILES=$(grep -r ld-linux.so.2 'usr/' | cut -d " " -f 3)
+
+for FILE in $FILES ; do
+  echo /isodevice/Applications/patchelf --set-interpreter /tmp/ld-linux.so.2 $FILE
+  /isodevice/Applications/patchelf --set-interpreter /tmp/ld-linux.so.2 $FILE
+done
+
+cp /lib/ld-linux.so.2 /tmp/
+```
+
+Now it should still run:
+
+```
+./usr/bin/winecfg 
+```
+
+But there is a problem, it is still loading libraries from the system. We need to change that!
+
+```
+strings /tmp/ld-linux.so.2 | grep /lib
+# /usr/lib/i386-linux-gnu/
+# /lib/i386-linux-gnu/
+# (...)
+```
+
+We need to patch `ld-linux.so.2` so that it loads libraries from our location rather than from the system:
+
+```
+sed -i -e 's|/usr/lib/i386-linux-gnu/|/tmp/lib/i386-linux-gnu/|g' /tmp/ld-linux.so.2
+sed -i -e 's|/lib/i386-linux-gnu/|/tmp/i386-linux-gnu/|g' /tmp/ld-linux.so.2
+
+mkdir -p /tmp/i386-linux-gnu/
+LIBS=$(strace ./usr/bin/winecfg 2>&1 | grep -E '"/lib/i386-linux-gnu' | cut -d '"' -f 2)
+for LIB in $LIBS ; do
+  echo cp $LIB /tmp/i386-linux-gnu/
+  cp $LIB /tmp/i386-linux-gnu/
+done
+
+mkdir -p /tmp/lib/i386-linux-gnu/
+LIBS=$(strace ./usr/bin/winecfg 2>&1 | grep -E '"/usr/lib/i386-linux-gnu' | cut -d '"' -f 2)
+for LIB in $LIBS ; do
+  echo cp $LIB /tmp/lib/i386-linux-gnu/
+  cp $LIB /tmp/lib/i386-linux-gnu/
+done
+```
+
+But it still loads stuff from the system as we can see:
+
+```
+strace -f ./usr/bin/winecfg 2>&1 | grep -E '"/lib/i386-linux-gnu|"/usr/lib/i386-linux-gnu'
+```
+That is bad, we must change that.
+
+```
+# Now disable loading from the system paths stored in /etc
+sed -i -e 's|/etc/ld.so.cache|/xxx/ld.so.cache|g' /tmp/ld-linux.so.2
+```
+
+For some strange reason, I need to do manually:
+
+```
+cp /lib/i386-linux-gnu/libgcc_s.so.1 /tmp/i386-linux-gnu/
+```
+
+Why was it not copied above?
+
+But it still loads gconv from the system as we can see:
+
+```
+strace -f ./usr/bin/winecfg 2>&1 | grep -E '"/lib/i386-linux-gnu|"/usr/lib/i386-linux-gnu'
+```
+
+That is bad, we must change that.
+
+```
+sed -i -e 's|/usr/lib/i386-linux-gnu/|/tmp/lib/i386-linux-gnu/|g' /tmp/i386-linux-gnu/libc.so.6
+```
+
+Now it should run __without loading anything i386__ from the system:
+
+```
+strace -f ./usr/bin/winecfg 2>&1 | grep -E '"/lib/i386-linux-gnu|"/usr/lib/i386-linux-gnu'
+```
+
+If it is still showing up something, then stop here.
+
+Now let's move stuff away from `/tmp` and replace it by symlinks instead:
+
+```
+mkdir -p ./usr/tmp
+mv /tmp/lib /tmp/i386-linux-gnu /tmp/ld-linux.so.2 ./usr/tmp/
+( LOC=$(readlink -f ./usr/tmp/) ; cd /tmp ; ln -s $LOC/* . )
+```
+
+Now it should still run:
+
+```
+./usr/bin/winecfg 
+```
+
+Let's remove the need for `LD_LIBRARY_PATH`:
+
+```
+find usr/lib/wine/*.so* -exec /isodevice/Applications/patchelf --set-rpath '$ORIGIN:$ORIGIN/../:$ORIGIN/../../tmp/i386-linux-gnu:$ORIGIN/../../tmp/lib/i386-linux-gnu' {} \;
+find usr/lib/*.so* -exec /isodevice/Applications/patchelf --set-rpath '$ORIGIN:$ORIGIN/../tmp/i386-linux-gnu:$ORIGIN/../tmp/lib/i386-linux-gnu' {} \;
+find usr/tmp/i386-linux-gnu/*so* -exec /isodevice/Applications/patchelf --set-rpath '$ORIGIN' {} \;
+find usr/tmp/lib/i386-linux-gnu/*so* -exec /isodevice/Applications/patchelf --set-rpath '$ORIGIN:$ORIGIN/..' {} \;
+```
+
+Now it should still run:
+
+```
+unset LD_LIBRARY_PATH
+./usr/bin/winecfg 
+```
+
+After we are done, we can remove the symlinks:
+
+```
+rm /tmp/lib /tmp/i386-linux-gnu /tmp/ld-linux.so.2
+```
+
+Congratulations. We now seem to have an installation of WINE that is reasonably decoupled from the system and could run on another Linux system with does not have the 32-bit libraries installed.
+
+What is missing is an `AppRun` file that sets up the symlinks in `/tmp/`, runs WINE, and cleans up again.
+
+```
+cat > AppRun <<\\EOF
+#!/bin/bash
+
+HERE="$(dirname "$(readlink -f "${0}")")"
+
+if [ -L /tmp/ld-linux.so.2 ] ; then
+  echo "Cannot run due to existing symlinks in /tmp (FIXME)"
+  exit 1
+fi
+
+LOC=$(readlink -f "$HERE"/usr/tmp/)
+( cd /tmp ; ln -s "$LOC"/{lib,i386-linux-gnu,ld-linux.so.2} . )
+
+if [ -z "$1" ] ; then
+  "$HERE"/usr/bin/wine winecfg
+else
+  "$HERE"/usr/bin/wine "$@"
+fi
+
+sleep 10 # Workaround for: libgcc_s.so.1 must be installed for pthread_cancel to work
+rm /tmp/lib /tmp/i386-linux-gnu /tmp/ld-linux.so.2
+EOF
+chmod +x AppRun
+```
+
+Verify that it runs:
+
+```
+chmod +x AppRun winecfg
+```
+
+We can now pack our standalone WINE as an AppImage.
+
+```
+mkdir -p usr/share/icons/hicolor/256x256/apps/ ; wget -c "https://dl2.macupdate.com/images/icons256/17376.png" -O usr/share/icons/hicolor/256x256/apps/wine.png
+sed -i -e 's|^NoDisplay=true|NoDisplay=false|g' ./usr/share/applications/wine.desktop
+sed -i -e 's|^Name=.*|Name=WINE|g' ./usr/share/applications/wine.desktop
+echo "Categories=System;Emulator;" >> ./usr/share/applications/wine.desktop
+cp ./usr/share/applications/wine.desktop .
+cp ./usr/share/icons/hicolor/256x256/apps/wine.png .
+cd ..
+wget https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage
+chmod +x appimagetool-x86_64.AppImage
+ARCH=x86_64 ./appimagetool-x86_64.AppImage WINE.AppDir/
+```
+
+Seems to run cleanly! We now have an AppImage that can run 32-bit WINE on 64-bit Linux machines without requiring any 32-bit libraries to be installed on the target machine.
+
+__However, this seems to work only for WINE itself and the tiny applications that come with it (like `notepad`), but not for complex real-world applications such as `QQ.exe`. More research is required.__ It is only __halfway__ working when moved over to another system. Depending on the dlls used by a payload application, we may need to pack more 32-bit libraries.
