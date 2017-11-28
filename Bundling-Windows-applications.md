@@ -1,6 +1,6 @@
 # Ongoing research
 
-:warning: __CAUTION:__ The information on this page reflects ongoing research. Do not rely on it yet. We would appreciate your experimentation and contributions. Feel free to edit the page.
+:warning: __CAUTION:__ The information on this page reflects ongoing research. Do not rely on it yet. We would appreciate your experimentation and contributions. Feel free to edit the page or reach out to us in `#AppImage` on `irc.freenode.net`.
 
 # Objectives
 
@@ -71,6 +71,8 @@ Typically a WINE installation contains more files than a particular Windows exec
 One way to achieve this is to monitor execution using tools like `strace`, and remove all files that are not opened.
 
 # Step-by-step instructions
+
+:warning: __CAUTION:__ The information on this page reflects ongoing research. Do not rely on it yet. We would appreciate your experimentation and contributions. Feel free to edit the page or reach out to us in `#AppImage` on `irc.freenode.net`.
 
 ## 1. Create a version of WINE that runs from within an AppImage
 
@@ -342,3 +344,5 @@ chmod +x AppRun
 ## 4. Minimize the AppImage
 
 Once everything runs well and has been tested thoroughly, we can remove files that are not necessary for the execution of the payload Windows executable in order to save some space. _Section to be written_
+
+:warning: __CAUTION:__ The information on this page reflects ongoing research. Do not rely on it yet. We would appreciate your experimentation and contributions. Feel free to edit the page or reach out to us in `#AppImage` on `irc.freenode.net`.
