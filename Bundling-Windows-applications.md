@@ -295,3 +295,39 @@ ARCH=x86_64 ./appimagetool-x86_64.AppImage WINE.AppDir/
 Seems to run cleanly! We now have an AppImage that can run 32-bit WINE on 64-bit Linux machines without requiring any 32-bit libraries to be installed on the target machine.
 
 :warning: __CAUTION:__ __This currently seems to work only for WINE itself and the tiny applications that come with it (like `notepad`), but not for complex real-world applications such as `QQ.exe`. More research is required.__ It is only __halfway__ working when moved over to another system. Depending on the dlls used by a payload application, we may need to pack more 32-bit libraries. Contributions welcome!
+
+
+## 3. Make it possible to use a read-only `$WINEPREFIX`
+
+```
+wget -c http://mirrors.kernel.org/ubuntu/pool/universe/u/unionfs-fuse/unionfs-fuse_0.24-2.2ubuntu1_amd64.deb
+dpkg -x ./unionfs-fuse*.deb . ; rm ./unionfs-fuse*.deb
+```
+
+Need to run the application at least once from the read/write `$WINEPREFIX` so that WINE can configure it and will not say "update wine configuration" on each start. During that run, manually press "cancel" on all installations.
+
+Next, we need to stop WINE from updating `$WINEPREFIX` automatically from time to time:
+
+```
+echo "disable" > "$WINEPREFIX/.update-timestamp" 
+```
+
+Finally, we need to use special magic in the `AppRun` script to use an _overlay/union filesystem_ (similar to what is used on Linux Live ISOs) to make `$WINEPREFIX` appear writeable and owned by `$USER` by redirecting writes to a different (temporary) location:
+
+```
+cat > AppRun <<\EOF
+#!/bin/bash
+HERE="$(dirname "$(readlink -f "${0}")")"
+RO_WINEPREFIX="$HERE/opt/cxoffice/support/apps.com.qq.im.light/" # Use the location of the WINEPREFIX in the AppDir
+MNT_WINEPREFIX="$HOME/.QQ.unionfs" # Use the name of the app
+TMP_WINEPREFIX_OVERLAY=/tmp/QQ # Use the name of the app
+export LD_LIBRARY_PATH=./lib32/:./usr./lib32/:./lib/i386-linux-gnu/:./usr/lib/i386-linux-gnu/:$LD_LIBRARY_PATH
+mkdir -p "$MNT_WINEPREFIX" "$TMP_WINEPREFIX_OVERLAY"
+$HERE/usr/bin/unionfs-fuse -o use_ino,nonempty,uid=$UID -ocow "$TMP_WINEPREFIX_OVERLAY"=RW:"$RO_WINEPREFIX"=RO "$MNT_WINEPREFIX" || exit 1
+WINEPREFIX="$MNT_WINEPREFIX" \
+"$HERE/lib32/ld-linux.so.2" --library-path "$HERE/lib32" "$HERE"/opt/wine-stable/bin/wine \
+"$MNT_WINEPREFIX/drive_c/Program Files/Tencent/QQLite/Bin/QQ.exe" "$@"
+killall $HERE/usr/bin/unionfs-fuse && rm -r "$MNT_WINEPREFIX" # TODO: Move to atexit() function and trap it
+EOF
+chmod +x AppRun
+```
