@@ -4,7 +4,9 @@
 
 # Objectives
 
-1. Create a version of WINE that runs from within an AppImage
+User story: _"I as the user want to download an AppImage that lets me run a Windows application on Linux, without needing to install anything."_
+
+1. Create a version of [WINE](https://www.winehq.org/) that runs from within an AppImage
 2. In order to support running 32-bit Windows executables on 64-bit Linux systems, make it possible to bundle _any and all 32-bit dependencies, down to ld-linux.so.2_ inside the AppImage so that it needs no 32-bit libraries to be installed on the target system
 3. Make it possible to use a read-only `$WINEPREFIX` that is stored inside the AppImage
 4. Minimize the AppImage
