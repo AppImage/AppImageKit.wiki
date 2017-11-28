@@ -299,6 +299,8 @@ Seems to run cleanly! We now have an AppImage that can run 32-bit WINE on 64-bit
 
 ## 3. Make it possible to use a read-only `$WINEPREFIX`
 
+In order to be able to use a read-only `$WINEPREFIX` stored inside the AppImage and not owned by the currently running user, we need to use an _overlay/union filesystem_ (similar to what is used on Linux Live ISOs) to make `$WINEPREFIX` appear writeable and owned by `$USER` by redirecting writes to a different (temporary) location.
+
 ```
 wget -c http://mirrors.kernel.org/ubuntu/pool/universe/u/unionfs-fuse/unionfs-fuse_0.24-2.2ubuntu1_amd64.deb
 dpkg -x ./unionfs-fuse*.deb . ; rm ./unionfs-fuse*.deb
@@ -312,7 +314,7 @@ Next, we need to stop WINE from updating `$WINEPREFIX` automatically from time t
 echo "disable" > "$WINEPREFIX/.update-timestamp" 
 ```
 
-Finally, we need to use special magic in the `AppRun` script to use an _overlay/union filesystem_ (similar to what is used on Linux Live ISOs) to make `$WINEPREFIX` appear writeable and owned by `$USER` by redirecting writes to a different (temporary) location:
+Finally, we need to use special magic in the `AppRun` script to use `unionfs-fuse`:
 
 ```
 cat > AppRun <<\EOF
