@@ -36,9 +36,10 @@ dpkg -x ./libc6*.deb .
 HERE="$(dirname "$(readlink -f "${0}")")"
 
 WINEPREFIX="$HERE/wineprefix/" \
-"$HERE/lib32/ld-linux.so.2" --library-path "$HERE/lib32"
-"$HERE/wine-stable/bin/wine" \
-"$WINEPREFIX/drive_c/Program Files/App/App.exe" "$@"
+  "$HERE/lib32/ld-linux.so.2"  \
+  --library-path "$HERE/lib32" \
+  "$HERE/wine-stable/bin/wine" \
+  "$WINEPREFIX/drive_c/Program Files/App/App.exe"  "$@"
 ```
 
 __However, with WINE, this does not work.__ My guess is that WINE launches
