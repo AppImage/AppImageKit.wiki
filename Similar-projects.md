@@ -34,7 +34,7 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Can run without sandboxing      | :white_check_mark: Yes                                      | :x: No                                       | :x: No                                       |
-| Can be used with different sandboxes   | :white_check_mark: Yes (e.g., [Firejail](https://github.com/netblue30/firejail) [[1](https://firejail.wordpress.com/documentation-2/appimage-support/)], [Bubblewrap](https://github.com/projectatomic/bubblewrap)) | :x: No (is tightly coupled to AppArmor)       | :x: No (is tightly coupled to [Bubblewrap](https://github.com/projectatomic/bubblewrap)) |
+| Can be used with different sandboxes   | :white_check_mark: Yes (e.g. [Firejail](https://github.com/netblue30/firejail) [[1](https://firejail.wordpress.com/documentation-2/appimage-support/)], [Bubblewrap](https://github.com/projectatomic/bubblewrap)) | :x: No (is tightly coupled to AppArmor)       | :x: No (is tightly coupled to [Bubblewrap](https://github.com/projectatomic/bubblewrap)) |
 
 ### Application Installation / Execution
 
@@ -54,8 +54,8 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Central Repo / Directory                         | [AppImageHub](https://appimage.github.io/apps/) | [Snap Store](https://uappexplorer.com/snaps) | [FlatHub](https://flathub.org/apps.html) |
 | Fully decentral without central gatekeepers | :white_check_mark: Yes                                      | :x: No (one dominant app store) [[1](https://medium.com/@uriadonayherrera/nitrux-appimage-52937e286edc)]   | :white_check_mark: Yes                                      |
-| Individual App Repositories                      | :x: No (not stored in repositories) | :x: No (you can only have one repo per device, per Canonical’s design) | :white_check_mark: Yes                                      |
-| Can have multiple versions in parallel (including historical ones) | :white_check_mark: Yes (unlimited number of arbitrary versions) | :white_check_mark: Yes (one per channel)                    | :white_check_mark: Yes ()                                      |
+| Individual App Repositories                      | :x: No (not stored in repositories) | :x: No (you can only have one repo per device) | :white_check_mark: Yes                                      |
+| Can have multiple versions in parallel (including historical ones) | :white_check_mark: Yes (unlimited number of arbitrary versions) | :white_check_mark: Yes (one per channel)                    | :white_check_mark: Yes (any version available in OSTree can be installed in parallel)                                      |
 | Once the application is installed, it still can be easily copied to another machine (e.g., share with a friend locally) | :white_check_mark: Yes (one app=one file; there is no “installation” so the app is in the same form at all times) | :white_check_mark: Yes (but also need to copy snaps it depends on) | :x: No (installing an app scatters cryptic files all over the filesystem; cannot manage OSTree on a filesystem basis, no easy way to get installed app “out” of a machine) |
 
 ### Application Updates
@@ -63,7 +63,7 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Update mechanism                         | [AppImageUpdate](https://github.com/AppImage/AppImageUpdate) | From Repo                                | From Repo                                |
-| Binary delta updates (only download the parts that have changed) | :white_check_mark: Yes (using zsync with no need to generate deltas in advance) | :white_check_mark: Yes (Only if using a private server-side service that needs to generate the deltas) | :white_check_mark: Yes (using OStree to provide atomic updates)                       |
+| Binary delta updates | :white_check_mark: Yes (using zsync with no need to generate deltas in advance) | :white_check_mark: Yes (Only if using a private server-side service that needs to generate the deltas) | :white_check_mark: Yes (using OStree to provide atomic updates)                       |
 | Applications can be self-updating        | :white_check_mark: Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | :x: No (needs snapd to be installed) | :x: No (needs Flatpak to be installed) |
 
 ### Linux Distribution Support
