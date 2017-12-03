@@ -43,18 +43,18 @@ Total: 10 working days
 
 # Sprint 3: zsync2, zsyncmake2 (11.11.-29.11.2017)
 
-* Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2) (5d)
+* Implement remaining feature requests (consult GitHub issues of AppImageUpdate/zsync2) (5d) :white_check_mark:
 * Work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided (2d)
 * Implement __zsyncmake2__ (2-3d) :white_check_mark:
   * Last big feature missing for __zsync2__
   * Introducing "custom headers" (should (but don't have to) be prefixed with `X-`) which can be used to store auxiliary information, e.g. by sites like openDesktop.org, or [AppImageUpdate for more efficient updates](https://github.com/AppImage/AppImageKit/issues/525)
   * Ability to create a proper C++ API for use by third party applications (AppImageKit itself will probably make use of this)
-* Finish self update concept
+* Finish self update concept :white_check_mark:
   * Incorporate feedback from potential users
   * Document in the AppImage wiki (0.5d - 1d)
   * Add self updating to existing libappimageupdate guide (0.5d)
 * Remaining time:
-  * Improve CMake configuration (fix issues, improve inter-operability)
+  * Improve CMake configuration (fix issues, improve inter-operability) :white_check_mark:
   * Move AppImageUpdate information to [AppImage Wiki](https://github.com/AppImage/AppImageKit/wiki/) (reason: easier to find information on all things AppImage if it is not scattered around)
 
 # Sprint 4: AppImageKit (30.11.-16.12.2017) (draft; not exhaustive)
