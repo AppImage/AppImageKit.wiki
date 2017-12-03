@@ -96,9 +96,9 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Application storage on disk remains compressed at all times |:white_check_mark: yes |  :x: no | :x: no |                                            |                                       |
-| Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes    | :x: no   | :x: no |
-| LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200  MByte | :x: ~560 MByte   |  :x: ~560 MByte    |
+| Application storage on disk remains compressed at all times |:white_check_mark: yes |  tbd | tbd |                                            |                                       |
+| Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes    | tbd   | tbd |
+| LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200  MByte | tbd   |  tbd    |
 
 ### Package Format
 
