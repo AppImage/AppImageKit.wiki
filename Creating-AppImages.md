@@ -67,7 +67,7 @@ Your binary, myapp, must not contain any hardcoded paths that would prevent it f
 
 If you prefer not to change the source code of your app and/or would not like to recompile your app, you can also patch the binary, for example using the command
 
-    sed -i -e 's|/usr|././|g' MyApp.AppDir/usr/bin/myapp
+    sed -i -e 's#/usr#././#g' MyApp.AppDir/usr/bin/myapp
 
 This usually works as long as the application is not doing a `chdir()` which would break this workaround, because then `././` would not be pointing to `$APPDIR/usr` any more. You can run
 
@@ -79,13 +79,13 @@ Also see https://www.gnu.org/software/gnulib/manual/html_node/Supporting-Relocat
 
 It has been a pain for many users of GNU packages for a long time that packages are not relocatable. The relocatable-prog module aims to ease the process of making a GNU program relocatable.
 
-__Note:__ The same is true for any helper binaries and/or libraries that your app depends on. You can do so with 
+__Note:__ The same is true for any helper binaries and/or libraries that your app depends on. You check this and patch it with 
 
-     cd MyApp.AppDir/usr/ ;
-     find . -type f -exec sed -i -e 's|/usr|././|g' {} \; ;
+     cd MyApp.AppDir/usr/ 
+     find . -type f -exec sed -i -e 's#/usr#././#g' {} \; 
      cd -
 
- which replaces all occurences of `/usr` with `././`, which simply means "here".
+which replaces all occurrences of `/usr` with `././`, which simply means "here".
 
 myapp.desktop should contain (as a minimum):
 
