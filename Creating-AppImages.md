@@ -11,17 +11,38 @@ While it would theoretically be possible to do all these steps by hand, AppImage
 
 Now, on a more practical note, there are different ways to generate an AppImage of your application:
 
-**Use the Open Build Service**. This option is recommended for open source projects because it allows you to leverage the existing Open Build Service infrastructure, security and license compliance processes. See https://github.com/probonopd/AppImageKit/wiki/Using-Open-Build-Service for how to use this.
+1. Use Open Build Service (OBS)
+1. Convert existing binary packages (.deb, .rpm, ...)
+1. Use Travis CI
+1. Run `linuxdeployqt` on your Qt application
+1. Use `electron-builder` for Electron-based apps
+1. Create an AppDir manually
 
-If using the Open Build Service is not an option for you, there are other ways to generate AppImages:
+## 1. Use the Open Build Service
 
-1. **Convert existing binary packages**. This option might be the easiest if you already have up-to-date packages in place, ideally a ppa for trusty or earlier or a debian repository for oldstable. In this case, you can write a small `.yml` file and in many cases are done with the package to AppImage conversion. [This script](https://raw.githubusercontent.com/probonopd/AppImages/master/recipes/meta/Recipe) can run .yml files. [See examples](https://github.com/probonopd/AppImages/tree/master/recipes/meta) **OR**
-2. **Bundle your Travis CI builds as AppImages**. This option might be the easiest if you already have continuous builds on Travis CI in place. In this case, you can write a small scriptfile and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=%22Package+the+binaries+built+on+Travis-CI+as+an+AppImage%22&type=Code&ref=searchresults) **OR**
-3. **Run linuxdeployqt on your Qt application**. This option might be the easiest if you have a Qt-based application. In this case, you are probably already using `windeployqt` and `macdeployqt` and now can use `linuxdeployqt` in the same fashion with the `-appimage` argument and in many cases are done with the AppImage generation [See example](https://github.com/coryo/amphetype2/blob/2d41de3b0c19ab9286672ff0d6a7c11eadc13d9c/.travis/deploy.sh) **OR**
-4. **Use electron-builder**. This option might be the easiest if you have an Electron-based application. In this case, you define AppImage as a target for Linux (default in the latest version of electron-builder) and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=electron-builder+linux+target+appimage&type=Code&ref=searchresults) **OR**
-5. **Manually create an AppDir** and turn it into an AppImage. Start out with the example below, then check the examples on bundling certain applications or type of applications as AppImages from the right-hand side **"Pages"** menu.
+This option is recommended for open source projects because it allows you to leverage the existing Open Build Service infrastructure, security and license compliance processes. See https://github.com/probonopd/AppImageKit/wiki/Using-Open-Build-Service for how to use this.
 
-## Manually creating an AppDir
+## 2. Convert existing binary packages
+
+This option might be the easiest if you already have up-to-date packages in place, ideally a ppa for trusty or earlier or a debian repository for oldstable. In this case, you can write a small `.yml` file and in many cases are done with the package to AppImage conversion. [This script](https://raw.githubusercontent.com/probonopd/AppImages/master/recipes/meta/Recipe) can run .yml files. [See examples](https://github.com/probonopd/AppImages/tree/master/recipes/meta).
+
+## 3. Bundle your Travis CI builds as AppImages
+
+This option might be the easiest if you already have continuous builds on Travis CI in place. In this case, you can write a small scriptfile and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=%22Package+the+binaries+built+on+Travis-CI+as+an+AppImage%22&type=Code&ref=searchresults).
+
+## 4. Run linuxdeployqt on your Qt application
+
+This option might be the easiest if you have a Qt-based application. In this case, you are probably already using `windeployqt` and `macdeployqt` and now can use `linuxdeployqt` in the same fashion with the `-appimage` argument and in many cases are done with the AppImage generation [See example](https://github.com/coryo/amphetype2/blob/2d41de3b0c19ab9286672ff0d6a7c11eadc13d9c/.travis/deploy.sh).
+
+## 5. Use electron-builder
+
+This option might be the easiest if you have an Electron-based application. In this case, you define AppImage as a target for Linux (default in the latest version of electron-builder) and in many cases are done with the AppImage generation. [See examples](https://github.com/search?utf8=%E2%9C%93&q=electron-builder+linux+target+appimage&type=Code&ref=searchresults).
+
+## 6. Manually create an AppDir
+
+Create an AppDir manually, then turn it into an AppImage. Start out with the example below, then check the examples on bundling certain applications or type of applications as AppImages from the right-hand side **"Pages"** menu.
+
+### Creating an AppDir manually
 
 In practice, you will probably never do this by hand. So this is mainly to illustrate the concept.
 
@@ -40,11 +61,31 @@ The `AppRun` file can be a script or executable. It sets up required environment
 
 Of course you can leave out the library if your app does not need one, or if all libraries your app needs are already contained in every base operating system you are targeting.
 
-Your binary, myapp, must not contain any hardcoded paths that would prevent it from being relocateable. You can check this by running `strings MyApp.AppDir/usr/bin/myapp | grep /usr`. Should this return something, then you need to modify your app programmatically (e.g., by using relative paths, using [binreloc](https://github.com/ximion/binreloc), or using `QString QCoreApplication::applicationDirPath()`). If you prefer not to change the source code of your app and/or would not like to recompile your app, you can also patch the binary, for example using the command `sed -i -e 's|/usr|././|g' MyApp.AppDir/usr/bin/myapp`. This usually works as long as the application is not doing a `chdir()` which would break this workaround, because then `././` would not be pointing to `$APPDIR/usr` any more. You can run `strace -echdir -f ./AppRun` to see whether the application is doing a `chdir()` (99% of GUI applications don't).
+### No hard-coded paths
 
-Also see https://www.gnu.org/software/gnulib/manual/html_node/Supporting-Relocation.html It has been a pain for many users of GNU packages for a long time that packages are not relocatable. The relocatable-prog module aims to ease the process of making a GNU program relocatable.
+Your binary, myapp, must not contain any hardcoded paths that would prevent it from being relocateable. You can check this by running `strings MyApp.AppDir/usr/bin/myapp | grep /usr`. Should this return something, then you need to modify your app programmatically (e.g., by using relative paths, using [binreloc](https://github.com/ximion/binreloc), or using `QString QCoreApplication::applicationDirPath()`).
 
-__Note:__ The same is true for any helper binaries and/or libraries that your app depends on. You can do so with `cd MyApp.AppDir/usr/ ; find . -type f -exec sed -i -e 's|/usr|././|g' {} \; ; cd -` which replaces all occurences of `/usr` with `././`, which simply means "here".
+If you prefer not to change the source code of your app and/or would not like to recompile your app, you can also patch the binary, for example using the command
+
+    sed -i -e 's|/usr|././|g' MyApp.AppDir/usr/bin/myapp
+
+This usually works as long as the application is not doing a `chdir()` which would break this workaround, because then `././` would not be pointing to `$APPDIR/usr` any more. You can run
+
+    strace -echdir -f ./AppRun
+
+to see whether the application is doing a `chdir()` (99% of GUI applications don't).
+
+Also see https://www.gnu.org/software/gnulib/manual/html_node/Supporting-Relocation.html
+
+It has been a pain for many users of GNU packages for a long time that packages are not relocatable. The relocatable-prog module aims to ease the process of making a GNU program relocatable.
+
+__Note:__ The same is true for any helper binaries and/or libraries that your app depends on. You can do so with 
+
+     cd MyApp.AppDir/usr/ ;
+     find . -type f -exec sed -i -e 's|/usr|././|g' {} \; ;
+     cd -
+
+ which replaces all occurences of `/usr` with `././`, which simply means "here".
 
 myapp.desktop should contain (as a minimum):
 
@@ -61,14 +102,16 @@ Be sure to pick one of the [Registered Categories](https://standards.freedesktop
 
 Then, run `appimagetool` on the AppDir in order to turn it into an AppImage. You can get it from this repository's [Releases](https://github.com/probonopd/AppImageKit/releases) page (it comes as an AppImage itself; yes, we eat our own dogfood).
 
-## Creating portable AppImages
+-----
+
+# Creating portable AppImages
 
 For an AppImage to run on most systems, the following conditions need to be met:
- 1. The AppImage needs to include all libraries and other dependencies that are not part of all of the base systems that the AppImage is intended to run on
- 2. The binaries contained in the AppImage need to be compiled on a system not newer than the oldest base system that the AppImage is intended to run on
- 3. The AppImage should actually be tested on the base systems that it is intended to run on
+ 1. The AppImage needs to include all libraries and other dependencies that are not part of all of the base systems that the AppImage is intended to run on.
+ 2. The binaries contained in the AppImage need to be compiled on a system not newer than the oldest base system that the AppImage is intended to run on.
+ 3. The AppImage should actually be tested on the base systems that it is intended to run on.
 
-### Binaries compiled on old enough base system
+## Binaries compiled on old enough base system
 
 The ingredients used in your AppImage should not be built on a more recent base system than the oldest base system your AppImage is intended to run on. Some core libaries, such as glibc, tend to break compatibility with older base systems quite frequently, which means that binaries will run on newer, but not on older base systems than the one the binaries were compiled on.
 
@@ -87,15 +130,15 @@ Be sure to check https://github.com/probonopd/AppImages, this is how I build and
 See https://github.com/probonopd/AppImageKit/wiki/Docker-Hub-Travis-CI-Workflow for a description on how to set up a workflow involving your GitHub repository, Docker Hub, and Travis CI for a fully automated continuous build workflow.
 
 You could also consider to link some exotic libraries statically.
-Yes, even debian does that:
+Yes, even Debian does that:
 https://lintian.debian.org/tags/embedded-library.html
 
-### libstdc++.so.6
+## libstdc++.so.6
 
 Some projects require newer C++ standards to build them. To keep the glibc dependency low you can
 build a newer GCC version on an older distro and use it to compile the project. This project however will now require a newer version of the `libstdc++.so.6` library than available on that distro. Bundling `libstdc++.so.6` however will in most cases break compatibility with distros that have a newer library version installed into their system than the bundled one. So blindly bundling the library is not reliable. While this is primarily an issue with `libstdc++.so.6` in some rare cases this might also occur with `libgcc_s.so.1`. That's because both libraries are part of GCC. You would have to know the library version of the host system and decide whether to use a bundled library or not before the application is started. This is exactly what the patched AppRun binary from https://github.com/darealshinji/AppImageKit-checkrt/ does. It will search for `usr/optional/libstdc++/libstdc++.so.6` and `usr/optional/libgcc_s/libgcc_s.so.1` inside the AppImage or AppDir. If found it will compare their internal versions with the ones found on the system and prepend their paths to `LD_LIBRARY_PATH` if necessary.
 
-### Testing
+## Testing
 
 To ensure that the AppImage runs on the intended base systems, it should be thoroughly tested on each of them. The following testing procedure is both efficient and effective: Get the previous version of Ubuntu, Fedora, and openSUSE Live CDs and test your AppImage there. Using the three largest distributions increases the chances that your AppImage will run on other distributions as well. Using the previous (current minus one) version ensures that your end users who might not have upgraded to the latest version yet can still run your AppImage. Using Live CDs has the advantage that unlike installed systems, you always have a system that is in a factory-fresh condition that can be easily reproduced. Most developers just test their software on their main working systems, which tend to be heavily customized through the installation of additional packages. By testing on Live CDs, you can be sure that end users will get the best experience possible.
 
