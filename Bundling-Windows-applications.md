@@ -349,3 +349,7 @@ chmod +x AppRun
 Once everything runs well and has been tested thoroughly, we can remove files that are not necessary for the execution of the payload Windows executable in order to save some space. _Section to be written_
 
 :warning: __CAUTION:__ The information on this page reflects ongoing research. Do not rely on it yet. We would appreciate your experimentation and contributions. Feel free to edit the page or reach out to us in `#AppImage` on `irc.freenode.net`.
+
+# References
+
+* https://forum.winehq.org/viewtopic.php?f=8&t=29841
