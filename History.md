@@ -1,5 +1,9 @@
 This page contains a brief overview over the historyof the AppImage project, as well as previous bundling projects.
 
+## GitHub stars
+
+[![](https://starcharts.herokuapp.com/AppImage/AppImageKit.svg)](https://starcharts.herokuapp.com/AppImage/AppImageKit)
+
 ## Timeline
 
 **January 2004** - [Initial release of klik]() - Simon Peter launches _klik_, a predecessor of AppImage
