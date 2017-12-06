@@ -24,9 +24,7 @@ This option is recommended for open source projects because it allows you to lev
 
 ## 2. Convert existing binary packages
 
-This option might be the easiest if you already have up-to-date packages in place, ideally a ppa for trusty or earlier or a debian repository for oldstable. In this case, you can write a small `.yml` file and in many cases are done with the package to AppImage conversion. [This script](https://raw.githubusercontent.com/probonopd/AppImages/master/recipes/meta/Recipe) can run .yml files. [See examples](https://github.com/probonopd/AppImages/tree/master/recipes/meta).
-
-<sup>(NOTE to self: above links are dead -- someone "in the know" should fix these")</sup>
+This option might be the easiest if you already have up-to-date packages in place, ideally a ppa for trusty or earlier or a debian repository for oldstable. In this case, you can write a small `.yml` recipe and in many cases are done with the package to AppImage conversion. [The pkg2appimage script](https://raw.githubusercontent.com/probonopd/AppImages/master/pkg2appimage) can run .yml recipes. [See examples](https://github.com/probonopd/AppImages/tree/master/recipes).
 
 ## 3. Bundle your Travis CI builds as AppImages
 
