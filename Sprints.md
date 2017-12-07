@@ -58,6 +58,11 @@ Total: 10 working days
   * Move AppImageUpdate information to [AppImage Wiki](https://github.com/AppImage/AppImageKit/wiki/) (reason: easier to find information on all things AppImage if it is not scattered around)
 
 # Sprint 4: AppImageKit (30.11.-16.12.2017) (draft; not exhaustive)
+* Rework build system
+  * Finally make full switch to CMake
+  * Fix dependency issues
+  * Integrate libappimage into the rest of the build system
+  * Restructure repository layout
 * Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
 * Work with Alexis on writing and improving a libappimage for use within AppImageKit and third party projects
   * Expose common functionality like desktop integration
