@@ -60,7 +60,7 @@ Total: 10 working days
 # Sprint 4: AppImageKit (30.11.-16.12.2017) (draft; not exhaustive)
 * Rework build system
   * Finally make full switch to CMake
-  * Fix dependency issues
+  * Fix dependency issues :white_check_mark:
   * Integrate libappimage into the rest of the build system
   * Restructure repository layout
 * Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
@@ -68,7 +68,7 @@ Total: 10 working days
   * Expose common functionality like desktop integration
   * Improve code quality, improve portability (e.g., by removing the dependency on glib)
   * Potential users: Linux distributions, potentially also other users like OCS-Desktop or OCS websites
-* (azubieta) `appimaged` overhaul 
+* (azubieta) `appimaged` overhaul :white_check_mark:
   * Fix memory leaks
   * Make more efficient
   * Determine whether rewrite is needed
