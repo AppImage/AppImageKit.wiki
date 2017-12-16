@@ -4,4 +4,4 @@ On Travis CI, you can use
 https://github.com/chigraph/precompiled-kf5-linux
 
 Example how to use:
-https://github.com/probonopd/imagewriter/blob/master/.travis.yml
+https://github.com/probonopd/imagewriter-1/blob/master/.travis.yml
