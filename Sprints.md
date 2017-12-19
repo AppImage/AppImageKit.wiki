@@ -58,12 +58,12 @@ Total: 10 working days
   * Move AppImageUpdate information to [AppImage Wiki](https://github.com/AppImage/AppImageKit/wiki/) (reason: easier to find information on all things AppImage if it is not scattered around)
 
 # Sprint 4: AppImageKit (30.11.-16.12.2017) (draft; not exhaustive)
-* Rework build system
+* Rework build system :white_check_mark:
   * Finally make full switch to CMake
   * Fix dependency issues :white_check_mark:
   * Integrate libappimage into the rest of the build system
   * Restructure repository layout
-* Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided
+* Continue to work with Akira on integrating AppImage update feature into OCS-Desktop app similar to the screenshots provided :white_check_mark:
 * Work with Alexis on writing and improving a libappimage for use within AppImageKit and third party projects
   * Expose common functionality like desktop integration
   * Improve code quality, improve portability (e.g., by removing the dependency on glib)
@@ -72,9 +72,23 @@ Total: 10 working days
   * Fix memory leaks
   * Make more efficient
   * Determine whether rewrite is needed
-* XDG thumbnailer spec conforming AppImage type-2 thumbnailer (note: should have no dependencies in addition to those in `AppImage.c` if possible so that we can re-use the code there)
+* XDG thumbnailer spec conforming AppImage type-2 thumbnailer (note: should have no dependencies in addition to those in `AppImage.c` if possible so that we can re-use the code there) :white_check_mark: (remark: XDG thumbnailing doesn't work on KDE based desktops, due to lack of support for the standard, working on a custom thumbnailer)
 
 ![icons](https://user-images.githubusercontent.com/2480569/33220924-fef74b7e-d143-11e7-9cff-57fefe713bdc.png)
+
+
+# 18.12.17 - 05.01.18 -- no sprint planned
+
+* Try to merge current pull requests in AppImageKit
+* Review existing code
+* Housekeeping
+  * Prioritize existing issues
+  * Close outdated and/or resolved issues
+* Meditate about existing feature requests, and make plans about implementation
+* Finish OCS-Store AppImage updating implementation
+  * Think about desktop integration
+  * Make use of code contributed by @azubieta regarding libappimage and desktop integration
+
 
 # Concepts
 
