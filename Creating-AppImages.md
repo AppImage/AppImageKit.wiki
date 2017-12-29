@@ -32,7 +32,7 @@ This option might be the easiest if you already have continuous builds on Travis
 
 ## 4. Run linuxdeployqt on your Qt application
 
-This option might be the easiest if you have a Qt-based application. In this case, you are probably already using `windeployqt` and `macdeployqt` and now can use `linuxdeployqt` in the same fashion with the `-appimage` argument and in many cases are done with the AppImage generation [See example](https://github.com/coryo/amphetype2/blob/2d41de3b0c19ab9286672ff0d6a7c11eadc13d9c/.travis/deploy.sh).
+This option might be the easiest if you build your application from source code using using `cmake`, `qmake`, or `make`, and/or if you have a Qt-based application. In the latter case, you are probably already using `windeployqt` and `macdeployqt` and now can use `linuxdeployqt` in the same fashion with the `-appimage` argument and in many cases are done with the AppImage generation [See example](https://github.com/coryo/amphetype2/blob/2d41de3b0c19ab9286672ff0d6a7c11eadc13d9c/.travis/deploy.sh).
 
 ## 5. Use electron-builder
 
