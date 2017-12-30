@@ -6,6 +6,8 @@ I couldn't find a standalone version of the OpenJRE to download, but I used the 
 
 The command `cp -rL /usr/lib/jvm/java-1.8.0-openjdk-amd64/jre linux-jre` did the trick for me. `-r` is for recursive. `-L` replaces sym links with the link targets. 
 
+It would almost certainly be better to unpack the java runtime .deb file rather than using the method I outlined above, but I spent a little time trying to get that to work and couldn't. I think you may need to merge the contents of more than one deb together to get the full jre. If you get that working, please let me know or edit it in. 
+
 If you are going to release a 64 bit and 32 bit version, you need to do this on a 32 bit linux distribution as well. 
 
 Anyway, save that JRE for later.
