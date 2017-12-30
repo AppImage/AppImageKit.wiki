@@ -1,3 +1,5 @@
+Willkommen • Welcome • 歡迎 • Bienvenue • Benvenuto • Bienvenido • ようこそ • Mabuhay • Välkommen • أهلا وسهلا • добро пожаловать • Merhaba
+
 Welcome to the AppImageKit wiki. Check the right-hand side **"Pages"** menu to see the wiki pages.
 
 ## For users
