@@ -25,6 +25,7 @@ cp $(ldconfig -p | grep libgtk-x11-2.0.so.0 | cut -d ">" -f 2 | xargs) ./usr/lib
 cp $(ldconfig -p | grep libgdk-x11-2.0.so.0 | cut -d ">" -f 2 | xargs) ./usr/lib/
 
 sed -i -e 's|/usr/bin/google-chrome-stable %U|AppRun|g' google-chrome.desktop
+sed -i -e 's|3.26|3.00|g' chrome.AppDir/opt/google/chrome/chrome
 
 cat > ./AppRun <<\EOF
 #!/bin/sh
