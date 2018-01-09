@@ -1,5 +1,7 @@
 To make "Desktop Linux" a viable platform (as in: Windows, macOS) to develop against, we need to insist on [backward compatibility](https://abi-laboratory.pro/index.php?view=binary-compatibility) and either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences.
 
+TL:DR; A guaranteed minimal set of infrastructure with guaranteed backward compatibility is required for "Desktop Linux" to become viable as a platform.
+
 Your thoughts are highly welcome. Please join the discussion [here](https://github.com/AppImage/AppImageKit/issues/445). However, __please do not make substantial edits to this page before reaching consensus in the discussion on https://github.com/AppImage/AppImageKit/issues/445.__
 
 ![](https://c1.staticflickr.com/9/8704/16793281720_49418bc05d.jpg)
