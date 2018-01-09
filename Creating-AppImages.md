@@ -104,7 +104,7 @@ Then, run `appimagetool` on the AppDir in order to turn it into an AppImage. You
 
 -----
 
-# Creating portable AppImages
+# Creating AppImages that are compatible with many systems
 
 For an AppImage to run on most systems, the following conditions need to be met:
  1. The AppImage needs to include all libraries and other dependencies that are not part of all of the base systems that the AppImage is intended to run on.
