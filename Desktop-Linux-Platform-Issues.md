@@ -143,6 +143,15 @@ According to https://twitter.com/Det_Conan_Kudo/status/896508995044880384 OpenSS
 
 Especially worrisome: upstream seems to be fully aware that going from 1.0 to 1.1 they broke applications compiled for 1.0, yet they don't seem to care: https://wiki.openssl.org/index.php/OpenSSL_1.1.0_Changes#No_longer_works. Newer versions of openSSL (or any library for that matter) _should never break applications compiled against older versions_ - at least within the same major version of the library.
 
+Looking at the [Qt source code](https://github.com/qt/qtbase/blob/50deb8cf70f61e21fb0c35182341477af11adbc1/src/network/ssl/qsslsocket_openssl_symbols.cpp#L745-L765) confirms that there are issues:
+
+>  // (...) OpenSSL is a well-known case of binary-compatibility breakage. To
+// avoid such problems, many system integrators and Linux distributions change
+// the soname of the binary, letting the full version number be the soname. So
+// we'll find libssl.so.0.9.7, libssl.so.0.9.8, etc. in the system. For that
+// reason, we will search a few common paths (see findAllLibSsl() above) in hopes
+// we find one that works.
+
 ### libgnutls
 
 An application compiled against `libgnutls26` should continue to work on systems that are using subsequent versions, such as `libgnutls28` and `libgnutls30`. Possibly the versioning scheme of libgnutls would have to be changed for this, with new major versions (with ABI-breaking changes) coming out as rarely as possible (every 5-7 years or less frequently), and distributions should carry not only the recent version but also the version before to give sufficient time to developers to update.
