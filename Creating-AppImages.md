@@ -170,4 +170,12 @@ __No__, you need one AppImage for each architecture. [FatELF](https://icculus.or
 
 ## Distributing AppImages
 
+We recommend that you put the AppImage for Linux on your project's download page alongside the dmg for macOS and the exe for Windows, like so:
+
+![](https://user-images.githubusercontent.com/2480569/35162112-287bff54-fd3a-11e7-8893-139638af600c.png)
+
+For open source projects, we recommend that you publish your AppImage in addition on [GitHub Releases](https://help.github.com/articles/creating-releases/).
+
+You also may want to add it to [AppImageHub](https://appimage.github.io/apps/), the crowd-sourced directory of available AppImages.
+
 Even under open source licenses, distributing and/or using code in source or binary form may create certain legal obligations, such as the distribution of the corresponding source code and build instructions for GPL licensed binaries, and displaying copyright statements and disclaimers. As the author of an application which you are distributing as an AppImage, you are responsible to obey all licenses for any third-party dependencies that you include in your AppImage, and ensure that their licenses and source code are made available, where required, together with the release binaries. AppImageKit itself is released under the permissive MIT license.
