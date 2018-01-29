@@ -77,7 +77,7 @@ Total: 10 working days
 ![icons](https://user-images.githubusercontent.com/2480569/33220924-fef74b7e-d143-11e7-9cff-57fefe713bdc.png)
 
 
-# 18.12.17 - 05.01.18 -- no sprint planned
+# 18.12.17 - 26.01.2018 -- no sprint planned
 
 * Try to merge current pull requests in AppImageKit
 * Review existing code
