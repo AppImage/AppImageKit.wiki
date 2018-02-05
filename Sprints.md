@@ -89,6 +89,14 @@ Total: 10 working days
   * Think about desktop integration
   * Make use of code contributed by @azubieta regarding libappimage and desktop integration
 
+# Sprint 5: AppImage support in third party tools (05.02. - 16.02.)
+ * Test AppImage update feature integrated by Akira into OCS-Desktop app and give feedback
+ * Write plugin for GNOME Software to display AppImage data from OCS (and/or  https://appimage.github.io/feed.json) - see https://github.com/AppImage/AppImageKit/issues/244 and https://github.com/AppImage/AppImageKit/issues/58#issuecomment-275901950
+ * "Plasma Discover will have Flatpak and Snap in 5.12" - bring in AppImage using data from OCS (and/or  https://appimage.github.io/feed.json)
+ * Implement reproducible builds -- https://github.com/AppImage/AppImageKit/issues/625
+ * Evaluate AppImageUpdate UI implementation in Qt/Gtk+
+   * should be designed to be reusable, so that other applications can just link to libappimageupdate and the related UI class and display a standard UI which automatically updates the according AppImage
+
 
 # Concepts
 
