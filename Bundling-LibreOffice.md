@@ -1,3 +1,5 @@
+# Note that LibreOffice now provides official AppImage downloads at https://www.libreoffice.org/download/appimage/
+
 This is the script I use to bundle LibreOffice (and OpenOffice):
 https://github.com/AppImage/AppImages/blob/master/recipes/libreoffice/Recipe
 
