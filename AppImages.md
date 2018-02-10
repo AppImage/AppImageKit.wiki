@@ -124,6 +124,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **LDView** render LDraw files, e.g., to STL for 3D printing [Continuous builds](http://download.opensuse.org/repositories/home:/pbartfai/AppImage/) (thanks pbartfai)
  * **LeoCAD** [Continuous builds](https://travis-ci.org/leozide/leocad/) (thanks leozide)
  * **Lepton** [Releases](https://github.com/hackjutsu/Lepton/releases) (thanks hackjutsu)
+ * **LibreOffice** [Releases](https://www.libreoffice.org/download/appimage/) (thanks antoniofaccioli)
  * **LibrePCB** [Nightlies](https://bintray.com/librepcb) (thanks ubruhin)
  * **Liri Calculator** [Continuous builds](https://travis-ci.org/lirios/calculator) (thanks pierremtb)
  * **Lisk Nano** Blockchain Application Platform [Releases](https://github.com/LiskHQ/lisk-nano/releases) (thanks slaweet)
