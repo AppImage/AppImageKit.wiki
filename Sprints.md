@@ -91,7 +91,7 @@ Total: 10 working days
 
 # Sprint 5: AppImage support in third party tools (05.02. - 16.02.)
  * Test AppImage update feature integrated by Akira into OCS-Desktop app and give feedback
- * Write plugin for GNOME Software to display AppImage data from OCS (and/or  https://appimage.github.io/feed.json) - see https://github.com/AppImage/AppImageKit/issues/244 and https://github.com/AppImage/AppImageKit/issues/58#issuecomment-275901950
+ * Consider writing plugin for GNOME Software to display AppImage data from OCS (and/or  https://appimage.github.io/feed.json) - see https://github.com/AppImage/AppImageKit/issues/244 and https://github.com/AppImage/AppImageKit/issues/58#issuecomment-275901950
  * "Plasma Discover will have Flatpak and Snap in 5.12" - bring in AppImage using data from OCS (and/or  https://appimage.github.io/feed.json)
  * Implement reproducible builds -- https://github.com/AppImage/AppImageKit/issues/625
  * Evaluate AppImageUpdate UI implementation in Qt/Gtk+
