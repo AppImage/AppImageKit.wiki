@@ -96,9 +96,9 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Application storage on disk remains compressed at all times |:white_check_mark: yes |  tbd | tbd |                                            |                                       |
-| Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes    | tbd   | tbd |
-| LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200  MByte | tbd   |  tbd    |
+| Application storage on disk remains compressed at all times |:white_check_mark: yes | :white_check_mark: yes | tbd |                                            |                                       |
+| Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes | :white_check_mark: yes | tbd |
+| LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200 MByte | :white_check_mark: ~200 MByte (to be checked) | ~570 MByte (to be checked) |
 
 ### Package Format
 
@@ -112,8 +112,8 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Number of available GUI applications (non-web) | 141 on [AppImageHub](https://appimage.github.io/apps/) as of 05.11.2017, more on [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages) | tbc                                      | tbc                                      |
-| Brand-name commercial application vendors using the format | [IBM](https://www.ibm.com/us-en/marketplace/ibm-db2-direct-and-developer-editions), [KDAB](https://github.com/KDAB/hotspot/releases), [Microsoft](https://github.com/PowerShell/PowerShell/releases), [Prusa](https://prusacontrol.org/), [Ultimaker](https://ultimaker.com/en/products/ultimaker-cura),  , ... | tbc                                      | [Xamarin](https://download.mono-project.com/repo/monodevelop.flatpakref) |
+| Number of available GUI applications (non-web) | Number listed on [AppImageHub](https://appimage.github.io/apps/):<br> 141 as of 05.11.2017,<br> 242 as of 22.02.2018;<br> more on [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages) | tbc                                      | tbc                                      |
+| Brand-name commercial application vendors using the format | [IBM](https://www.ibm.com/us-en/marketplace/ibm-db2-direct-and-developer-editions), [KDAB](https://github.com/KDAB/hotspot/releases), [Microsoft](https://github.com/PowerShell/PowerShell/releases), [Prusa](https://prusacontrol.org/), [Ultimaker](https://ultimaker.com/en/products/ultimaker-cura), ... | tbc                                      | [Xamarin](https://download.mono-project.com/repo/monodevelop.flatpakref) |
 | Built into third-party application development tools | electron-builder                         | tbc                                      | GNOME Builder                            |
 | Developed since                          | 2004 (then called [klik](https://www.linux.com/news/one-click-installation-klik)) | 2010 (predecessor called Click Packages) | 2013 (predecessors called [Glick](https://people.gnome.org/~alexl/glick/) [Glick2](https://people.gnome.org/~alexl/glick2/), and [xdg-app](https://github.com/alexlarsson/xdg-app)) |
 
