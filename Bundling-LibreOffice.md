@@ -3,6 +3,8 @@
 This is the script I use to bundle LibreOffice (and OpenOffice):
 https://github.com/AppImage/AppImages/blob/master/recipes/libreoffice/Recipe
 
+Please note that this page is outdated, as LibreOffice provides official AppImages now at https://www.libreoffice.org/download/appimage/.
+
 ## Daily builds
 
 To bundle daily LibreOffice builds with all languages (this also sets a private settings directory for each build):
