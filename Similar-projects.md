@@ -186,9 +186,7 @@ Also, [Firejail](https://github.com/netblue30/firejail) has native AppImage supp
 
 As of March 2016, xdg-app does not run on live systems which use tmpfs (like Ubuntu and Fedora Live ISOs). Bummer.
 
-As of November 2017, Flatpak is not installed by default on Ubuntu.
-
-![](https://user-images.githubusercontent.com/2480569/32698333-25d85a20-c7a4-11e7-9de7-6926c27fd6cb.png)
+As of February 2018, Flatpak is not installed by default on Ubuntu. But can be install with `sudo apt install flatpak`
 
 This is the user experience on a freshly booted `ubuntu-17.10-desktop-amd64.iso`.
 
