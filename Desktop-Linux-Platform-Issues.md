@@ -346,6 +346,10 @@ GStreamer is a library for constructing graphs of media-handling components. Ide
 
 Distributions should ensure that GStreamer is working out of the box and is installed in the same, upstream-determined, location on every distribution.
 
+## Xorg and Wayland
+
+Some distributions are beginning to ship Wayland as the default display server in place of the older Xorg. Distributions should ensure that X11 applications run without manual intervention, e.g., by installing and configuring XWayland by default. Workaround: Install and configure XWayland manually, see https://github.com/AppImage/AppImageKit/wiki/Wayland
+
 ## Individual distributions' platform promises
 
 Some distributions make their own platform promises. Whether this can be part of the solution or adds to the complexity remains to be determined. Of course, this is insufficient. We need platform promises for "Desktop Linux".
