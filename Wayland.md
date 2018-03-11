@@ -12,3 +12,4 @@ If you are getting `Could not connect to display :0` then you need to install XW
 References:
 * https://fedoraproject.org/wiki/How_to_debug_Wayland_problems
 * https://docs.fedoraproject.org/f27/system-administrators-guide/Wayland.html
+* https://github.com/AppImage/AppImageKit/issues/664
