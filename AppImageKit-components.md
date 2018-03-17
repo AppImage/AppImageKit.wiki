@@ -16,7 +16,7 @@ A script that AppImage creators may use if they want to give the end user the op
 
 ### LibcWrapGenerator
 
-Helps to compile C code so that it can run on systems that use an older version of `glibc` than what is present on the build system. If you can, build your software on old build systems (such as CentOS current major version minus 1 or debian oldstable).
+Helps to compile C code so that it can run on systems that use an older version of `glibc` than what is present on the build system. If you can, build your software on old build systems (such as CentOS current major version minus 1 or debian oldstable). Also see https://github.com/wheybags/glibc_version_header for a similar solution.
 
 ### runtime.c
 
