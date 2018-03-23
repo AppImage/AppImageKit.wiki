@@ -9,6 +9,8 @@ For example, on __Ubuntu__:
 ```
 sudo apt-get install fuse
 sudo modprobe fuse
+sudo groupadd fuse
+
 user="$(whoami)"
 sudo usermod -a -G fuse $user
 ```
