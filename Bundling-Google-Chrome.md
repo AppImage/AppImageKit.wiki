@@ -39,7 +39,7 @@ chmod a+x ./AppRun
 
 cd ..
 
-VERSION=$(strings chrome.AppDir/opt/google/chrome/chrome | grep Chrome_Linux -C 1 | grep ^[0-9\.]+* | head -n 1)
+VERSION=$(./chrome.AppDir/opt/google/chrome/chrome --version | grep -Eo "[0-9.]+" | head -n 1)
 wget -c "https://github.com/AppImage/AppImageKit/releases/download/continuous/appimagetool-x86_64.AppImage"
 chmod a+x appimagetool-x86_64.AppImage 
 VERSION=$VERSION ./appimagetool-x86_64.AppImage chrome.AppDir/
