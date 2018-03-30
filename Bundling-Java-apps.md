@@ -48,6 +48,8 @@ YourApplication.AppDir/runtime/...
 
 This is the very minimal AppDir containing all necessary files. Though, you might also want to include a `usr/share/applications` and `usr/share/icons` directory with its respective contents to improve desktop integration. See [AppDir](/AppImage/AppImageKit/wiki/AppDir) for details.
 
+[This is an example](https://github.com/cryptomator/cryptomator-linux/blob/c3b43aeb58f111a04f0c670621f74fdef667498a/build.sh#L20-L30) of step 3.
+
 ### Step 4:
 Now, that your AppDir is ready, you can create the actual AppImage. Download [appimagetool](/Appimage/AppImageKit/releases) and invoke:
 
