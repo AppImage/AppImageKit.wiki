@@ -30,7 +30,9 @@ In [this example](https://github.com/cryptomator/cryptomator-linux/blob/c3b43aeb
 :warning: Make sure to invoke jlink with the `--strip-native-commands` argument, since you don't want to distribute a JVM that can be started from third party processes. This increases security, reduces the size of your image and fits the strategy of AppImages to isolate applications from each other.
 
 ### Step 3:
-Now just copy the full java application image to `YourApplication.AppDir` and create a symlink from `AppRun` to `YourApp` (make sure to use relative paths!). You also need a [desktop file](/AppImage/AppImageKit/wiki/AppDir#desktop-files) as well as an application icon at the root of your [AppDir](/AppImage/AppImageKit/wiki/AppDir). The resulting AppDir should look like this:
+Now just copy the full java application image to `YourApplication.AppDir` and create a symlink from `AppRun` to `YourApp` (make sure to use relative paths!).
+
+You also need a [desktop file](/AppImage/AppImageKit/wiki/AppDir#desktop-files) as well as an application icon at the root of your [AppDir](/AppImage/AppImageKit/wiki/AppDir). The resulting AppDir should look like this:
 
 ```bash
 YourApplication.AppDir/AppRun               # relative symlink to YourApp
@@ -49,6 +51,8 @@ YourApplication.AppDir/runtime/...
 This is the very minimal AppDir containing all necessary files. Though, you might also want to include a `usr/share/applications` and `usr/share/icons` directory with its respective contents to improve desktop integration. See [AppDir](/AppImage/AppImageKit/wiki/AppDir) for details.
 
 [This is an example](https://github.com/cryptomator/cryptomator-linux/blob/c3b43aeb58f111a04f0c670621f74fdef667498a/build.sh#L20-L30) of step 3.
+
+_Side note_: The binary created by javapackager will not run, if it resides inside a path that contains `bin`, presumably due to some security checks. So other than normal AppImages you must not store it in `usr/bin/`.
 
 ### Step 4:
 Now, that your AppDir is ready, you can create the actual AppImage. Download [appimagetool](/Appimage/AppImageKit/releases) and invoke:
