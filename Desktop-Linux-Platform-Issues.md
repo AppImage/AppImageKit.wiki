@@ -288,6 +288,13 @@ References:
 * https://github.com/probonopd/linuxdeployqt/issues/35#issuecomment-256213517
 * https://github.com/probonopd/AppImages/pull/114
 
+Also, some distributions (e.g., Debian/Ubuntu-type distributions) put these libraries into non-standard locations such as `/usr/lib/x86_64-linux-gnu/nss/` (notice the extra last component of the path) which applications/libraries compiled on other distributions have no idea exists. This results e.g., in Qt applications built using the official Qt binary distribution from qt.io being unable to run on Debian/Ubuntu-type distributions.
+
+They should be placed into the same locations (ideally, `/usr/lib/x86_64-linux-gnu/`) in all distributions. Then applications could rely on these from the system rather than having to privately bundle their own copies or search in "arbitrary" subdirectories.
+
+Reference:
+https://github.com/probonopd/linuxdeployqt/issues/281#issuecomment-382983171
+
 ### PCRE
 
 libpcre should be handled by the distribution and they should provide a clearly defined interface for applications to develop against. Build systems should use older versions than what is available in the oldest still-supported available distributions. Applications written against earlier versions of this should be guaranteed to still run with later versions of this
