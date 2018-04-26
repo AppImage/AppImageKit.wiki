@@ -105,7 +105,7 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Contributors do not need to sign a CLA | :white_check_mark: Yes                                      | :x: No                       | tbc                                      |
+| Contributors do not need to sign a CLA | :white_check_mark: Yes                                      | :x: No                       | :white_check_mark: Yes                                      |
 | File format is standardized through an official standards body | :x: No (but interested in it once the format is stabilized) | :x: No                                       | :x: No (even it was called xdg-app for some time) |
 | Conceptually inspired by                 | [macOS .app](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/BundleTypes/BundleTypes.html#//apple_ref/doc/uid/10000123i-CH101-SW1) inside [.dmg](https://en.wikipedia.org/wiki/Apple_Disk_Image) (tracing back to NeXT); [Rox AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) | [klik](https://www.linux.com/news/one-click-installation-klik)? (former name of AppImage) | [klik](https://www.linux.com/news/one-click-installation-klik) (former name of AppImage) |
 
