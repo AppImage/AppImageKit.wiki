@@ -81,7 +81,7 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | Runs on OpenSUSE out-of-the-box          | :white_check_mark: Yes (once [FUSE bug](https://bugzilla.suse.com/show_bug.cgi?id=1041159) is solved) | tbc                                      | tbc                                      |
 | Runs on Fedora out-of-the-box            | :white_check_mark: Yes                                      | tbc                                      | :white_check_mark: Yes                                      |
 | Runs on Debian out-of-the-box            | :white_check_mark: Yes                                      | tbc                                      | tbc                                      |
-| Runs on CentOS out-of-the-box            | :white_check_mark: Yes                                      | :x: No                                       | :x: No (likely in the future)                |
+| Runs on CentOS out-of-the-box            | :white_check_mark: Yes                                      | :x: No                                       | :white_check_mark: Yes               |
 | Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | :white_check_mark: Full                                     | Partial                                  | :x: No                                       |
 
 ### Objectives and governance
