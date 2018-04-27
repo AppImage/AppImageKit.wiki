@@ -100,7 +100,7 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Application storage on disk remains compressed at all times |:white_check_mark: yes | :white_check_mark: yes | tbd |                                            |                                       |
 | Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes | :white_check_mark: yes | tbd |
-| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200 MByte | :white_check_mark: ~200 MByte (to be checked) | ~570 MByte (to be checked) |
+| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200 MByte | :white_check_mark: ~200 MByte (to be checked) | 659 MByte |
 
 
 ### Package Format
