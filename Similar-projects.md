@@ -98,9 +98,9 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Application storage on disk remains compressed at all times |:white_check_mark: yes | :white_check_mark: yes | :x: No (server side is compressed, client is not for perf) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
+| Application storage on disk remains compressed at all times |:white_check_mark: yes | :white_check_mark: yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
 | Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes | :white_check_mark: yes | tbd |
-| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200 MByte | :white_check_mark: ~200 MByte (to be checked) | 659 MByte |
+| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200 MByte | :white_check_mark: ~200 MByte (to be checked) | 659 MByte (including shared runtime) |
 
 
 ### Package Format
