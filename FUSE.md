@@ -40,6 +40,10 @@ For example, on Armbian 64-bit systems (e.g., for the Pine64) you need to instal
 sudo apt install libfuse2:armhf
 ```
 
+__Chrome OS, Chromium OS__
+
+FUSE does not seem to be operational out of the box; check https://bugs.chromium.org/p/chromium/issues/detail?id=841787 for updates
+
 ## Fallback
 
 If you don't want to install FUSE, you can either mount or extract the AppImage.
