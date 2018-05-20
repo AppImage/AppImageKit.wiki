@@ -1,4 +1,4 @@
-Note: This article is not kept up to date and may contain inaccuracies and biases.
+Note: Please feel free to contribute to this page if you discover inaccuracies.
 
 An [AppImage](http://appimage.org) is basically a self-mounting disk image that contains an application and everything the application needs to run on the target systems.
 
