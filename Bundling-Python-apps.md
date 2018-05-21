@@ -82,6 +82,7 @@ See https://github.com/benoit-pierre/plover/blob/9dc9fd5b2fb29b740eeb40f23d4a063
 
 ## References
 
-* https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial
-* https://sedimental.org/the_packaging_gradient.html
-* https://www.youtube.com/watch?v=iLVNWfPWAC8
+* https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial - tutorial on how to bundle Python and Pygame applications
+* https://notabug.org/themightyglider/Python_and_pygame_AppImage_tutorial/src/master/howto_py_appimage.sh - example on how to bundle Python and Pygame applications
+* https://sedimental.org/the_packaging_gradient.html - comparison of different was of packaging Python applications
+* https://www.youtube.com/watch?v=iLVNWfPWAC8 - video covering the same material
