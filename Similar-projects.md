@@ -17,6 +17,10 @@ In a recent episode of the German podcast [RadioTux Magazin November 2016
 
 [![](https://pbs.twimg.com/media/C7w-JpfX0AAIDug.jpg)](https://t.co/PmzP2JTKLQ)
 
+The AppImage format is popular with users due to its simplicity (download one file, run it, done) and with developers (one Linux file that runs on all distributions)
+
+[![Poll](https://user-images.githubusercontent.com/2480569/40577991-353af738-60fc-11e8-902a-ab6fa7f9057a.png)](https://twitter.com/only_office/status/998899408191279104)
+
 ## Comparison
 
 The purpose of this table is _not_ to show that AppImage is "better" than the other solutions, the point is to show that while similar in some aspects, there are still fundamental differences in objectives, scope, and features that justify the co-existence of AppImage with the other solutions.
