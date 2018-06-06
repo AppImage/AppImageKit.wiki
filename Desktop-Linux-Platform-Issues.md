@@ -1,3 +1,5 @@
+TL;DR: Stop making "Desktop Linux" a _moving target_ by agreeing on a minimal baseline that third-party applicationa can _take for granted_ to exist on each Desktop Linux system.
+
 To make "Desktop Linux" a viable platform (as in: Windows, macOS) to develop against, we need to insist on [backward compatibility](https://abi-laboratory.pro/index.php?view=binary-compatibility) and either need to find the "least common denominator" by experimentation (as we have done for over a decade now), or get the main Linux distributions (Ubuntu, Fedora, openSUSE, Debian, etc.) to agree on a certain set of infrastructure that can be expected to be "there", in a consistant way, without unnecessary differences.
 
 __TL;DR:__ A guaranteed minimal set of infrastructure (available in the default installation of all distributions) with guaranteed backward compatibility is required for "Desktop Linux" to become viable as a platform.
@@ -110,6 +112,50 @@ These files are all part of the GNU C Library which should never be bundled. Lis
 
 References:
 https://www.gnu.org/software/libc/
+
+But seemingly not all distribution can even seem to agree what is part of glibc and can be taken for granted, vs. what is not. As this example shows:
+
+`libnsl.so.1` is part of `glibc` (and hence can be assumed to be "just there") in Fedora 27 but not in Fedora 28!
+
+
+`libnsl.so.1` is part of `glibc` in Fedora 27:
+
+```
+podman run -it fedora:27 /bin/bash                                                                
+[root@0ac2ed5ccbf5 /]# dnf provides libnsl.so.1
+Fedora 27 - x86_64 - Updates                                                    992 kB/s |  24 MB     00:24    
+Fedora 27 - x86_64                                                               19 MB/s |  58 MB     00:03    
+Last metadata expiration check: 0:00:18 ago on Tue Jun  5 21:02:14 2018.
+glibc-2.26-28.fc27.i686 : The GNU libc libraries
+Repo        : updates
+Matched from:
+Provide    : libnsl.so.1
+```
+
+`libnsl.so.1` is __not__ part of `glibc` in Fedora 28 (and hence we cannot be sure that it will be installed by default on _every_ Fedora 28 system):
+
+```
+glibc-2.26-15.fc27.i686 : The GNU libc libraries
+Repo        : fedora
+Matched from:
+Provide    : libnsl.so.1
+podman run -it fedora:28 /bin/bash
+[root@9251485ee3e2 /]# dnf provides libnsl.so.1
+Fedora 28 - x86_64 - Updates                                                     11 MB/s |  14 MB     00:01    
+Fedora 28 - x86_64                                                               29 MB/s |  60 MB     00:02    
+Last metadata expiration check: 0:00:04 ago on Tue Jun  5 21:02:31 2018.
+libnsl-2.27-15.fc28.i686 : Legacy support library for NIS
+Repo        : updates
+Matched from:
+Provide    : libnsl.so.1
+
+libnsl-2.27-8.fc28.i686 : Legacy support library for NIS
+Repo        : fedora
+Matched from:
+Provide    : libnsl.so.1
+```
+
+Distributions should agree on what is part of the GNU C Library and can be taken for granted, vs. what is not. Distributions should not make parts of what could be taken for granted optional (and, as a result, missing from e.g., Fedora 28 Atomic Workstation) all of a sudden.
 
 ### libstdc++.so.6
 
