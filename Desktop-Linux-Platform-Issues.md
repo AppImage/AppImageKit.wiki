@@ -1,1 +1,1 @@
-Move to https://gitlab.com/probono/platformissues
+Moved to https://gitlab.com/probono/platformissues
