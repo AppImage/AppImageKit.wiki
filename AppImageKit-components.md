@@ -12,7 +12,14 @@ Also see https://github.com/AppImage/AppImageSpec/blob/master/draft.md.
 
 ### desktopintegration
 
-A script that AppImage creators may use if they want to give the end user the option to install a `.desktop' file so that the AppImage shows up in the desktop environment's menus, and so that documents can be opened using the AppImage by double-clicking on them (using MIME types).
+~~A script that AppImage creators may use if they want to give the end user the option to install a `.desktop' file so that the AppImage shows up in the desktop environment's menus, and so that documents can be opened using the AppImage by double-clicking on them (using MIME types).~~
+
+***Please note that desktopintegration is outdated & deprecated!***
+
+We don't recommend putting desktop integration related code into AppImages any more. Instead, we ask you to instruct your users to install alternatives such as:
+
+ - https://github.com/TheAssassin/AppImageLauncher
+ - https://github.com/AppImage/appimaged
 
 ### LibcWrapGenerator
 
