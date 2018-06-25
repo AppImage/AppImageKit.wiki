@@ -21,6 +21,8 @@ The AppImage format is popular with users due to its simplicity (download one fi
 
 [![Poll](https://user-images.githubusercontent.com/2480569/40577991-353af738-60fc-11e8-902a-ab6fa7f9057a.png)](https://twitter.com/only_office/status/998899408191279104)
 
+[![Poll2](https://user-images.githubusercontent.com/2480569/41872385-fc0aadfe-78c1-11e8-9826-9773bdd75639.png)](https://twitter.com/pfrazee/status/1010615090050199553)
+
 ## Comparison
 
 The purpose of this table is _not_ to show that AppImage is "better" than the other solutions, the point is to show that while similar in some aspects, there are still fundamental differences in objectives, scope, and features that justify the co-existence of AppImage with the other solutions.
