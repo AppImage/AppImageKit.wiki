@@ -2,6 +2,10 @@ Willkommen • Welcome • 欢迎 • Bienvenue • Benvenuto • Bienvenido •
 
 Welcome to the AppImageKit wiki. Check the right-hand side **"Pages"** menu to see the wiki pages.
 
+> ## Please beware the information in this Wiki tends to be out of date!
+>
+> When in doubt, please contact us via IRC to get the most up to date information.
+
 ## For users
 
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) What is an AppImage?
