@@ -31,48 +31,48 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Desktop GUI apps                         | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      |
-| Terminal CLI tools                       | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :white_check_mark: Yes (with App ID aliases if you edit PATH)[[1](https://github.com/flatpak/flatpak/releases/tag/0.10.2)]                                       |
-| Server processes                         | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :x: No (possible but not main goal) [[1](http://flatpak.org/faq.html#Can_Flatpak_be_used_on_servers_too_)]                                      |
-| Correct Application Theming              | :white_check_mark: Yes (if done correctly)                  | :x: No (snapd doesn't have full theming integration) [[1](https://youtu.be/gJVKypMwJYI?t=5m48s)] [[2](https://elementaryos.stackexchange.com/a/13728)]                                     | :white_check_mark: Yes (if current system theme has been Flatpak'ed) [[1](https://youtu.be/gJVKypMwJYI?t=6m20s)] [[2](http://www.omgubuntu.co.uk/2017/05/flatpak-theme-issue-fix)] [[3](https://github.com/flatpak/flatpak/issues/114)]                                         |
+| Desktop GUI apps                         | ✅ Yes                                      | ✅  Yes                                      | ✅  Yes                                      |
+| Terminal CLI tools                       | ✅  Yes                                      | ✅  Yes                                      | ✅  Yes (with App ID aliases if you edit PATH)[[1](https://github.com/flatpak/flatpak/releases/tag/0.10.2)]                                       |
+| Server processes                         | ✅  Yes                                      | ✅  Yes                                      | :x: No (possible but not main goal) [[1](http://flatpak.org/faq.html#Can_Flatpak_be_used_on_servers_too_)]                                      |
+| Correct Application Theming              | ✅  Yes (if done correctly)                  | :x: No (snapd doesn't have full theming integration) [[1](https://youtu.be/gJVKypMwJYI?t=5m48s)] [[2](https://elementaryos.stackexchange.com/a/13728)]                                     | ✅  Yes (if current system theme has been Flatpak'ed) [[1](https://youtu.be/gJVKypMwJYI?t=6m20s)] [[2](http://www.omgubuntu.co.uk/2017/05/flatpak-theme-issue-fix)] [[3](https://github.com/flatpak/flatpak/issues/114)]                                         |
 | Libraries / Dependencies                | Base system or bundled with appimage    | Base distro snap or with [parts/plugins](https://docs.snapcraft.io/build-snaps/parts)                                      | Freedesktop, GNOME, KDE main [runtimes](http://docs.flatpak.org/en/latest/available-runtimes.html) or bundled                                    
 | Corporate backing                | none    | A single company: Canonical                                      | Multiple companies: Endless, Red Hat                                    |
 ### Sandboxing / Confinement
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Can run without sandboxing      | :white_check_mark: Yes                                      | :white_check_mark: Yes (if snap was built and approved to use 'classic' confinement) [[1](https://docs.snapcraft.io/reference/confinement)] [[2](https://youtu.be/WQ9LSZ7_6QM?t=1h10m52s)]                                      | :x: No                                       |
-| Can be used with different sandboxes   | :white_check_mark: Yes (e.g. [Firejail](https://github.com/netblue30/firejail) [[1](https://firejail.wordpress.com/documentation-2/appimage-support/)], AppArmor [[2](https://github.com/netblue30/firejail/commit/1738bbf7181d6c3b6d9f82bfa5b3f6d21ad503c3)], [Bubblewrap](https://github.com/projectatomic/bubblewrap)) | :x: No (is tightly coupled to AppArmor)       | :x: No (is tightly coupled to [Bubblewrap](https://github.com/projectatomic/bubblewrap)) |
+| Can run without sandboxing      | ✅  Yes                                      | ✅  Yes (if snap was built and approved to use 'classic' confinement) [[1](https://docs.snapcraft.io/reference/confinement)] [[2](https://youtu.be/WQ9LSZ7_6QM?t=1h10m52s)]                                      | :x: No                                       |
+| Can be used with different sandboxes   | ✅  Yes (e.g. [Firejail](https://github.com/netblue30/firejail) [[1](https://firejail.wordpress.com/documentation-2/appimage-support/)], AppArmor [[2](https://github.com/netblue30/firejail/commit/1738bbf7181d6c3b6d9f82bfa5b3f6d21ad503c3)], [Bubblewrap](https://github.com/projectatomic/bubblewrap)) | :x: No (is tightly coupled to AppArmor)       | :x: No (is tightly coupled to [Bubblewrap](https://github.com/projectatomic/bubblewrap)) |
 
 ### Application Installation / Execution
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Can run without installation | :white_check_mark: Yes (after setting the executable bit) | :x: No (needs to be installed by snapd)    | :x: No (needs to be installed by Flatpak client-side tools) |
-| Can run without root access | :white_check_mark: Yes  | :x: No (yes only after installed) | :x: No (yes after Flatpak tool is installed) |
-| Run from compressed source and not unpacked | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | :x: No                                       |
-| Application authors can place downloadable file next to .exe (Windows) and .dmg (macOS) which	users can install on offline systems | :white_check_mark: Yes (.appimage - contains all that is needed to run the application on an offline system) | :x: No (.snap - requires snapd to be installed and the system must be online if additional snaps are required) | :x: No (.flatpakref files require Internet, .flatpak bundles require a runtime to be installed) |
-| Allows application authors to self-host application with no functionality loss | :white_check_mark: Yes                                      | :x: No                                       | :white_check_mark: Yes [[1](http://docs.flatpak.org/en/latest/hosting-a-repository.html)]                                      |
-| Suitable/optimized for air-gapped (offline) machines (the kind Ed Snowden uses) | :white_check_mark: Yes                                      | :x: No                                       | :x: No (although experimental P2P support exists)                                       |
-| Can store and run applications from non-standard locations such as network shares, CD-ROM, etc. | :white_check_mark: Yes                                      | tbd                                      | :white_check_mark: Yes (requires configuration) [[1](http://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-installation)]                                       |
+| Can run without installation | ✅  Yes (after setting the executable bit) | :x: No (needs to be installed by snapd)    | :x: No (needs to be installed by Flatpak client-side tools) |
+| Can run without root access | ✅  Yes  | :x: No (yes only after installed) | :x: No (yes after Flatpak tool is installed) |
+| Run from compressed source and not unpacked | ✅  Yes                                      | ✅  Yes                                      | :x: No                                       |
+| Application authors can place downloadable file next to .exe (Windows) and .dmg (macOS) which	users can install on offline systems | ✅  Yes (.appimage - contains all that is needed to run the application on an offline system) | :x: No (.snap - requires snapd to be installed and the system must be online if additional snaps are required) | :x: No (.flatpakref files require Internet, .flatpak bundles require a runtime to be installed) |
+| Allows application authors to self-host application with no functionality loss | ✅  Yes                                      | :x: No                                       | ✅  Yes [[1](http://docs.flatpak.org/en/latest/hosting-a-repository.html)]                                      |
+| Suitable/optimized for air-gapped (offline) machines (the kind Ed Snowden uses) | ✅  Yes                                      | :x: No                                       | :x: No (although experimental P2P support exists)                                       |
+| Can store and run applications from non-standard locations such as network shares, CD-ROM, etc. | ✅  Yes                                      | tbd                                      | ✅  Yes (requires configuration) [[1](http://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-installation)]                                       |
 
 ### Application Distribution
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Central Repo / Directory                         | [AppImageHub](https://appimage.github.io/apps/) | [Snap Store](https://uappexplorer.com/snaps) | [FlatHub](https://flathub.org/apps.html) |
-| Fully decentral without central gatekeepers | :white_check_mark: Yes                                      | :x: No (one dominant app store) [[1](https://medium.com/@uriadonayherrera/nitrux-appimage-52937e286edc)]   | :white_check_mark: Yes                                      |
-| Individual App Repositories                      | :x: No (not stored in repositories) | :x: No (you can only have one repo per device) | :white_check_mark: Yes                                      |
-| Can have multiple versions in parallel (including historical ones) | :white_check_mark: Yes (unlimited number of arbitrary versions) | :white_check_mark: Yes (one per channel)                    | :white_check_mark: Yes (any version available in OSTree can be installed in parallel)                                      |
-| Once the application is installed, it still can be easily copied to another machine (e.g., share with a friend locally) | :white_check_mark: Yes (one app=one file; there is no “installation” so the app is in the same form at all times) | :white_check_mark: Yes (but also need to copy snaps it depends on) | :white_check_mark: Yes (you can use `flatpak build-bundle` to create a single file bundle) |
+| Fully decentral without central gatekeepers | ✅  Yes                                      | :x: No (one dominant app store) [[1](https://medium.com/@uriadonayherrera/nitrux-appimage-52937e286edc)]   | ✅  Yes                                      |
+| Individual App Repositories                      | :x: No (not stored in repositories) | :x: No (you can only have one repo per device) | ✅  Yes                                      |
+| Can have multiple versions in parallel (including historical ones) | ✅  Yes (unlimited number of arbitrary versions) | ✅  Yes (one per channel)                    | ✅  Yes (any version available in OSTree can be installed in parallel)                                      |
+| Once the application is installed, it still can be easily copied to another machine (e.g., share with a friend locally) | ✅  Yes (one app=one file; there is no “installation” so the app is in the same form at all times) | ✅  Yes (but also need to copy snaps it depends on) | ✅  Yes (you can use `flatpak build-bundle` to create a single file bundle) |
 
 ### Application Updates
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Update mechanism                         | [AppImageUpdate](https://github.com/AppImage/AppImageUpdate) | From Repo                                | From Repo                                |
-| Binary delta updates | :white_check_mark: Yes (using zsync with no need to generate deltas in advance) | :white_check_mark: Yes (Only if using a private server-side service that needs to generate the deltas) | :white_check_mark: Yes (using OStree to provide atomic updates)                       |
-| Applications can be self-updating        | :white_check_mark: Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | :x: No (needs snapd to be installed) | :x: No (needs Flatpak to be installed) |
+| Binary delta updates | ✅  Yes (using zsync with no need to generate deltas in advance) | ✅  Yes (Only if using a private server-side service that needs to generate the deltas) | ✅  Yes (using OStree to provide atomic updates)                       |
+| Applications can be self-updating        | ✅  Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | :x: No (needs snapd to be installed) | :x: No (needs Flatpak to be installed) |
 
 ### Linux Distribution Support
 
@@ -83,37 +83,37 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | Earliest Fedora Supported                | Fedora 12                                | Fedora 24                                | Fedora 23                                |
 | Earliest Debian Supported                | Debian 6                                 | Debian 9                                 | Debian 9                                 |
 | Earliest CentOS Supported                | CentOS 6                                 |                                  | CentOS 7                                 |
-| Runs on Ubuntu out-of-the-box            | :white_check_mark: Yes                                      | :white_check_mark: Yes                                      | tbc                                      |
-| Runs on OpenSUSE out-of-the-box          | :white_check_mark: Yes (once [FUSE bug](https://bugzilla.suse.com/show_bug.cgi?id=1041159) is solved) | tbc                                      | tbc                                      |
-| Runs on Fedora out-of-the-box            | :white_check_mark: Yes                                      | tbc                                      | :white_check_mark: Yes                                      |
-| Runs on Debian out-of-the-box            | :white_check_mark: Yes                                      | tbc                                      | tbc                                      |
-| Runs on CentOS out-of-the-box            | :white_check_mark: Yes                                      | :x: No                                       | :white_check_mark: Yes               |
-| Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | :white_check_mark: Full                                     | Partial                                  | :x: No                                       |
+| Runs on Ubuntu out-of-the-box            | ✅  Yes                                      | ✅  Yes                                      | tbc                                      |
+| Runs on OpenSUSE out-of-the-box          | ✅  Yes (once [FUSE bug](https://bugzilla.suse.com/show_bug.cgi?id=1041159) is solved) | tbc                                      | tbc                                      |
+| Runs on Fedora out-of-the-box            | ✅  Yes                                      | tbc                                      | ✅  Yes                                      |
+| Runs on Debian out-of-the-box            | ✅  Yes                                      | tbc                                      | tbc                                      |
+| Runs on CentOS out-of-the-box            | ✅  Yes                                      | :x: No                                       | ✅  Yes               |
+| Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | ✅  Full                                     | Partial                                  | :x: No                                       |
 
 ### Objectives and governance
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Independent from any particular distribution maker | :white_check_mark: Yes (a community project)                | :x: No (a Canonical initiative) | :x: No (a Red Hat initiative) |
-| Not linked to any dominant company’s business case | :white_check_mark: Yes                                      | :x: No (central to Canonical’s business) | :x: No                                       |
-| Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | :white_check_mark: Yes                                      | :x: No                                       | :x: No                                       |
-| Made to empower application developers and end users | :white_check_mark: Yes                                      | :x: No (application developers needing special permissions must pay Canonical) | :white_check_mark: Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
-| Working to unify the Desktop Linux Platform rather than continuing to split the user base into different distribution ecosystems | :white_check_mark: Yes (by [pointing out the core issues](https://github.com/AppImage/AppImageKit/wiki/Desktop-Linux-Platform-Issues) that need to be solved together) | :x: No (effectively placing another distribution's base snap over the underlying distribution) | :x: No (effectively placing a Yocto distribution over whatever underlying distribution) |
+| Independent from any particular distribution maker | ✅  Yes (a community project)                | :x: No (a Canonical initiative) | :x: No (a Red Hat initiative) |
+| Not linked to any dominant company’s business case | ✅  Yes                                      | :x: No (central to Canonical’s business) | :x: No                                       |
+| Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | ✅  Yes                                      | :x: No                                       | :x: No                                       |
+| Made to empower application developers and end users | ✅  Yes                                      | :x: No (application developers needing special permissions must pay Canonical) | ✅  Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
+| Working to unify the Desktop Linux Platform rather than continuing to split the user base into different distribution ecosystems | ✅  Yes (by [pointing out the core issues](https://github.com/AppImage/AppImageKit/wiki/Desktop-Linux-Platform-Issues) that need to be solved together) | :x: No (effectively placing another distribution's base snap over the underlying distribution) | :x: No (effectively placing a Yocto distribution over whatever underlying distribution) |
 
 ### Application Size
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Application storage on disk remains compressed at all times |:white_check_mark: yes | :white_check_mark: yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
-| Applications use much less disk space than "traditionally installed" ones | :white_check_mark: yes | :white_check_mark: yes | tbd |
-| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |:white_check_mark: ~200 MByte | :white_check_mark: ~200 MByte (to be checked) | 659 MByte (including shared runtime) |
+| Application storage on disk remains compressed at all times |✅  yes | ✅  yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
+| Applications use much less disk space than "traditionally installed" ones | ✅  yes | ✅  yes | tbd |
+| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |✅  ~200 MByte | ✅  ~200 MByte (to be checked) | 659 MByte (including shared runtime) |
 
 
 ### Package Format
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Contributors do not need to sign a CLA | :white_check_mark: Yes                                      | :x: No                       | :white_check_mark: Yes                                      |
+| Contributors do not need to sign a CLA | ✅  Yes                                      | :x: No                       | ✅  Yes                                      |
 | File format is standardized through an official standards body | :x: No (but interested in it once the format is stabilized) | :x: No                                       | :x: No (although experimental OCI support exists) |
 | Conceptually inspired by                 | [macOS .app](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/BundleTypes/BundleTypes.html#//apple_ref/doc/uid/10000123i-CH101-SW1) inside [.dmg](https://en.wikipedia.org/wiki/Apple_Disk_Image) (tracing back to NeXT); [Rox AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) | [klik](https://www.linux.com/news/one-click-installation-klik)? (former name of AppImage) | [klik](https://www.linux.com/news/one-click-installation-klik) (former name of AppImage) |
 
