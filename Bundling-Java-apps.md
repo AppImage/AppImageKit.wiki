@@ -63,7 +63,7 @@ appimagetool-x86_64.AppImage YourApplication.AppDir YourApplication.AppImage
 
 ---
 
-## Option 2: Bundlung JRE manually
+## Option 2: Bundling JRE manually
 
 Here is what I did for my project. It is not a perfect solution, but it works for me. Please feel free to improve and/or generalize this information, but it should be a good starting point.
 
