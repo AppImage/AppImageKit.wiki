@@ -179,3 +179,14 @@ For open source projects, we recommend that you publish your AppImage in additio
 You also may want to add it to [AppImageHub](https://appimage.github.io/apps/), the crowd-sourced directory of available AppImages.
 
 Even under open source licenses, distributing and/or using code in source or binary form may create certain legal obligations, such as the distribution of the corresponding source code and build instructions for GPL licensed binaries, and displaying copyright statements and disclaimers. As the author of an application which you are distributing as an AppImage, you are responsible to obey all licenses for any third-party dependencies that you include in your AppImage, and ensure that their licenses and source code are made available, where required, together with the release binaries. AppImageKit itself is released under the permissive MIT license.
+
+## Troubleshooting
+
+### Applications "hang" when inside an AppImage
+
+Payload applications must not catch more `SIGCHLD` than they need. 
+
+References:
+* https://github.com/AppImage/AppImageKit/issues/812#issuecomment-404662110
+* https://github.com/neovim/neovim/pull/8737
+* https://patchwork.kernel.org/patch/9949491/
