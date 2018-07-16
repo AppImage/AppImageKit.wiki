@@ -7,4 +7,4 @@ bash -ex pkg2appimage Google_Chrome
 ```
 
 Reference:
-https://github.com/AppImage/AppImages/blob/master/recipes/Google_Chrome
+https://github.com/AppImage/AppImages/blob/master/recipes/Google_Chrome.yml
