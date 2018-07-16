@@ -1,1 +1,1 @@
-See https://github.com/probonopd/AppImages/blob/master/recipes/chromium/Recipe
+See https://github.com/AppImage/AppImages/blob/master/legacy/chromium/Recipe
