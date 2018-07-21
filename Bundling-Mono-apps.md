@@ -1,3 +1,46 @@
+# Using mkbundle.exe
+
+The official way to produce portable bundles of Mono/Ximian applications seems to be `mkbundle.exe`, a tool that comes with Mono that converts "[assemblies](https://msdn.microsoft.com/en-us/library/ms973231.aspx)" (non-native exe and dll files) to native Linux executables. The result can then be put into an AppImage, along with resources such as shared libraries (including Mono ones), icons, and such.
+
+Here is an example:
+
+```
+#!/bin/bash
+
+# Run this on the oldest still-supported distribution,
+# e.g., a Docker container with Ubuntu 14.04
+
+sudo apt-get update
+sudo apt-get install -y apt-transport-https ca-certificates git wget
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb https://download.mono-project.com/repo/ubuntu stable-trusty main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
+sudo apt-get update
+sudo apt-get -y install mono-complete nuget gcc
+git clone --recursive https://github.com/MatterHackers/MatterControl.git
+cd MatterControl/
+nuget restore MatterControl.sln
+sed -i -e 's|Directory.SetCurrentDirectory|// Directory.SetCurrentDirectory|g' Program.cs # https://github.com/MatterHackers/MatterControl/issues/3536#issuecomment-406704443
+xbuild /p:Configuration=Release MatterControl.sln
+cd ./bin/Release/
+cp -r ../../StaticData/ .
+/usr/lib/mono/4.5/mkbundle.exe MatterSlice.exe --deps -L  /usr/lib/mono/4.5/ -o MatterSlice
+cp MatterSlice.exe MatterSlice.dll # FIXME
+/usr/lib/mono/4.5/mkbundle.exe MatterControl.exe --deps -L  /usr/lib/mono/4.5/ -L /usr/lib/mono/4.5/Facades/ -L /usr/lib/mono/4.5-api/ -o MatterControl
+mkdir -p appdir/usr/bin ; mv MatterSlice MatterControl StaticData appdir/usr/bin
+mkdir -p appdir/usr/share/applications/ ; cp ../../../mattercontrol.desktop appdir/usr/share/applications/ # FIXME
+mkdir -p appdir/usr/share/icons/hicolor/256x256/apps/ ; touch appdir/usr/share/icons/hicolor/256x256/apps/mattercontrol.png # FIXME
+wget -c "https://github.com/probonopd/linuxdeployqt/releases/download/continuous/linuxdeployqt-continuous-x86_64.AppImage" 
+chmod a+x linuxdeployqt*.AppImage ; ./linuxdeployqt-*.AppImage --appimage-extract ; rm linuxdeployqt*.AppImage
+unset QTDIR; unset QT_PLUGIN_PATH ; unset LD_LIBRARY_PATH
+./squashfs-root/AppRun ./appdir/usr/share/applications/*.desktop -appimage -verbose=2 -executable=./appdir/usr/bin/MatterSlice
+#find ./appdir -executable -type f -exec ldd {} \; | grep " => /usr" | cut -d " " -f 2-3 | sort | uniq # fyi
+./*.AppImage --appimage-updateinformation # fyi
+```
+
+The key here is `/usr/lib/mono/4.5/mkbundle.exe MatterSlice.exe --deps -L  /usr/lib/mono/4.5/ -o MatterSlice` which transforms the `MatterSlice.exe` assembly into the `MatterSlice` Linux executable.
+
+# Older information
+
 Just unpacking Mono-based applications almost never works because they clutter libraries all over the place which need to be specifically installed, otherwise we get errors like
 
 ```
