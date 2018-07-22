@@ -1,1 +1,1 @@
-https://github.com/AppImage/docs.appimage.org/blob/master/source/user-guide/mac.md
+Moved to https://github.com/AppImage/docs.appimage.org/blob/master/source/user-guide/mac.md
