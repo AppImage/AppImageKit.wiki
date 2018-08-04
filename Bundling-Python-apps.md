@@ -30,6 +30,41 @@ Then, in your AppRun file, set $PYTHONPATH to point at MyNewEnvironment/lib/pyth
 
 Please let me know if there is an easier way to bundle Python apps properly.
 
+## Using pip
+
+This is an example for making an AppImage from a Python 3 PyQt application using `virtualenv` and `pip3` and the [`pkg2appimage` tool](https://github.com/AppImage/AppImages/):
+
+```
+app: mu.codewith.editor
+
+ingredients:
+  dist: trusty
+  sources: 
+    - deb http://us.archive.ubuntu.com/ubuntu/ trusty trusty-updates trusty-security main universe
+    - deb http://us.archive.ubuntu.com/ubuntu/ trusty-updates main universe
+    - deb http://us.archive.ubuntu.com/ubuntu/ trusty-security main universe
+  packages:
+    - python3.4-venv
+  script:
+    -  wget -c https://raw.githubusercontent.com/mu-editor/mu/master/conf/mu.codewith.editor.png
+    -  wget -c https://raw.githubusercontent.com/mu-editor/mu/master/conf/mu.appdata.xml
+
+script:
+  - cp ../mu.codewith.editor.png ./usr/share/icons/hicolor/256x256/
+  - cp ../mu.codewith.editor.png .
+  - mkdir -p usr/share/metainfo/ ; cp ../mu.appdata.xml usr/share/metainfo/
+  - virtualenv --python=python3 usr
+  - ./usr/bin/pip3 install mu-editor
+  - cat > usr/share/applications/mu.codewith.editor.desktop <<\EOF
+  - [Desktop Entry]
+(...)
+  - cp usr/share/applications/mu.codewith.editor.desktop .
+  - usr/bin/pip3 freeze | grep "mu-editor" | cut -d "=" -f 3 >> ../VERSION
+```
+
+Full, working example:
+https://github.com/AppImage/AppImages/blob/9249a99e653272416c8ee8f42cecdde12573ba3e/recipes/Mu.yml
+
 ## Conda
 
 [Miniconda](https://conda.io/miniconda.html) is a version of Python that can run on multiple distributions. It might be a good idea to use that, because it is supposed to be isolated from the Python in the base system (Linux distribution). https://github.com/HelloZeroNet/ZeroBundle/ appears to be using this. Let us know if you try this.
