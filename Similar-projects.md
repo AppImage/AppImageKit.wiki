@@ -36,7 +36,32 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | Server processes                         | ✅  Yes                                      | ✅  Yes                                      | :x: No (possible but not main goal) [[1](http://flatpak.org/faq.html#Can_Flatpak_be_used_on_servers_too_)]                                      |
 | Correct Application Theming              | ✅  Yes (if done correctly)                  | :x: No (snapd doesn't have full theming integration) [[1](https://youtu.be/gJVKypMwJYI?t=5m48s)] [[2](https://elementaryos.stackexchange.com/a/13728)]                                     | ✅  Yes (if current system theme has been Flatpak'ed) [[1](https://youtu.be/gJVKypMwJYI?t=6m20s)] [[2](http://www.omgubuntu.co.uk/2017/05/flatpak-theme-issue-fix)] [[3](https://github.com/flatpak/flatpak/issues/114)]                                         |
 | Libraries / Dependencies                | Base system or bundled with appimage    | Base distro snap or with [parts/plugins](https://docs.snapcraft.io/build-snaps/parts)                                      | Freedesktop, GNOME, KDE main [runtimes](http://docs.flatpak.org/en/latest/available-runtimes.html) or bundled                                    
-| Corporate backing                | Community project    | A single company: Canonical                                      | Multiple companies: Endless, Red Hat                                    |
+| Corporate backing                | Community project    | A single company: Canonical                                      | Multiple companies: Endless, Red Hat 
+
+### Usability
+
+Example: Copying an application to USB stick
+
+**AppImage**
+
+Drag-and-drop of one single file in the file manager
+
+![drag-and-drop](https://user-images.githubusercontent.com/2480569/44744383-926a9200-aaf4-11e8-887e-3efba3170581.gif)
+
+**Snap**
+
+tbc
+
+**Flatpak**
+
+```
+$ flatpak remote-modify --collection-id=org.flathub.Stable flathub
+$ flatpak update
+$ mkfs.ext4 /dev/sdXY # deletes the contents of the stick
+$ flatpak --verbose create-usb /run/media/me/Flatpak org.gimp.GIMP
+$ flatpak install --user flathub org.gimp.GIMP
+```                                      
+
 ### Sandboxing / Confinement
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
