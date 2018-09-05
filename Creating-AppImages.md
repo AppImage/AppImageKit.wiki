@@ -44,7 +44,7 @@ Create an AppDir manually, then turn it into an AppImage. Start out with the exa
 
 ### Creating an AppDir manually
 
-Moved to https://github.com/AppImage/docs.appimage.org/blob/master/source/packaging-guide/manual.md
+Moved to https://github.com/AppImage/docs.appimage.org/blob/master/source/packaging-guide/manual.rst
 
 -----
 
