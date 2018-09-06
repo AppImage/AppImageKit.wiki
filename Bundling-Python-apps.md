@@ -86,8 +86,10 @@ script:
   - usr/bin/pip3 freeze | grep "mu-editor" | cut -d "=" -f 3 >> ../VERSION
 ```
 
-Full, working example:
+Full, working example:   # in your dreams. below is complete breakware:
 https://github.com/AppImage/AppImages/blob/9249a99e653272416c8ee8f42cecdde12573ba3e/recipes/Mu.yml
+
+
 
 ## Conda
 
