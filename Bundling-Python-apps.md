@@ -1,3 +1,8 @@
+### This whole wiki page is outdated, next to nothing on here is working at all.
+
+***
+
+
 Due to the way Python imports work and due to the way Python packages are installed on Debian and Ubuntu, it is not trivial to create working AppDirs from them. 
 
 To find out what Python files a Python app (let's say "SpiderOak") accesses, you can use
