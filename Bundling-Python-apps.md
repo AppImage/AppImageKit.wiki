@@ -51,13 +51,7 @@ tar xzf * ; cd * ; python2 setup.py install
 
 Then, in your AppRun file, set $PYTHONPATH to point at MyNewEnvironment/lib/python2.6
 
-***
-
-> **Please let me know **if there is an easier way to bundle Python apps properly.
-
-well I let you know that this is a sick excuse of a wiki entry. Nothing at all works.
-How is this supposed to be of any help at all? Googling AppImage gives you nothing but garbage.
-***
+Please let me know if there is an easier way to bundle Python apps properly.
 
 ## Using pip
 
