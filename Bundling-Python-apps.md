@@ -1,4 +1,4 @@
-### This whole wiki page is outdated, next to nothing on here is working at all.
+### Python knowledge is required to bundle Python apps. This page is for developers, not for users
 
 ***
 
