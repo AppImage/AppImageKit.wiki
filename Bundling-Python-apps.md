@@ -14,17 +14,13 @@ Instead, it is advised that you use workingenv.py, a script that sets up an isol
 ```bash
 ##  https://github.com/AppImage/AppImageKit/wiki/Bundling-Python-apps
 
-##  the following script breaks completely and is another reason why no one uses AppImage 
-
 python2 -m pip   install --user workingenv.py
 
 ## python     workingenv.py MyNewEnvironment
    python2 -m workingenv    MyNewEnvironment
 
-
 cd MyNewEnvironment/
 SITEPY=$(find -name site.py | head -n 1)
-
 
 cat >> $SITEPY.new <<EOF
 global USER_BASE, USER_SITE, ENABLE_USER_SITE
@@ -32,20 +28,18 @@ USER_BASE = None
 USER_SITE = None
 EOF
 
-
 cat $SITEPY >>   $SITEPY.new
 mv  $SITEPY.new  $SITEPY
 
 source easy_install bin/activate
 cd src/
 
-# wget ...               ## What ???
+# wget ...
 
 tar xzf * ; cd * ; python2 setup.py install
 
 #  or
 ## easy_install *.egg
-## what ???
 
 ```
 
