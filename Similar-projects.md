@@ -54,11 +54,12 @@ tbc
 
 **Flatpak**
 
+This is a single click in EndlessOS' version of GNOME Software but can be done via CLI:
+
 ```
 $ flatpak remote-modify --collection-id=org.flathub.Stable flathub
 $ flatpak update
-$ mkfs.ext4 /dev/sdXY # deletes the contents of the stick
-$ flatpak --verbose create-usb /run/media/me/Flatpak org.gimp.GIMP
+$ flatpak create-usb /run/media/me/Flatpak org.gimp.GIMP
 $ flatpak install --user flathub org.gimp.GIMP
 ```                                      
 
