@@ -7,7 +7,7 @@ Many distributions have a working FUSE setup out-of-the-box. However if it is no
 For example, on __Ubuntu__:
 
 ```
-sudo apt-get install fuse
+sudo apt install fuse
 sudo modprobe fuse
 sudo groupadd fuse
 
