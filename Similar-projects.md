@@ -400,6 +400,8 @@ English translation:
 >
 > So to say, ordered according to difficulty.
 
+__NOTE:__ Logging into Ubuntu One is no longer required as of Q3/2018 (and has not been for a while); apparently this was a bug at the time of the review.
+
 ## References
 
 * https://www.reddit.com/r/linux/comments/4ohvur/nix_vs_snap_vs_flatpak_what_are_the_differences/
