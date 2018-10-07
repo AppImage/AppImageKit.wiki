@@ -4,19 +4,6 @@ An [AppImage](http://appimage.org) is basically a self-mounting disk image that 
 
 This pages compares various similar systems to AppImage. Of course, each system was built toward its own specific objectives. This page is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
 
-In a recent episode of the German podcast [RadioTux Magazin November 2016
-](https://www.radiotux.de/index.php?/archives/8021-RadioTux-Sendung-November-2016.html)  the differences were summarized around 22:00:
-
-> AppImage: Relatively simple - click, runs.
->
-> Snap: You have to install something, you have to login somehow to Ubuntu One, but then you can install something, runs.
->
-> Flatpak: I need to get Flatpak first, then I have to add the repositories there, then I have to get the GPG keys, then I have to download Runtimes, and then I can somehow get the Flats out of there, install and start the programs.
->
-> So to say, ordered according to difficulty.
-
-[![](https://pbs.twimg.com/media/C7w-JpfX0AAIDug.jpg)](https://t.co/PmzP2JTKLQ)
-
 The AppImage format is popular with users due to its simplicity (download one file, run it, done) and with developers (one Linux file that runs on all distributions)
 
 [![Poll](https://user-images.githubusercontent.com/2480569/40577991-353af738-60fc-11e8-902a-ab6fa7f9057a.png)](https://twitter.com/only_office/status/998899408191279104)
