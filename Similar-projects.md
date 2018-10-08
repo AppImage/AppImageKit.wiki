@@ -387,7 +387,7 @@ English translation:
 >
 > So to say, ordered according to difficulty.
 
-__NOTE:__ Logging into Ubuntu One is no longer required as of Q3/2018 (and has not been for a while); apparently this was a bug at the time of the review.
+__NOTE:__ Logging into Ubuntu One is no longer required as of [Q4/2017](https://bugs.launchpad.net/ubuntu/+source/gnome-software/+bug/1736232/comments/14) (and has not been for a while); apparently this was a bug at the time of the review.
 
 ## References
 
