@@ -6,6 +6,13 @@ Welcome to the AppImageKit wiki. Check the right-hand side **"Pages"** menu to s
 >
 > When in doubt, please contact us via IRC to get the most up to date information.
 
+## See also
+
+**In 2018, we launched a exnensive and full-featured documentation on https://docs.appimage.org/, built using [Sphinx](http://sphinx-doc.org). The docs are the new home for guides, concepts, specifications etc.**
+
+The documentation contains a lot of information, but is not complete. **Please feel free to send us pull requests!** Just use the `Edit on GitHub` buttons on the pages' top right, or go directly to the sources: https://github.com/AppImage/docs.appimage.org
+
+
 ## For users
 
 ### ![](https://github.com/encharm/Font-Awesome-SVG-PNG/raw/master/black/png/48/question-circle.png) What is an AppImage?
