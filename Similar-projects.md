@@ -4,7 +4,9 @@ An [AppImage](http://appimage.org) is basically a self-mounting disk image that 
 
 This pages compares various similar systems to AppImage. Of course, each system was built toward its own specific objectives. This page is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
 
-The AppImage format is popular with users due to its simplicity (download one file, run it, done) and with developers (one Linux file that runs on all distributions)
+The AppImage format is popular with users due to its simplicity (download one file, run it, done) and with developers (one Linux file that runs on all distributions).
+
+[![Google Trends](https://pbs.twimg.com/media/C7w-JpfX0AAIDug.jpg)](https://t.co/PmzP2JTKLQ)
 
 [![Poll](https://user-images.githubusercontent.com/2480569/40577991-353af738-60fc-11e8-902a-ab6fa7f9057a.png)](https://twitter.com/only_office/status/998899408191279104)
 
