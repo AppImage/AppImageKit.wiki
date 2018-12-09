@@ -353,3 +353,4 @@ Once everything runs well and has been tested thoroughly, we can remove files th
 # References
 
 * https://forum.winehq.org/viewtopic.php?f=8&t=29841
+* "Add LD Loader Root Path Environment" WINE patch by [Hackerl](https://github.com/Hackerl) https://github.com/Hackerl/wine/commit/c609773f7d8e34dc263352a59943fc9a2358646a, discussed at https://github.com/Hackerl/Wine_Appimage/issues/11#issuecomment-445545841
