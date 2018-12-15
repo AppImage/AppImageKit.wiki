@@ -45,3 +45,7 @@ configure_flags := \
 Which gives us a hint on what we might need to enable at build time in order to get similar results.
 
 Thanks @TheAssassin for this idea!
+
+---
+
+https://github.com/probonopd/audacity/blob/AppImage/.travis.yml
