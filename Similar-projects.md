@@ -103,7 +103,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Runs on Fedora out-of-the-box            | ✅  Yes                                      | tbc                                      | ✅  Yes                                      |
 | Runs on Debian out-of-the-box            | ✅  Yes                                      | tbc                                      | tbc                                      |
 | Runs on CentOS out-of-the-box            | ✅  Yes                                      | :x: No                                       | ✅  Yes               |
-| Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | ✅  Full                                     | Partial                                  | :x: No                                       |
+| Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | ✅  Full                                     | :x: Partial (starting with 18.04, but it is limited by a kernel limitation and "a pain to work with, we spend almost zero time with that" according to a Canonical developer)  | :x: No                                       |
 
 ### Objectives and governance
 
