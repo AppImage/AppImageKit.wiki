@@ -10,8 +10,8 @@ win = new BrowserWindow({
 
 ```
 
-Source: https://github.com/electron-userland/electron-builder/issues/2269#issuecomment-342168989
-
+* Source: https://github.com/electron-userland/electron-builder/issues/2269#issuecomment-342168989
+* More information: https://www.christianengvall.se/electron-app-icons/
 ## References
 
 * https://github.com/electron-userland/electron-builder/issues/504
