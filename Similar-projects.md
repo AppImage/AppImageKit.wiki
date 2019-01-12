@@ -122,7 +122,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Application storage on disk remains compressed at all times |✅  yes | ✅  yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
 | Applications use much less disk space than "traditionally installed" ones | ✅  yes | ✅  yes | tbd |
 | **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |✅  ~200 MByte | ✅  ~200 MByte (to be checked) | 659 MByte (including shared runtime) |
-
+| Before downloading, know exactly the size to be downloaded and stored on disk | ✅  Yes (One app = one file) | (tbc) | :x: [No](https://twitter.com/Sesivany/status/1084022663402713088) |
 
 ### Package Format
 
