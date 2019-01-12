@@ -26,4 +26,6 @@ else
 fi
 
 exec "${MAIN}" "$@"
-```
+
+
+This will allow the AppImage to be symlinked to e.g., `/usr/bin/commandname` (where the name of the command line tool is the name of the symlink) or to be called with `./Some*.AppImage commandname ...` (where the name of the command line tool is the first parameter).
