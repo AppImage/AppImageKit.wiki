@@ -60,9 +60,7 @@ get_assistant
 make_appdir "${APPNAME}" "${VERSION}"
 ```
 
-The following is likely outdated.
-
-Pitivi uses the following AppRun script to run a bundle consisting of Pitivi and the entire GTK stack:
+The following is likely outdated, but has been used once to bundle Pitivi and the entire GTK stack:
 
 ```
 #!/bin/sh
