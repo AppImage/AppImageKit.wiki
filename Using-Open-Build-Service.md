@@ -18,7 +18,7 @@ OBS support for AppImages was officially announced at the openSUSE Conference 20
 
 openSUSE chairman loves AppImage: See his [talk](https://media.ccc.de/v/1320-opensuse-jurrassic-park) ([slides](https://speakerdeck.com/sysrich/opensuse-conference-2017-the-t-rex-was-the-hero-of-jurassic-park)).
 
-# Content moved to https://docs.appimage.org/blob/master/source/packaging-guide/other-resources/obs.rst
+# Content moved to https://docs.appimage.org/packaging-guide/hosted-services/opensuse-build-service.html
 
 ## TODO
 * Fix that zsync files on OBS have a different sha1sum than the AppImage (due to being signed after the fact)
