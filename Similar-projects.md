@@ -2,7 +2,7 @@ Note: Please feel free to contribute to this page if you discover inaccuracies.
 
 An [AppImage](http://appimage.org) is basically a self-mounting disk image that contains an application and everything the application needs to run on the target systems.
 
-This pages compares various similar systems to AppImage. Of course, each system was built toward its own specific objectives. This page is intended illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
+This page compares various similar systems to AppImage. Of course, each system was built toward its own specific objectives. This page is intended to illustrate the points that were important in the AppImage design, and similarities as well as differences to other systems.
 
 The AppImage format is popular with users due to its simplicity (download one file, run it, done) and with developers (one Linux file that runs on all distributions).
 
@@ -14,7 +14,7 @@ The AppImage format is popular with users due to its simplicity (download one fi
 
 ## Comparison
 
-The purpose of this table is _not_ to show that AppImage is "better" than the other solutions, the point is to show that while similar in some aspects, there are still fundamental differences in objectives, scope, and features that justify the co-existence of AppImage with the other solutions.
+The purpose of this table is _not_ to show that AppImage is "better" than the other solutions. The point is to show that while similar in some aspects, there are still fundamental differences in objectives, scope, and features that justify the co-existence of AppImage with the other solutions.
 
 ### General
 
