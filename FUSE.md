@@ -51,9 +51,15 @@ reboot
 
 This may be a bug, please see https://github.com/clearlinux/distribution/issues/273.
 
-__Chrome OS, Chromium OS__:
+__Chrome OS, Chromium OS, Crostini__:
 
-FUSE does not seem to be operational out of the box; check https://bugs.chromium.org/p/chromium/issues/detail?id=841787 for updates
+FUSE is not operational out of the box, but installation is simple after version 73:
+
+```
+sudo apt install fuse
+```
+
+check https://bugs.chromium.org/p/chromium/issues/detail?id=841787 for details
 
 ## Fallback
 
