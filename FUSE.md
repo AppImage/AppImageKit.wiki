@@ -116,3 +116,7 @@ rm -rf squashfs-root/
 Note: `appimagetool-*.AppImage` can be extracted starting with [release version 9](https://github.com/AppImage/AppImageKit/releases/tag/9)
 
 If you want to decide whether to use the AppImage directly or extracted depending on whether you're in a container or not, for example in a build script, you can combine this with some [detection code](https://stackoverflow.com/a/23575107).
+
+## More troubleshooting information
+
+https://docs.appimage.org/user-guide/run-appimages.html?#troubleshooting
