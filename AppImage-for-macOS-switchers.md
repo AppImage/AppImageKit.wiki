@@ -1,1 +1,1 @@
-Moved to https://github.com/AppImage/docs.appimage.org/blob/master/source/user-guide/mac.rst
+You can find the previous contents of this page in the **[AppImage for macOS switchers](https://docs.appimage.org/user-guide/mac.html)** section in the **[AppImage documentation](https://docs.appimage.org/)**.
