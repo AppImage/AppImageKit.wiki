@@ -9,6 +9,9 @@ The general workflow for creating an AppImage involves the following steps:
 
 While it would theoretically be possible to do all these steps by hand, AppImageKit contains tools that greatly simplify the tasks.
 
+# Note: the official place for this information is the [Packaging Guide](https://docs.appimage.org/packaging-guide/index.html) in the [AppImage documentation](https://docs.appimage.org). The information below are likely out of date, but might still be useful as an overview.
+
+
 Now, on a more practical note, there are different ways to generate an AppImage of your application:
 
 1. Use Open Build Service (OBS)
