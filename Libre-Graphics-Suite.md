@@ -17,3 +17,4 @@ Not publishing official AppImage yet
 | ------------- | ------------- | ------------- |
 | Photoshop  | [GIMP](https://appimage.github.io/GIMP/)  | LGM 2019 |
 | Dimension  | [Blender](https://store.kde.org/p/1169218/)  | LGM 2019 |
+| Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
