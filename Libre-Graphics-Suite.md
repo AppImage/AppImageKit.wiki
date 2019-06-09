@@ -9,7 +9,6 @@ Already publishing official AppImage
 | Painter  | [Krita](https://krita.org/en/download/krita-desktop/)  | LGM 2019 |
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/)  |   |
 | (tbd) | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
-| Quite Imposing | Laidout  | LGM 2019 |
 | Fontographer | [FontForge](https://appimage.github.io/FontForge/) | |
 
 Not publishing official AppImage yet
@@ -19,3 +18,4 @@ Not publishing official AppImage yet
 | Photoshop  | [GIMP](https://appimage.github.io/GIMP/)  | LGM 2019 |
 | Dimension  | [Blender](https://store.kde.org/p/1169218/)  | LGM 2019 |
 | Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
+| Quite Imposing | Laidout  | LGM 2019 |
