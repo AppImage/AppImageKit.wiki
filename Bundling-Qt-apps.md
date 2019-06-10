@@ -11,6 +11,28 @@ https://github.com/KaidanIM/Kaidan/commit/da38011b55a1aa5d17764647ecd699deb4be43
 
 As a result, it should work both in normal installations and in relocatable installations such as AppImages.
 
+# Theming on Gtk systems
+
+Be sure to build
+
+```
+plugins/styles/libqgtk2style.so
+plugins/platformthemes/libqgtk2.so
+```
+
+e.g., like this:
+
+```
+apt-get update
+apt-get -y install libgtk2.0-dev
+git clone http://code.qt.io/qt/qtstyleplugins.git
+cd qtstyleplugins
+qmake # be sure to use the one from the Qt installation you are using for the application
+make -j$(nproc)
+sudo make install 
+cd -
+```
+
 # linuxdeployqt
 
 The Linux Deployment Tool for Qt, [linuxdeployqt](https://github.com/probonopd/linuxdeployqt/), takes an application as input and makes it self-contained by copying in the Qt libraries and plugins that the application uses into a bundle. This can optionally be put into an [AppImage](http://appimage.org/).
