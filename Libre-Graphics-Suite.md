@@ -10,6 +10,7 @@ Already publishing official AppImage
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/)  |   |
 | (tbd) | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
 | Fontographer | [FontForge](https://appimage.github.io/FontForge/) | |
+| Audition | [LMMS](https://github.com/LMMS/lmms/releases) | |
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
 
