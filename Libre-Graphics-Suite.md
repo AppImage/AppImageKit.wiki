@@ -11,6 +11,7 @@ Already publishing official AppImage
 | (tbd) | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
 | Fontographer | [FontForge](https://appimage.github.io/FontForge/) | |
 | Audition | [LMMS](https://github.com/LMMS/lmms/releases) | |
+| Animate | [Synfig Studio](https://www.synfig.org/download-stable/) | |
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
 
