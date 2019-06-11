@@ -21,3 +21,4 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | Dimension  | [Blender](https://store.kde.org/p/1169218/)  | LGM 2019 |
 | Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
 | Quite Imposing | Laidout  | LGM 2019 |
+| Lightroom | [RawTherapee](https://appimage.github.io/RawTherapee/) | |
