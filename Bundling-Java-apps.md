@@ -1,3 +1,63 @@
+## Bundling a subset of Java using AdoptOpenJDK Openj9 jlink
+
+As of 2019, we can use https://adoptopenjdk.net/ to produce a subset of Java just enough to run our payload application.
+
+The following illustrates how to do this for an application that is provided by upstream without a JRE.
+
+```
+wget -c https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.3%2B7_openj9-0.14.3/OpenJDK11U-jdk_x64_linux_openj9_11.0.3_7_openj9-0.14.3.tar.gz
+tar xf OpenJDK11U-jdk_x64_linux_openj9_11.0.3_7_openj9-0.14.3.tar.gz
+
+wget -c https://github.com/bengtmartensson/harctoolboxbundle/releases/download/ci-build/IrScrutinizer-1.4.3-SNAPSHOT-x86_64.AppImage
+
+sudo mount ./IrScrutinizer-1.4.3-SNAPSHOT-x86_64.AppImage /mnt
+sudo cp -r /mnt/ AppDir && sudo chown -R $USER AppDir
+sudo umount /mnt 
+
+#
+# Find out which subset of the Java classes need to be bundled
+#
+
+./jdk-11.0.3+7/bin/jdeps  --list-deps AppDir/usr/share/irscrutinizer/IrScrutinizer-jar-with-dependencies.jar
+
+   java.base
+   java.datatransfer
+   java.desktop
+   java.logging
+   java.xml
+
+# For other applications, it may be necessary to use --module-path, see
+# https://medium.com/azulsystems/using-jlink-to-build-java-runtimes-for-non-modular-applications-9568c5e70ef4
+
+#
+# Create our custom subset of Java
+#
+
+./jdk-11.0.3+7/bin/jlink' --no-header-files --no-man-pages --compress=2 --strip-debug --add-modules java.base,java.datatransfer,java.desktop,java.logging,java.xml --output usr
+
+#
+# Copy it into the AppDir and re-create the AppImage
+#
+
+cp -Rf usr AppDir/
+
+wget -c https://github.com/AppImage/AppImageKit/releases/download/12/appimagetool-x86_64.AppImage
+chmod +x appimagetool-x86_64.AppImage 
+./appimagetool-x86_64.AppImage AppDir/
+
+# Launcher script needs to be adjusted a bit, make sure to run
+# java -jar -Xquickstart
+# because otherwise Java optimizes for long-running processes,
+# which means a slower start (roughly 5 rather than 3 seconds)
+# https://www.eclipse.org/openj9/docs/xquickstart/
+
+# From 76 MB to 37 MB
+
+# TBD: Use Shared Classes Cache?
+```
+
+---
+
 ## Option 1: Using javapackager / jlink (JDK9+, 64 bit only)
 
 The preferred way of packaging JavaFX and Java desktop applications in Java 9+ is the [javapackager](https://docs.oracle.com/javase/9/tools/javapackager.htm#JSWOR719). This guide assumes you already know how to use it (e.g. for .dmg or .exe packaging).
