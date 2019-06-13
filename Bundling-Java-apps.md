@@ -33,7 +33,7 @@ sudo umount /mnt
 # Create our custom subset of Java
 #
 
-./jdk-11.0.3+7/bin/jlink' --no-header-files --no-man-pages --compress=2 --strip-debug --add-modules java.base,java.datatransfer,java.desktop,java.logging,java.xml --output usr
+./jdk-11.0.3+7/bin/jlink --no-header-files --no-man-pages --compress=2 --strip-debug --add-modules java.base,java.datatransfer,java.desktop,java.logging,java.xml --output usr
 
 #
 # Copy it into the AppDir and re-create the AppImage
