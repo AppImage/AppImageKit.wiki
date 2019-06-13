@@ -122,8 +122,14 @@ $ flatpak install --user flathub org.gimp.GIMP
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Application storage on disk remains compressed at all times |✅  yes | ✅  yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
 | Applications use much less disk space than "traditionally installed" ones | ✅  yes | ✅  yes | tbd |
-| **Example:** LibreOffice 6.0.0.0-Alpha-1 size on disk (no extra language) |✅  ~200 MByte | ✅  ~200 MByte (to be checked) | 659 MByte (including shared runtime) |
+| **Example:** LibreOffice download size ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html))|✅  ~248 MByte | :x: 519 MByte | :x: 543 MByte |
 | Before downloading, know exactly the size to be downloaded and stored on disk | ✅  Yes (One app = one file) | (tbc) | :x: [Can only estimate worst case due to de-duplication](https://twitter.com/Sesivany/status/1084022663402713088) |
+
+### Execution speed
+
+| **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
+| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| LibreOffice start time ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html)) | ✅ 3 seconds | :x: 7 seconds | :x: 13 seconds |
 
 ### Package Format
 
