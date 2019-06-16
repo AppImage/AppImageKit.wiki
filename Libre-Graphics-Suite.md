@@ -10,7 +10,7 @@ Already publishing official AppImage
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/)  |   |
 | (tbd) | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
 | Fontographer | [FontForge](https://appimage.github.io/FontForge/) | |
-| Audition | [LMMS](https://github.com/LMMS/lmms/releases) | |
+| GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
