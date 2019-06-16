@@ -22,3 +22,4 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
 | Quite Imposing | Laidout  | LGM 2019 |
 | Lightroom | [RawTherapee](https://appimage.github.io/RawTherapee/) | |
+| Suitcase | [Fontmatrix](https://github.com/fontmatrix/fontmatrix) | |
