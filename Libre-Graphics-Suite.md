@@ -23,3 +23,8 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | Quite Imposing | Laidout  | LGM 2019 |
 | Lightroom | [RawTherapee](https://appimage.github.io/RawTherapee/) | |
 | Suitcase | [Fontmatrix](https://github.com/fontmatrix/fontmatrix) | |
+
+Other substitutes
+| Commercial  | Substitute | Comment |
+| ------------- | ------------- | ------------- |
+| Fusion 360  | [FreeCAD](https://github.com/FreeCAD/FreeCAD/releases), [Onshape](https://www.onshape.com/)  |  |
