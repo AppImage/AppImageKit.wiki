@@ -25,6 +25,7 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | Suitcase | [Fontmatrix](https://github.com/fontmatrix/fontmatrix) | |
 
 Other substitutes
+
 | Commercial  | Substitute | Comment |
 | ------------- | ------------- | ------------- |
 | Fusion 360  | [FreeCAD](https://github.com/FreeCAD/FreeCAD/releases), [Onshape](https://www.onshape.com/)  |  |
