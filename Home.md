@@ -2,16 +2,11 @@ Willkommen • Welcome • 欢迎 • Bienvenue • Benvenuto • Bienvenido •
 
 Welcome to the AppImageKit wiki. Check the right-hand side **"Pages"** menu to see the wiki pages.
 
-> ## Please beware the information in this Wiki tends to be out of date!
->
-> When in doubt, please contact us via IRC to get the most up to date information.
-
 ## See also
 
-**In 2018, we launched an extensive and full-featured documentation on https://docs.appimage.org/, built using [Sphinx](http://sphinx-doc.org). The docs are the new home for guides, concepts, specifications etc.**
+**In 2018, we launched an extensive and full-featured documentation on https://docs.appimage.org/, containing guides, concepts, specifications etc.**
 
-The documentation contains a lot of information, but is not complete. **Please feel free to send us pull requests!** Just use the `Edit on GitHub` buttons on the pages' top right, or go directly to the sources: https://github.com/AppImage/docs.appimage.org
-
+Please beware the information in this Wiki tends to be out of date. When in doubt, please contact us via IRC to get the most up to date information.
 
 ## For users
 
