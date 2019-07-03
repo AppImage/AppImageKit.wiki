@@ -14,6 +14,7 @@
 * No unnecessary technobabble
 * AppImages shall feel "native" and not "special"
 * One app = one file. This implies that the file manager is the primary tool to manage AppImages, just like every other file
+* AppImages must work offline and must not require something to be downloaded in addition to the AppImage itself
 
 ## Application developer experience
 
