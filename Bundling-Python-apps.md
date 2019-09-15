@@ -1,3 +1,7 @@
+Check out https://github.com/linuxdeploy/linuxdeploy-plugin-conda
+
+---
+
 ### Python knowledge is required to bundle Python apps. This page is for developers, not for users
 
 ***
