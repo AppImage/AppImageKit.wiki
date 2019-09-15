@@ -56,6 +56,47 @@ chmod +x appimagetool-x86_64.AppImage
 # TBD: Use Shared Classes Cache?
 ```
 
+## Issues
+
+```
+me@host:~$ ./jdk-11.0.3+7/bin/jdeps  --list-deps  squashfs-root/usr/bin/MediathekView.jar
+Warning: split package: javax.transaction.xa jrt:/java.transaction.xa squashfs-root/usr/bin/MediathekView.jar
+   JDK removed internal API/apple.laf
+   JDK removed internal API/com.apple.laf
+   JDK removed internal API/com.sun.java.swing.plaf.windows
+   JDK removed internal API/sun.awt.windows
+   JDK removed internal API/sun.swing
+   JDK removed internal API/sun.swing.plaf.synth
+   java.base/sun.security.action
+   java.compiler
+   java.datatransfer
+   java.desktop/sun.awt
+   java.desktop/sun.awt.image
+   java.desktop/sun.awt.shell
+   java.desktop/sun.swing
+   java.instrument
+   java.logging
+   java.management
+   java.naming
+   java.prefs
+   java.rmi
+   java.scripting
+   java.security.jgss
+   java.security.sasl
+   java.sql
+   java.xml
+   jdk.jfr
+   jdk.jsobject
+   jdk.unsupported
+   jdk.unsupported.desktop
+   jdk.xml.dom
+
+me@host:~$ ./jdk-11.0.3+7/bin/jlink --no-header-files --no-man-pages --compress=2 --strip-debug --add-modules java.base/sun.security.action,java.compiler,java.datatransfer,java.desktop/sun.awt,java.desktop/sun.awt.image,java.desktop/sun.awt.shell,java.desktop/sun.swing,java.instrument,java.logging,java.management,java.naming,java.prefs,java.rmi,java.scripting,java.security.jgss,java.security.sasl,java.sql,java.xml,jdk.jfr,jdk.jsobject,jdk.unsupported,jdk.unsupported.desktop,jdk.xml.dom --output usr
+Error: Module java.desktop/sun.awt.image not found
+```
+
+What to do?
+
 ---
 
 ## Option 1: Using javapackager / jlink (JDK9+, 64 bit only)
