@@ -12,6 +12,7 @@ Already publishing official AppImage
 | Fontographer | [FontForge](https://appimage.github.io/FontForge/) | |
 | GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
+| Lightroom | [RawTherapee](https://rawtherapee.com/) | |
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
 
@@ -21,7 +22,6 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | Dimension  | [Blender](https://store.kde.org/p/1169218/)  | LGM 2019 |
 | Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
 | Quite Imposing | Laidout  | LGM 2019 |
-| Lightroom | [RawTherapee](https://appimage.github.io/RawTherapee/) | |
 | Suitcase | [Fontmatrix](https://github.com/fontmatrix/fontmatrix) | |
 
 Other substitutes
