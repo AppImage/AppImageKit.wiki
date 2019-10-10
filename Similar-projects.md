@@ -39,7 +39,9 @@ Drag-and-drop of one single file in the file manager
 
 **Snap**
 
-tbc
+```
+$ sudo snap install gimp
+```   
 
 **Flatpak**
 
