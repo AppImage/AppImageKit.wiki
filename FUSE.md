@@ -99,17 +99,13 @@ Please see https://github.com/probonopd/AppImageKit/wiki/FUSE
 ```
 
 You'll often hear "oh, just add these arguments to `docker run`
-`--cap-add SYS_ADMIN --cap-add MKNOD --device /dev/fuse:mrw` and it'll work", but that is **totally insecure** and **not recommended**, as it **bypasses security restrictions which have been implemented for very good reasons**.
+`--cap-add SYS_ADMIN --cap-add MKNOD --device /dev/fuse:mrw` and it'll work", but that is considered to be insecure.
 
-Instead, just extract the AppImage in your build script:
+Instead, just use the `--appimage-extract-and-run` parameter to the AppImage in your build script:
 
 ```
 [...]
-./appimagetool-*.AppImage --appimage-extract
-# AppImage contents have been extracted to a directory called squashfs-root, which might be changed in the 
-squashfs-root/AppRun <any argument that you'd normally pass directly to appimagetool-*.AppImage>
-# clean up a bit
-rm -rf squashfs-root/
+./appimagetool-*.AppImage --appimage-extract-and-run ...
 [...]
 ```
 
