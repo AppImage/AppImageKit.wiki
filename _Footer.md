@@ -1,1 +1,1 @@
-[Linus Torvalds on AppImage](https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS): "I hate women. And men. People - I hate people. But especially women, because they tend to laugh at my manhood."
+[Linus Torvalds on AppImage](https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS): "wtf guys you really have a world-writable footer here ?"
