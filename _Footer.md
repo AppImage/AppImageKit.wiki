@@ -1,1 +1,1 @@
-[Linus Torvalds on AppImage](https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS): "wtf guys you really have a world-writable footer here ?"
+[Linus Torvalds on AppImage](https://web.archive.org/web/20160201000000*/https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS): "This is just very cool."
