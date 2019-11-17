@@ -26,4 +26,4 @@ Investigate and decide on using zstandard
 
 ## Full ELF spec compliance
 
-Currently we are using "reserved" bits which does not work in all cases, e.g., `ldd` gets confused by this.
+Currently we are using "reserved" bits which does not work in all cases, e.g., `/lib/ld-linux.so.2` gets confused by this.
