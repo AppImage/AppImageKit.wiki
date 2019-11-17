@@ -26,7 +26,7 @@ Investigate and decide on using zstandard
 
 ## Full ELF spec compliance
 
-Currently we are using "reserved" bits which does not work in all cases, e.g., `/lib/ld-linux.so.2` gets confused by this in some cases (e.g., sometimes in Docker containers or VMs or on some niche Linux distros).
+Currently we are using "reserved" bits which does not work in all cases, e.g., the interpreter (`/lib/ld-linux.so.2`) gets confused by this in some cases (e.g., sometimes in Docker containers or VMs or on some niche Linux distros), yielding a "no such file or directory" error message (overwriting the magic bytes with zeroes is a suitable workaround).
 
 ## Separate sub-spec for the runtime-only in separate repository
 
