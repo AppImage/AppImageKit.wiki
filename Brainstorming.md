@@ -6,6 +6,10 @@ This page is for brainstorming about a hypothetical type-3 image format that may
 
 * Consider the claims made in https://forum.snapcraft.io/t/squashfs-is-a-terrible-storage-format/9466 and think about how the situation can be improved
 
+## zstandard
+
+Investigate and decide on using zstandard
+
 ## Delta updating and P2P distribution
 
 * Chunking and hashing with knowledge of the content. Same algorithm should be used for both Delta updating and P2P distribution for the sake of simplicity and code reuse. May well need a filesystem that is specifically optimized for this
