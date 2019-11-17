@@ -19,3 +19,7 @@ This page is for brainstorming about a hypothetical type-3 image format that may
 * Is there a container format that could be extracted by unarchiving tools, and that could still be a valid AppImage at the same time?
 * Can we provide an easier way to determine the offset at which the filesystem image starts, without having to parse ELF? E.g., wrap everything in something like `.ar`?
 * Can we embed the .zsync file somewhere before the filesystem image starts? This way, we would need only one file on the server rather than two
+
+## Full ELF spec compliance
+
+Currently we are using "reserved" bits which does not work in all cases, e.g., `ldd` gets confused by this.
