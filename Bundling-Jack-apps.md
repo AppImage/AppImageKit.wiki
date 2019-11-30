@@ -2,7 +2,7 @@ Bundling Jack apps in a way that they can also run on systems without Jack can b
 
 This page is a work in progress, and any help is appreciated.
 
-@timj writes on IRC:
+@tim-janik writes on IRC:
 
 https://github.com/tim-janik/beast is a DAW. And i have recently merged a jack driver into our AppImage, which was... interesting. The audio core now tries to load an `.so` driver file, and that links against `libjack`. `libjack` is *not* packaged in the AppImage, so either the runtime linker manages to load the `.so` by linking against `libjack`, or it fails, and our driver loading fails, and we can still use ALSA. so it works. mind you, we still need to fallback even if the driver is loaded and `libjack` is present but `jackd` is not running, so all in a multi-step process of trying to get jack output going and if not fallback gracefully.
 
