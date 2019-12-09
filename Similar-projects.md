@@ -48,8 +48,6 @@ $ sudo snap install gimp
 This is a single click in EndlessOS' version of GNOME Software but can be done via CLI:
 
 ```
-$ flatpak remote-modify --collection-id=org.flathub.Stable flathub
-$ flatpak update
 $ flatpak create-usb /run/media/me/Flatpak org.gimp.GIMP
 $ flatpak install --user flathub org.gimp.GIMP
 ```                                      
