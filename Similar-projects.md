@@ -1,4 +1,5 @@
-Note: Please feel free to contribute to this page if you discover inaccuracies.
+
+> Note: Please feel free to contribute to this page if you discover inaccuracies.
 
 An [AppImage](http://appimage.org) is basically a self-mounting disk image that contains an application and everything the application needs to run on the target systems.
 
@@ -22,33 +23,25 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Desktop GUI apps                         | ✅ Yes                                      | ✅  Yes                                      | ✅  Yes                                      |
 | Terminal CLI tools                       | ✅  Yes                                      | ✅  Yes                                      | ✅  Yes (with App ID aliases if you edit PATH)[[1](https://github.com/flatpak/flatpak/releases/tag/0.10.2)]                                       |
-| Server processes                         | ✅  Yes                                      | ✅  Yes                                      | :x: No (possible but not main goal) [[1](https://flatpak.org/faq/#Can_Flatpak_be_used_on_servers_too_)]                                      |
+| Server processes                         | ✅  Yes                                      | ✅  Yes                                      | ⚠️ Possible but not main goal [[1](https://flatpak.org/faq/#Can_Flatpak_be_used_on_servers_too_)]                                      |
 | Correct Application Theming              | ✅  Yes (if done correctly)                  | :x: No (snapd doesn't have full theming integration) [[1](https://youtu.be/gJVKypMwJYI?t=5m48s)] [[2](https://elementaryos.stackexchange.com/a/13728)]                                     | ✅  Yes (if current system theme has been Flatpak'ed) [[1](https://youtu.be/gJVKypMwJYI?t=6m20s)] [[2](http://www.omgubuntu.co.uk/2017/05/flatpak-theme-issue-fix)] [[3](https://github.com/flatpak/flatpak/issues/114)]                                         |
 | Libraries / Dependencies                | Base system or bundled with appimage    | Base distro snap or with [parts/plugins](https://docs.snapcraft.io/build-snaps/parts)                                      | Freedesktop, GNOME, KDE main [runtimes](http://docs.flatpak.org/en/latest/available-runtimes.html) or bundled                                    
 | Corporate backing                | Community project not driven by a single company. But AppImages are produced by many large and small companies including IBM, KDAB, Microsoft, Prusa Research, Ultimaker | A single company: Canonical                                      | Multiple companies: Endless, Red Hat, Codethink, Igalia 
 
 ### Usability
-
-Example: Copying an application to USB stick
-
 **AppImage**
-
-Drag-and-drop of one single file in the file manager
+Download from site, then drag-and-drop a single file in the file manager to desired installation location.
 
 ![drag-and-drop](https://user-images.githubusercontent.com/2480569/44744383-926a9200-aaf4-11e8-887e-3efba3170581.gif)
 
 **Snap**
-
 ```
 $ sudo snap install gimp
 ```   
 
 **Flatpak**
-
-This is a single click in EndlessOS' version of GNOME Software but can be done via CLI:
-
+Search for then click install in EndlessOS' version of GNOME Software, or use the CLI:
 ```
-$ flatpak create-usb /run/media/me/Flatpak org.gimp.GIMP
 $ flatpak install --user flathub org.gimp.GIMP
 ```                                      
 
@@ -64,7 +57,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Can run without installation | ✅  Yes (after setting the executable bit) | :x: No (needs to be installed by snapd)    | :x: No (needs to be installed by Flatpak client-side tools) |
-| Can run without root access | ✅  Yes  | :x: No (yes only after installed) | :x: No (yes after Flatpak tool is installed) |
+| Can run without root access | ✅  Yes  | ⚠️ Only after installation | ⚠️ Only after installation |
 | Run from compressed source and not unpacked | ✅  Yes                                      | ✅  Yes                                      | :x: No                                       |
 | Application authors can place downloadable file next to .exe (Windows) and .dmg (macOS) which	users can install on offline systems | ✅  Yes (.appimage - contains all that is needed to run the application on an offline system) | :x: No (.snap - requires snapd to be installed and the system must be online if additional snaps are required) | :x: No (.flatpakref files require Internet, .flatpak bundles require a runtime to be installed) |
 | Allows application authors to self-host application with no functionality loss | ✅  Yes                                      | :x: No                                       | ✅  Yes [[1](http://docs.flatpak.org/en/latest/hosting-a-repository.html)]                                      |
@@ -76,7 +69,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Central Repo / Directory                         | [AppImageHub](https://appimage.github.io/apps/) | [Snap Store](https://uappexplorer.com/snaps) | [FlatHub](https://flathub.org/apps.html) |
-| Fully decentral without central gatekeepers | ✅  Yes                                      | :x: No (one dominant app store) [[1](https://medium.com/@uriadonayherrera/nitrux-appimage-52937e286edc)]   | ✅  Yes                                      |
+| Fully decentralized without central gatekeepers | ✅  Yes                                      | :x: No (one dominant app store) [[1](https://medium.com/@uriadonayherrera/nitrux-appimage-52937e286edc)]   | ✅  Yes                                      |
 | Individual App Repositories                      | :x: No (not stored in repositories) | :x: No (you can only have one repo per device) | ✅  Yes                                      |
 | Can have multiple versions in parallel (including historical ones) | ✅  Yes (unlimited number of arbitrary versions) | ✅  Yes (one per channel)                    | ✅  Yes (any version available in OSTree can be installed in parallel)                                      |
 | Once the application is installed, it still can be easily copied to another machine (e.g., share with a friend locally) | ✅  Yes (one app=one file; there is no “installation” so the app is in the same form at all times) | ✅  Yes (but also need to copy snaps it depends on) | ✅  Yes (you can use `flatpak create-usb` to copy to USB drive) |
@@ -87,7 +80,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Update mechanism                         | [AppImageUpdate](https://github.com/AppImage/AppImageUpdate) | From Repo                                | From Repo                                |
 | Binary delta updates | ✅  Yes (using zsync with no need to generate deltas in advance) | ✅  Yes (Only if using a private server-side service that needs to generate the deltas) | ✅  Yes (using OStree to provide atomic updates)                       |
-| Applications can be self-updating        | ✅  Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | :x: No (needs snapd to be installed) | :x: No (needs Flatpak to be installed) |
+| Applications can be self-updating        | ✅  Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | ⚠️ If snapd is installed | ⚠️ If FlatPak is installed |
 
 ### Linux Distribution Support
 
@@ -99,11 +92,11 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Earliest Debian Supported                | Debian 6                                 | Debian 9                                 | Debian 9                                 |
 | Earliest CentOS Supported                | CentOS 6                                 |                                  | CentOS 7                                 |
 | Runs on Ubuntu out-of-the-box            | ✅  Yes                                      | ✅  Yes                                      | tbc                                      |
-| Runs on OpenSUSE out-of-the-box          | ✅  Yes (once [FUSE bug](https://bugzilla.suse.com/show_bug.cgi?id=1041159) is solved) | tbc                                      | tbc                                      |
+| Runs on OpenSUSE out-of-the-box          | ✅  Yes | tbc                                      | tbc                                      |
 | Runs on Fedora out-of-the-box            | ✅  Yes                                      | tbc                                      | ✅  Yes                                      |
 | Runs on Debian out-of-the-box            | ✅  Yes                                      | tbc                                      | tbc                                      |
 | Runs on CentOS out-of-the-box            | ✅  Yes                                      | :x: No                                       | ✅  Yes               |
-| Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | ✅  Full                                     | :x: Partial (starting with 18.04, but it is limited by a kernel limitation and "a pain to work with, we spend almost zero time with that" according to a Canonical developer)  | :x: [Partial](https://github.com/flatpak/flatpak.github.io/issues/303) (Session must be restarted for exports to be picked up)|
+| Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | ✅  Full                                     | ⚠️ Partial (starting with 18.04, but it is limited by a kernel limitation and "a pain to work with, we spend almost zero time with that" according to a Canonical developer)  | ⚠️ [Partial](https://github.com/flatpak/flatpak.github.io/issues/303) (Session must be restarted for exports to be picked up)|
 | Can run on Chrome OS (Crostini)            | ✅  Yes (Chrome OS 73)  | ✅  Yes (Chrome OS 73)                                       | ✅  Yes  |
 
 ### Objectives and governance
@@ -122,14 +115,14 @@ $ flatpak install --user flathub org.gimp.GIMP
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Application storage on disk remains compressed at all times |✅  yes | ✅  yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
 | Applications use much less disk space than "traditionally installed" ones | ✅  yes | ✅  yes | tbd |
-| **Example:** LibreOffice download size ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html))|✅  ~248 MByte | :x: 519 MByte | :x: 543 MByte |
+| **Example:** LibreOffice download size ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html))| ~248 MByte | 519 MByte | 543 MByte |
 | Before downloading, know exactly the size to be downloaded and stored on disk | ✅  Yes (One app = one file) | (tbc) | :x: [Can only estimate worst case due to de-duplication](https://twitter.com/Sesivany/status/1084022663402713088) |
 
 ### Execution speed
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| LibreOffice start time ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html)) | ✅ 3 seconds | :x: 7 seconds | :x: 13 seconds |
+| LibreOffice start time ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html)) | 3 seconds | 7 seconds | 13 seconds |
 
 ### Package Format
 
@@ -143,7 +136,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Number of available GUI or CLI applications (non-web) | Number listed on [AppImageHub](https://appimage.github.io):<br>862 as of 10.05.2019,<br> 687 as of 23.03.2019,<br> 242 as of 22.02.2018,<br> 141 as of 05.11.2017;<br> more on [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages) | ~2437 as of 2018.10.06 (only counting x86_64, subtracting 'hello world' test apps)                                      | 697 apps on Flathub as of 2019-12-09 |
+| Number of available GUI or CLI applications (non-web) | 862 as of 10.05.2019 [[1](https://appimage.github.io)]<br>_(Older figures at [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages))_ | ~2437 as of 2018.10.06 <br>_(only counting x86_64, subtracting 'hello world' test apps)_                                      | 697 apps on Flathub as of 2019-12-09 |
 | Brand-name commercial application vendors using the format | [Adobe](https://github.com/adobe/cryptr), [IBM](https://www.ibm.com/us-en/marketplace/ibm-db2-direct-and-developer-editions), [KDAB](https://github.com/KDAB/hotspot/releases), [Microsoft](https://github.com/PowerShell/PowerShell/releases), [Prusa](https://prusacontrol.org/), [Ultimaker](https://ultimaker.com/en/products/ultimaker-cura), ... | [Microsoft](https://snapcraft.io/azure-cli), [Spotify](https://snapcraft.io/spotify), [Slack](https://snapcraft.io/slack), [JetBrains](https://snapcraft.io/search?category=&q=jetbrains), [Skype](https://snapcraft.io/skype), [nodesource](https://snapcraft.io/node), ...                                   | [Xamarin](https://download.mono-project.com/repo/monodevelop.flatpakref) |
 | Built into third-party application development tools | electron-builder                         | electron-builder                                      | GNOME Builder                            |
 | Developed since                          | 2004 (then called [klik](https://www.linux.com/news/one-click-installation-klik)) | 2010 (predecessor called Click Packages) | 2013 (predecessors called [Glick](https://people.gnome.org/~alexl/glick/) [Glick2](https://people.gnome.org/~alexl/glick2/), and [xdg-app](https://github.com/alexlarsson/xdg-app)) |
