@@ -10,6 +10,14 @@ This page is for brainstorming about a hypothetical type-3 image format that may
 
 Investigate and decide on using zstandard
 
+## zip
+
+Investigate and decide on using zip instead of squashfs, proof of concept: https://github.com/orivej/static-appimage
+
+## Static runtime
+
+Investigate and decide on using statically linked runtime, proof of concept: https://github.com/orivej/static-appimage
+
 ## Delta updating and P2P distribution
 
 * Chunking and hashing with knowledge of the content. Same algorithm should be used for both Delta updating and P2P distribution for the sake of simplicity and code reuse. May well need a filesystem that is specifically optimized for this
