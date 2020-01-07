@@ -1,4 +1,6 @@
-Check out https://github.com/linuxdeploy/linuxdeploy-plugin-conda
+* Check out https://github.com/linuxdeploy/linuxdeploy-plugin-conda
+* Check out https://briefcase.readthedocs.io/en/latest/reference/platforms/linux/appimage.html
+* Check out https://downloads.egenix.com/python/install-pyrun
 
 ---
 
