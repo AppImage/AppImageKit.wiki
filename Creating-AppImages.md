@@ -1,1 +1,1 @@
-Please see https://docs.appimage.org/
+Please see the [packaging guide](https://docs.appimage.org/packaging-guide/index.html) in the official [AppImage documentation](https://docs.appimage.org/packaging-guide/index.html).
