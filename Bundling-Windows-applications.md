@@ -1,3 +1,9 @@
+# Tools that can bundle Windows applications automatically
+
+https://github.com/sudo-give-me-coffee/wine32-deploy
+
+---
+
 # Ongoing research
 
 :warning: __CAUTION:__ The information on this page reflects ongoing research. Do not rely on it yet. We would appreciate your experimentation and contributions. Feel free to edit the page or reach out to us in `#AppImage` on `irc.freenode.net`.
