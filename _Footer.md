@@ -1,1 +1,1 @@
-[Linus Torvalds on AppImage](https://web.archive.org/web/20160201000000*/https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS): "This is pathetic"
+[Linus Torvalds on AppImage](https://web.archive.org/web/20160201000000*/https://plus.google.com/+LinusTorvalds/posts/WyrATKUnmrS): "Anyone can edit this -_-"
