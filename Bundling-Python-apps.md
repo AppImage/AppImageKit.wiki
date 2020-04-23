@@ -1,6 +1,6 @@
 * Check out https://github.com/niess/python-appimage/releases and https://github.com/niess/python-appimage#for-applications-developers
 
-Here is an example on how to use it:
+Here is an [example](https://gitlab.com/remram44/taguette/-/issues/149#note_330353249) on how to use it:
 
 ```
 # Download an AppImage of Python 3.8 built for manylinux
