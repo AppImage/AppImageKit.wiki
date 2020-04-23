@@ -1,5 +1,53 @@
 * Check out https://github.com/niess/python-appimage/releases and https://github.com/niess/python-appimage#for-applications-developers
 
+Here is an example on how to use it:
+
+```
+# Download an AppImage of Python 3.8 built for manylinux
+wget https://github.com/niess/python-appimage/releases/download/python3.8/python3.8.2-cp38-cp38-manylinux1_x86_64.AppImage
+
+# Extract this AppImage
+chmod +x python*-manylinux1_x86_64.AppImage
+./python*-manylinux1_x86_64.AppImage --appimage-extract
+
+# Install taguette into the extracted AppDir
+./squashfs-root/AppRun -m pip install taguette
+
+# Change AppRun so that it launches taguette
+sed -i -e 's|/opt/python3.8/bin/python3.8|/usr/bin/taguette|g' ./squashfs-root/AppRun
+
+# Test that it works
+./squashfs-root/AppRun
+
+# Edit the desktop file
+mv squashfs-root/usr/share/applications/python3.8.2.desktop squashfs-root/usr/share/applications/taguette.desktop
+sed -i -e 's|^Name=.*|Name=Taguette|g' squashfs-root/usr/share/applications/*.desktop
+sed -i -e 's|^Exec=.*|Exec=taguette|g' squashfs-root/usr/share/applications/*.desktop
+sed -i -e 's|^Icon=.*|Icon=taguette|g' squashfs-root/usr/share/applications/*.desktop
+sed -i -e 's|^Comment=.*|Comment=Free and open source qualitative research tool|g' squashfs-root/usr/share/applications/*.desktop
+sed -i -e 's|^Terminal=.*|Terminal=false|g' squashfs-root/usr/share/applications/*.desktop
+sed -i -e 's|^Categories=.*|Categories=Science;|g' squashfs-root/usr/share/applications/*.desktop
+rm squashfs-root/*.desktop
+cp squashfs-root/usr/share/applications/*.desktop squashfs-root/
+
+# Add icon
+sudo apt-get -y install imagemagick
+wget https://assets.gitlab-static.net/uploads/-/system/project/avatar/8339211/taguette.png
+mkdir -p squashfs-root/usr/share/icons/hicolor/128x128/apps/
+convert -rsize 128x128 taguette.png squashfs-root/usr/share/icons/hicolor/128x128/apps/taguette.png
+cp squashfs-root/usr/share/icons/hicolor/128x128/apps/taguette.png squashfs-root/
+
+# Convert back into an AppImage
+wget -c https://github.com/$(wget -q https://github.com/probonopd/go-appimage/releases -O - | grep "appimagetool-.*-x86_64.AppImage" | head -n 1 | cut -d '"' -f 2)
+chmod +x appimagetool-*.AppImage
+VERSION=1 ./appimagetool-*-x86_64.AppImage squashfs-root/ # Replace "1" with the actual version/build number
+
+# Test it
+./Taguette-1-x86_64.AppImage 
+```
+
+It is actually possible to make the AppImage smaller by removing unneeded bits in a process known as "thinning".
+
 ---
 
 
