@@ -341,7 +341,7 @@ That sounds good. Seems like it is a package manager that deals with source code
 
  > https://nixos.org/nixos/packages.html
 
-Lists 11,000 packages that are supposed to be easy to build. But hey, even this impressive repository doesn't list the Subsurface app. How likely is it that it will ever be added? Could upstream do that on their own? Doesn't seem so. 
+Lists 11,000 packages that are supposed to be easy to build, and [subsurface is listed here](https://nixos.org/nixos/packages.html?channel=nixos-20.03&query=subsurface). Installing Atom:
 
 ```
 bash <(curl https://nixos.org/nix/install )
