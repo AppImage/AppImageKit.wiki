@@ -3,6 +3,9 @@
 Here is an [example](https://gitlab.com/remram44/taguette/-/issues/149#note_330353249) on how to use it:
 
 ```
+# Ideally run this inside the manylinux Docker container
+# so that dependencies get bundled from that very container
+
 # Download an AppImage of Python 3.8 built for manylinux
 wget https://github.com/niess/python-appimage/releases/download/python3.8/python3.8.2-cp38-cp38-manylinux1_x86_64.AppImage
 
