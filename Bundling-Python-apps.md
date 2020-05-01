@@ -34,7 +34,7 @@ cp squashfs-root/usr/share/applications/*.desktop squashfs-root/
 sudo apt-get -y install imagemagick
 wget https://assets.gitlab-static.net/uploads/-/system/project/avatar/8339211/taguette.png
 mkdir -p squashfs-root/usr/share/icons/hicolor/128x128/apps/
-convert -rsize 128x128 taguette.png squashfs-root/usr/share/icons/hicolor/128x128/apps/taguette.png
+convert -resize 128x128 taguette.png squashfs-root/usr/share/icons/hicolor/128x128/apps/taguette.png
 cp squashfs-root/usr/share/icons/hicolor/128x128/apps/taguette.png squashfs-root/
 
 # Convert back into an AppImage
