@@ -11,7 +11,7 @@ https://github.com/KaidanIM/Kaidan/commit/da38011b55a1aa5d17764647ecd699deb4be43
 
 As a result, it should work both in normal installations and in relocatable installations such as AppImages.
 
-# Theming on Gtk systems
+# Theming for Gtk systems
 
 Be sure to build
 
@@ -32,6 +32,14 @@ make -j$(nproc)
 sudo make install 
 cd -
 ```
+
+## Theming for Gnome systems
+
+If you want a Gnome look and feel, then maybe the actively developed
+
+https://github.com/FedoraQt/QGnomePlatform
+
+can be used.
 
 # linuxdeployqt
 
