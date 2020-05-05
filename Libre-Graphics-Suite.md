@@ -9,7 +9,7 @@ Already publishing official AppImage
 | Painter  | [Krita](https://krita.org/en/download/krita-desktop/)  | LGM 2019 |
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/)  |   |
 | (tbd) | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
-| Fontographer | [FontForge](https://appimage.github.io/FontForge/) | |
+| Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | |
 | GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
 | Lightroom | [RawTherapee](https://rawtherapee.com/) | |
