@@ -29,3 +29,4 @@ Other substitutes
 | Commercial  | Substitute | Comment |
 | ------------- | ------------- | ------------- |
 | Fusion 360  | [FreeCAD](https://github.com/FreeCAD/FreeCAD/releases), [Onshape](https://www.onshape.com/)  |  |
+| Font Folio, Typekit | [Libre Font Foundries](https://gitlab.com/raphaelbastide/libre-foundries) |  |
