@@ -14,6 +14,7 @@ Already publishing official AppImage
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
 | Lightroom | [RawTherapee](https://rawtherapee.com/) | |
 | Quite Imposing | [Laidout](https://github.com/Laidout/laidout/releases/tag/continuous)  | LGM 2019 |
+| Autodesk Fusion 360 | [FreeCAD](https://www.freecadweb.org/downloads.php)  |  |
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
 
