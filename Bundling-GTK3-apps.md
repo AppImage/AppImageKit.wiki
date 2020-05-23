@@ -2,6 +2,7 @@
 
 - [Bundle from a RPM package (Transmission)](#bundle-from-a-rpm-package-transmission)
 - [Standalone AppRun (Pitivi)](#standalone-apprun-pitivi)
+- [Fully automated deployment from sources with GitHub Actions (CPU-X)](#fully-automated-deployment-from-sources-with-github-actions-cpu-x)
 
 ## Bundle from a RPM package (Transmission)
 
@@ -120,3 +121,54 @@ fi
 # Cleaning up the link to gstplugins
 rm ${PLUGINS_SYMLINK}
 ```
+
+***
+
+## Fully automated deployment from sources with GitHub Actions (CPU-X)
+
+CPU-X is a GTK application which [continuously delivers an AppImage](https://github.com/X0rg/CPU-X/releases/tag/continuous). This is given as an example to help you to save time, but keep in mind adaptations are required.
+
+### Workflows
+
+There are two configuration  files:
+- [appimage_continuous.yml](https://raw.githubusercontent.com/X0rg/CPU-X/master/.github/workflows/appimage_continuous.yml): to make a continuous release on every push to master branch;
+- [appimage_release.yml](https://raw.githubusercontent.com/X0rg/CPU-X/master/.github/workflows/appimage_release.yml): to make a versioned release when a tag is pushed.
+
+### Build process
+
+**Disclaimer:** following scripts work for Ubuntu 16.04, they will not work out of the box for distributions not based on Debian derivatives.
+
+#### Build sources
+
+First of all, sources are build as usual; it this case, CMake and Ninja build systems are used. The script is called [build_ubuntu.sh](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/build_ubuntu.sh).
+
+Note the `DESTDIR="$DST_DIR" ninja -C build install` at the end of the script: it installs files in **AppDir**.
+
+#### Bundle AppDir
+
+Use [linuxdeploy](https://github.com/linuxdeploy/linuxdeploy) to turn your AppDir into an **AppImage**, as in done in [build_appimage.sh](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/build_appimage.sh).
+ 
+You may want to add some extra files in `APPDIR` required by your app (that is what the `safeCopy` function does).
+
+Note the `glib-compile-schemas "$APPDIR/usr/share/glib-2.0/schemas"` line: GLib requires compiled (and up to date) schemas to work properly.
+
+As you can see, set the `UPDATE_INFORMATION` variable to allow users to update the AppImage later.
+
+#### Add AppRun
+
+At last but not least, an **AppRun** script is required to export environment variables. Take care of this part, because you will have issues if you try to access a file outside AppImage (e.g. your application tries to read data on host file system instead of the AppDir). You can find an example of AppRun file [here](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/run_appimage.sh).
+
+Notables points for the AppRun script:
+- set `GTK_THEME` to Adwaita: user theme can be broken if GTK version on user machine is newer than build machine;
+- generate GTK IM modules and GDK pixbuf modules files, because these files use absolute paths so they are known only at run time.
+
+#### Debug AppImage
+
+Put `set -x` at the top of your AppRun script to trace commands.
+
+Also you can start your binary with GDB to understand why the application crashes (remember to build your application with debug symbols). Look the backtrace on crash (type `bt` in GDB), it can be useful to understand the root cause of a problem.
+
+##### Limitations
+
+1. You can not use `pkexec` from AppImage, because the root user is not allowed to access to the FUSE mount point (but it works if you extract the AppImage with `--appimage-extract` and you run the extracted AppRun file).
+2. GTK crashes when Wayland backend is used, hence the `GDK_BACKEND=x11` in AppRun.
