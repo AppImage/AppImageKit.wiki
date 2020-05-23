@@ -1,6 +1,13 @@
+# Overview
+
+- [Bundle from a RPM package (Transmission)](#bundle-from-a-rpm-package-transmission)
+- [Standalone AppRun (Pitivi)](#standalone-apprun-pitivi)
+
+## Bundle from a RPM package (Transmission)
+
 Use this to bundle a simple GTK app:
 
-```
+```bash
 #!/bin/bash
 
 function make_dirs {
@@ -60,10 +67,14 @@ get_assistant
 make_appdir "${APPNAME}" "${VERSION}"
 ```
 
+***
+
+## Standalone AppRun (Pitivi)
+
 The following is likely outdated, but has been used once to bundle Pitivi and the entire GTK stack:
 
-```
-#!/bin/sh
+```bash
+#!/bin/bash
 
 # Base environment variables
 export LD_LIBRARY_PATH=${APPDIR}/lib:${LD_LIBRARY_PATH}
