@@ -158,6 +158,8 @@ As you can see, set the `UPDATE_INFORMATION` variable to allow users to update t
 
 At last but not least, an **AppRun** script is required to export environment variables. Take care of this part, because you will have issues if you try to access a file outside AppImage (e.g. your application tries to read data on host file system instead of the AppDir). You can find an example of AppRun file [here](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/run_appimage.sh).
 
+Check for **Environment variables** section on [GTK+ official documentation](https://developer.gnome.org/gtk3/stable/gtk-running.html).
+
 Notables points for the AppRun script:
 - set `GTK_THEME` to Adwaita: user theme can be broken if GTK version on user machine is newer than build machine;
 - generate GTK IM modules and GDK pixbuf modules files, because these files use absolute paths so they are known only at run time.
