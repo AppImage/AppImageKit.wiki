@@ -122,7 +122,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| LibreOffice start time ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html)) | 3 seconds | 7 seconds | 13 seconds |
+| LibreOffice start time ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html)) | 3 seconds | 13 seconds | 7 seconds |
 
 ### Package Format
 
