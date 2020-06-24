@@ -4,6 +4,7 @@ Already publishing official AppImage
 
 | Commercial  | Libre Graphics | Comment |
 | ------------- | ------------- | ------------- |
+| Photoshop  | [PhotoGIMP](https://github.com/sudo-give-me-coffee/PhotoGIMP)  |  |
 | Illustrator  | [Inkscape](https://inkscape.org/de/release/inkscape-master/gnulinux/appimage/dl/)  | LGM 2019 |
 | InDesign  | [Scribus](https://gitlab.com/scribus/scribus/pipelines)  | LGM 2019 |
 | Painter  | [Krita](https://krita.org/en/download/krita-desktop/)  | LGM 2019 |
