@@ -10,12 +10,13 @@ Already publishing official AppImage
 | Painter  | [Krita](https://krita.org/en/download/krita-desktop/)  | LGM 2019 |
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/)  |   |
 | PhotoFiltre | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
-| Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | LGM 2019 |
+| FontLab, Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | LGM 2019 |
 | GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
 | Lightroom | [RawTherapee](https://rawtherapee.com/) | |
-| Quite Imposing | [Laidout](https://github.com/Laidout/laidout/releases/tag/continuous)  | LGM 2019 |
-| Autodesk Fusion 360 | [FreeCAD](https://www.freecadweb.org/downloads.php)  |  |
+| Quite Imposing | [Laidout](https://github.com/Laidout/laidout/releases/tag/continuous) | LGM 2019 |
+| Autodesk Fusion 360 | [FreeCAD](https://www.freecadweb.org/downloads.php), [Onshape](https://www.onshape.com/) |  |
+| LEGO Digital Designer, MLCAD, Stud.io | [LeoCAD](https://gitlab.com/leozide/leocad/releases), [LPub3D](https://github.com/trevorsandy/lpub3d/releases/) | [AWESOME-LDraw](https://github.com/Symbian9/AWESOME-LDraw) |
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
 
@@ -30,6 +31,4 @@ Other substitutes
 
 | Commercial/Freeware Proprietary | Substitute | Comment |
 | ------------- | ------------- | ------------- |
-| Fusion 360  | [FreeCAD](https://github.com/FreeCAD/FreeCAD/releases), [Onshape](https://www.onshape.com/)  |  |
 | Font Folio, Typekit | [Libre Font Foundries](https://gitlab.com/raphaelbastide/libre-foundries) |  |
-| LEGO Digital Designer, MLCAD, Stud.io | [LeoCAD](https://gitlab.com/leozide/leocad/releases), [LPub3D](https://github.com/trevorsandy/lpub3d/releases/) | [AWESOME-LDraw](https://github.com/Symbian9/AWESOME-LDraw) |
