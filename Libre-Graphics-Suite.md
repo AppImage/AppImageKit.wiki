@@ -2,7 +2,7 @@
 
 Already publishing official AppImage
 
-| Commercial  | Libre Graphics | Comment |
+| Commercial/Freeware Proprietary | Libre Graphics | Comment |
 | ------------- | ------------- | ------------- |
 | Photoshop  | [PhotoGIMP](https://github.com/sudo-give-me-coffee/PhotoGIMP)  |  |
 | Illustrator  | [Inkscape](https://inkscape.org/de/release/inkscape-master/gnulinux/appimage/dl/)  | LGM 2019 |
@@ -19,7 +19,7 @@ Already publishing official AppImage
 
 Not publishing official AppImage yet (but 3rd-party AppImage available)
 
-| Commercial  | Libre Graphics | Comment |
+| Commercial/Freeware Proprietary | Libre Graphics | Comment |
 | ------------- | ------------- | ------------- |
 | Photoshop  | [GIMP](https://appimage.github.io/GIMP/)  | LGM 2019 |
 | Dimension  | [Blender](https://store.kde.org/p/1169218/)  | LGM 2019 |
@@ -28,7 +28,8 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 
 Other substitutes
 
-| Commercial  | Substitute | Comment |
+| Commercial/Freeware Proprietary | Substitute | Comment |
 | ------------- | ------------- | ------------- |
 | Fusion 360  | [FreeCAD](https://github.com/FreeCAD/FreeCAD/releases), [Onshape](https://www.onshape.com/)  |  |
 | Font Folio, Typekit | [Libre Font Foundries](https://gitlab.com/raphaelbastide/libre-foundries) |  |
+| Bricksmith, LEGO Digital Designer, MLCAD, Stud.io | [LeoCAD](https://gitlab.com/leozide/leocad/releases), [LPub3D](https://github.com/trevorsandy/lpub3d/releases/) | [AWESOME-LDraw](https://github.com/Symbian9/AWESOME-LDraw) |
