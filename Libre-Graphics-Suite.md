@@ -33,3 +33,4 @@ Other substitutes
 | Commercial/Freeware Proprietary | Substitute | Comment |
 | ------------- | ------------- | ------------- |
 | Font Folio, Typekit | [Libre Font Foundries](https://gitlab.com/raphaelbastide/libre-foundries) |  |
+| SmartGit | [Guitar](https://github.com/soramimi/Guitar/releases), [GitQlient](https://github.com/francescmm/GitQlient/releases) |  |
