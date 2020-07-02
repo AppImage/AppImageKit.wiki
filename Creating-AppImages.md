@@ -1,4 +1,4 @@
-# Contgratulations, you found a broken link
+# Congratulations, you found a broken link
 
 
 Unfortunately this page keeps getting vandalized.
