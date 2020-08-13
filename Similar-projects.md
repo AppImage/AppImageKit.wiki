@@ -90,12 +90,12 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Earliest OpenSUSE Supported              | OpenSUSE 11.3                            | Leap 42.2                                | Leap 42.1                                |
 | Earliest Fedora Supported                | Fedora 12                                | Fedora 24                                | Fedora 23                                |
 | Earliest Debian Supported                | Debian 6                                 | Debian 9                                 | Debian 9                                 |
-| Earliest CentOS Supported                | CentOS 6                                 |                                  | CentOS 7                                 |
-| Runs on Ubuntu out-of-the-box            | ✅  Yes                                      | ✅  Yes                                      | tbc                                      |
-| Runs on OpenSUSE out-of-the-box          | ✅  Yes | tbc                                      | tbc                                      |
-| Runs on Fedora out-of-the-box            | ✅  Yes                                      | tbc                                      | ✅  Yes                                      |
-| Runs on Debian out-of-the-box            | ✅  Yes                                      | tbc                                      | tbc                                      |
-| Runs on CentOS out-of-the-box            | ✅  Yes                                      | :x: No                                       | ✅  Yes               |
+| Earliest CentOS Supported                | CentOS 6                                 | CentOS 7.6                               | CentOS 7                                 |
+| Runs on Ubuntu out-of-the-box            | ✅  Yes                                  | ✅  Yes                                      | tbc                                      |
+| Runs on OpenSUSE out-of-the-box          | ✅  Yes                                  | :x: No                                   | tbc                                      |
+| Runs on Fedora out-of-the-box            | ✅  Yes                                  | :x: No                                      | ✅  Yes                                      |
+| Runs on Debian out-of-the-box            | ✅  Yes                                  | :x: No                                      | tbc                                      |
+| Runs on CentOS out-of-the-box            | ✅  Yes                                  | :x: No                                       | ✅  Yes               |
 | Live systems (e.g., Live ISO, Live USB, Live CD, Live network boot) | ✅  Full                                     | ⚠️ Partial (starting with 18.04, but it is limited by a kernel limitation and "a pain to work with, we spend almost zero time with that" according to a Canonical developer)  | ⚠️ [Partial](https://github.com/flatpak/flatpak.github.io/issues/303) (Session must be restarted for exports to be picked up)|
 | Can run on Chrome OS (Crostini)            | ✅  Yes (Chrome OS 73)  | ✅  Yes (Chrome OS 73)                                       | ✅  Yes  |
 
@@ -106,7 +106,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Independent from any particular distribution maker | ✅  Yes (a community project)                | :x: No (a Canonical initiative) | :x: No (a Red Hat initiative) |
 | Not linked to any dominant company’s business case | ✅  Yes                                      | :x: No (central to Canonical’s business) | :x: No                                       |
 | Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | ✅  Yes                                      | :x: No                                       | :x: No                                       |
-| Made to empower application developers and end users | ✅  Yes                                      | :x: No (application developers needing special permissions must pay Canonical) | ✅  Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
+| Made to empower application developers and end users | ✅  Yes                                      | ✅  Yes [[1](https://snapcraft.io/)] | ✅  Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
 | Working to unify the Desktop Linux Platform rather than continuing to split the user base into different distribution ecosystems | ✅  Yes (by [pointing out the core issues](https://github.com/AppImage/AppImageKit/wiki/Desktop-Linux-Platform-Issues) that need to be solved together) | :x: No (effectively placing another distribution's base snap over the underlying distribution) | :x: No (effectively placing a Yocto distribution over whatever underlying distribution) |
 
 ### Application Size
@@ -115,8 +115,8 @@ $ flatpak install --user flathub org.gimp.GIMP
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Application storage on disk remains compressed at all times |✅  yes | ✅  yes | :x: No (server-side is compressed, client-side is not) [[1](https://ostree.readthedocs.io/en/latest/manual/formats/)] |                                            |                                       |
 | Applications use much less disk space than "traditionally installed" ones | ✅  yes | ✅  yes | tbd |
-| **Example:** LibreOffice download size ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html))| ~248 MByte | 519 MByte | 543 MByte |
-| Before downloading, know exactly the size to be downloaded and stored on disk | ✅  Yes (One app = one file) | (tbc) | :x: [Can only estimate worst case due to de-duplication](https://twitter.com/Sesivany/status/1084022663402713088) |
+| **Example:** LibreOffice download size ([source](http://www.ubuntubuzz.com/2019/06/comparing-libreoffice-62-versions-appimage-flatpak-snap.html))| ~248 MByte | 463 MByte [July 2020 update] | 543 MByte |
+| Before downloading, know exactly the size to be downloaded and stored on disk | ✅  Yes (One app = one file) | :x: No [Does not take platform snaps into account [[1](https://forum.snapcraft.io/t/get-snap-package-and-dependencies-size-before-installing/19135/3?u=galgalesh)]] | :x: [Can only estimate worst case due to de-duplication](https://twitter.com/Sesivany/status/1084022663402713088) |
 
 ### Execution speed
 
@@ -129,14 +129,14 @@ $ flatpak install --user flathub org.gimp.GIMP
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Contributors do not need to sign a CLA | ✅  Yes                                      | :x: No                       | ✅  Yes                                      |
-| File format is standardized through an official standards body | :x: No (but interested in it once the format is stabilized) | :x: No                                       | :x: No (although experimental OCI support exists) |
-| Conceptually inspired by                 | [macOS .app](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/BundleTypes/BundleTypes.html#//apple_ref/doc/uid/10000123i-CH101-SW1) inside [.dmg](https://en.wikipedia.org/wiki/Apple_Disk_Image) (tracing back to NeXT); [Rox AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) | [klik](https://www.linux.com/news/one-click-installation-klik)? (former name of AppImage) | [klik](https://www.linux.com/news/one-click-installation-klik) (former name of AppImage) |
+| File format is standardized through an official standards body | :x: No (but interested in it once the format is stabilized) | ✅  Yes (Created by the Snap format TOB[[1](https://medium.com/elementaryos/weve-joined-the-snap-format-tob-e1e46968faef)])                                      | :x: No (although experimental OCI support exists) |
+| Conceptually inspired by                 | [macOS .app](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/BundleTypes/BundleTypes.html#//apple_ref/doc/uid/10000123i-CH101-SW1) inside [.dmg](https://en.wikipedia.org/wiki/Apple_Disk_Image) (tracing back to NeXT); [Rox AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) | [Click](https://manpages.ubuntu.com/manpages/bionic/man1/click.1.html) (Ubuntu Touch packages) | [klik](https://www.linux.com/news/one-click-installation-klik) (former name of AppImage) |
 
 ### Adoption
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Number of available GUI or CLI applications (non-web) | 862 as of 10.05.2019 [[1](https://appimage.github.io)]<br>_(Older figures at [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages))_ | ~2437 as of 2018.10.06 <br>_(only counting x86_64, subtracting 'hello world' test apps)_                                      | 697 apps on Flathub as of 2019-12-09 |
+| Number of available GUI or CLI applications (non-web) | 862 as of 10.05.2019 [[1](https://appimage.github.io)]<br>_(Older figures at [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages))_ | +6400 as of 6-08-2020[[1](https://ubuntu.com/blog/infographic-ubuntu-from-2004-to-20-04-lts)]  | 697 apps on Flathub as of 2019-12-09 |
 | Brand-name commercial application vendors using the format | [Adobe](https://github.com/adobe/cryptr), [IBM](https://www.ibm.com/us-en/marketplace/ibm-db2-direct-and-developer-editions), [KDAB](https://github.com/KDAB/hotspot/releases), [Microsoft](https://github.com/PowerShell/PowerShell/releases), [Prusa](https://prusacontrol.org/), [Ultimaker](https://ultimaker.com/en/products/ultimaker-cura), ... | [Microsoft](https://snapcraft.io/azure-cli), [Spotify](https://snapcraft.io/spotify), [Slack](https://snapcraft.io/slack), [JetBrains](https://snapcraft.io/search?category=&q=jetbrains), [Skype](https://snapcraft.io/skype), [nodesource](https://snapcraft.io/node), ...                                   | [Xamarin](https://download.mono-project.com/repo/monodevelop.flatpakref) |
 | Built into third-party application development tools | electron-builder                         | electron-builder                                      | GNOME Builder                            |
 | Developed since                          | 2004 (then called [klik](https://www.linux.com/news/one-click-installation-klik)) | 2010 (predecessor called Click Packages) | 2013 (predecessors called [Glick](https://people.gnome.org/~alexl/glick/) [Glick2](https://people.gnome.org/~alexl/glick2/), and [xdg-app](https://github.com/alexlarsson/xdg-app)) |
