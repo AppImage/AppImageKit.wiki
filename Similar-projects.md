@@ -290,15 +290,19 @@ Like AppImages, upstream application authors can host their apps for download wi
 
 There are 2 sample applications available for download. The applications are not packaged by the upstream application authors.
 
-## Snappy
+## Snap
 
 (Canonical)
 
-Now claimed by Canonical to be cross-distro, but appears to be mainly a frontend to a central App Store with Canonical as the gatekeeper and ubuntu-core as a required runtime (note that, with the implementation of [base snaps](https://forum.snapcraft.io/t/introducing-base-snaps/381), the core will be just snapd and basic tools and there will be a base on top which can be based on any distro).
+Snap is a cross-distro packaging format created by Canonical. Packages are hosted on Canonical's [Snap Store](https://snapcraft.io/store).
 
-Snappy appears to be about ensuring Canonical control first and foremost. A Contributor License Agreement (CLA) needs to be signed to contribute. The Canonical store seems to have a pre-eminent, centralistic place in the Snappy ecosystem. While Canonical claims everyone can operate a store, each device is allowed to have one store only. Also, everything is supposed to run "confined" by the system.
+Snaps run in a sandbox with access to a [base snap](https://snapcraft.io/docs/base-snaps) for core libraries like `glibc` and access to optional "Platform snaps" for frameworks like KDE, GTK and Wine. "Classic" confined applications also have access to the host system this is commonly used for development tools such as IDE's so they can use compilers from the host system.
 
-In contrast, AppImage is designed as a de-central system which gives all the power to application authors and end users, with no central intermediaries in between.
+Snap is designed so [each device only connects to a single store](https://merlijn.sebrechts.be/blog/2020-08-02-why-one-snap-store/), although anyone can run such a store.
+
+The main Snap Store is not curated: anyone can publish any application in the Snap Store. Applications only get limited access to the host system by default, however. Publishers can ask users for additional permissions or go through a [formal process](https://snapcraft.io/docs/permission-requests) to get more permissions by default. Regardless of the sandbox, Canonical advises to only install snaps from publishers you trust.
+
+In contrast to Snap, AppImage is designed as a de-central system which gives all the power to application authors and end users, with no central intermediaries in between.
 
 ## Autopackage
 
