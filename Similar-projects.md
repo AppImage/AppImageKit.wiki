@@ -128,9 +128,14 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Contributors do not need to sign a CLA | ✅  Yes                                      | :x: No                       | ✅  Yes                                      |
 | File format is standardized through an official standards body | :x: No (but interested in it once the format is stabilized) | ✅  Yes (Created by the Snap format TOB[[1](https://medium.com/elementaryos/weve-joined-the-snap-format-tob-e1e46968faef)])                                      | :x: No (although experimental OCI support exists) |
 | Conceptually inspired by                 | [macOS .app](https://developer.apple.com/library/content/documentation/CoreFoundation/Conceptual/CFBundles/BundleTypes/BundleTypes.html#//apple_ref/doc/uid/10000123i-CH101-SW1) inside [.dmg](https://en.wikipedia.org/wiki/Apple_Disk_Image) (tracing back to NeXT); [Rox AppDir](http://rox.sourceforge.net/desktop/AppDirs.html) | [Click](https://manpages.ubuntu.com/manpages/bionic/man1/click.1.html) (Ubuntu Touch packages) | [klik](https://www.linux.com/news/one-click-installation-klik) (former name of AppImage) |
+
+### Project Codebase
+
+| **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
+| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| Contributors do not need to sign a CLA | ✅  Yes                                      | :x: No                       | ✅  Yes                                      |
 
 ### Adoption
 
