@@ -80,7 +80,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
 | Update mechanism                         | [AppImageUpdate](https://github.com/AppImage/AppImageUpdate) | From Repo                                | From Repo                                |
 | Binary delta updates | ✅  Yes (using zsync with no need to generate deltas in advance) | ✅  Yes (Only if using a private server-side service that needs to generate the deltas) | ✅  Yes (using OSTree to provide atomic updates)                       |
-| Applications can be self-updating        | ✅  Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | ⚠️ If snapd is installed | ⚠️ If Flatpak is installed |
+| Applications can be self-updating        | ✅  Yes ([using embedded information](https://github.com/AppImage/AppImageSpec/blob/master/draft.md#update-information))  | ✅  Yes | ✅  Yes |
 
 ### Linux Distribution Support
 
@@ -91,7 +91,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Earliest Fedora Supported                | Fedora 12                                | Fedora 24                                | Fedora 23                                |
 | Earliest Debian Supported                | Debian 6                                 | Debian 9                                 | Debian 9                                 |
 | Earliest CentOS Supported                | CentOS 6                                 | CentOS 7.6                               | CentOS 7                                 |
-| Runs on Ubuntu out-of-the-box            | ✅  Yes                                  | ✅  Yes                                      | tbc                                      |
+| Runs on Ubuntu out-of-the-box            | ✅  Yes                                  | ✅  Yes                                      | :x: No                                      |
 | Runs on OpenSUSE out-of-the-box          | ✅  Yes                                  | :x: No                                   | tbc                                      |
 | Runs on Fedora out-of-the-box            | ✅  Yes                                  | :x: No                                      | ✅  Yes                                      |
 | Runs on Debian out-of-the-box            | ✅  Yes                                  | :x: No                                      | tbc                                      |
