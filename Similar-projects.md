@@ -23,28 +23,45 @@ The purpose of this table is _not_ to show that AppImage is "better" than the ot
 
 ### General
 
-| **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
-| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Desktop GUI apps                         | ✅ Yes                                      | ✅  Yes                                      | ✅  Yes                                      |
-| Terminal CLI tools                       | ✅  Yes                                      | ✅  Yes                                      | ✅  Yes (with App ID aliases if you edit PATH)[[1](https://github.com/flatpak/flatpak/releases/tag/0.10.2)]                                       |
-| Server processes                         | ✅  Yes                                      | ✅  Yes                                      | ⚠️ Possible but not main goal [[1](https://flatpak.org/faq/#Can_Flatpak_be_used_on_servers_too_)]                                      |
-| Correct Application Theming              | ✅  Yes (if done correctly)                  | ✅ Yes (if the current system theme has been Snapped) [[1](https://www.omgubuntu.co.uk/2020/06/change-snap-app-theme)]            | ✅  Yes (if current system theme has been Flatpak'ed) [[1](https://youtu.be/gJVKypMwJYI?t=6m20s)] [[2](http://www.omgubuntu.co.uk/2017/05/flatpak-theme-issue-fix)] [[3](https://github.com/flatpak/flatpak/issues/114)]                                         |
-| Libraries / Dependencies                | Base system or bundled with appimage    | Base system, base snap, platform snap ([KDE](https://snapcraft.io/kde-frameworks-5-qt-5-14-core18), [GNOME](https://snapcraft.io/gnome-3-34-1804), [Wine](https://snapcraft.io/wine-platform-5-stable), ..) or bundled with Snap.                       | Freedesktop, GNOME, KDE main [runtimes](http://docs.flatpak.org/en/latest/available-runtimes.html) or bundled                                    
-| Corporate backing                | Community project not driven by a single company. But AppImages are produced by many large and small companies including IBM, KDAB, Microsoft, Prusa Research, Ultimaker | A single company: Canonical                                      | Multiple companies: Endless, Red Hat, Codethink, Igalia 
+| **Feature**                          | **AppImage**              | **Snap**                                 | **Flatpak**       |
+| ------------------------------------ | ------------------------- | ---------------------------------------- | ----------------- |
+| Package desktop GUI apps             | ✅ Yes                    | ✅  Yes                                   | ✅  Yes           |
+| Package terminal CLI tools           | ✅  Yes                   | ✅  Yes                                   | ✅  Yes (with App ID aliases if you edit PATH)[[1](https://github.com/flatpak/flatpak/releases/tag/0.10.2)]  |
+| Package server processes             | ✅  Yes                   | ✅  Yes                                   | ⚠️ Possible but not main goal [[1](https://flatpak.org/faq/#Can_Flatpak_be_used_on_servers_too_)]                                      |
+| Package system services              | :x: No                    | ✅  Yes [[1](https://snapcraft.io/pulseaudio)] | :x: No                                      |
+| Package kernels                      | :x: No                    | ✅  Yes [[1](https://snapcraft.io/pi2-kernel)] | :x: No   |
+| Correct Application Theming          | ✅  Yes (if done correctly) | ✅  Yes (if the current system theme has been Snapped) [[1](https://www.omgubuntu.co.uk/2020/06/change-snap-app-theme)]     | ✅  Yes (if current system theme has been Flatpak'ed) [[1](https://youtu.be/gJVKypMwJYI?t=6m20s)] [[2](http://www.omgubuntu.co.uk/2017/05/flatpak-theme-issue-fix)] [[3](https://github.com/flatpak/flatpak/issues/114)]                                         |
+| Using libraries and dependencies     | From base system or bundled with appimage  | From base system, [base snap](https://snapcraft.io/docs/base-snaps), platform snap ([KDE](https://snapcraft.io/kde-frameworks-5-qt-5-14-core18), [GNOME](https://snapcraft.io/gnome-3-34-1804), [Wine](https://snapcraft.io/wine-platform-5-stable), ..) or bundled with Snap                       | From Freedesktop, GNOME, KDE main [runtimes](http://docs.flatpak.org/en/latest/available-runtimes.html) or bundled with Flatpak |
+| Corporate backing                | :x:  No (Community project) | ✅  Yes (Canonical) | ✅  Yes (Endless, Red Hat) |
+
+### Adoption
+
+| **Feature**                              | **AppImage**                             | **Snap**         | **Flatpak**  |
+| ---------------------------------------- | ---------------------------------------- | ---------------- | ------------ |
+| Number of applications in main store     | 862 (2019-05-10 [[1](https://appimage.github.io)] [history](https://github.com/AppImage/AppImageKit/wiki/AppImages)) | +6400 (2020-08-06 [[1](https://ubuntu.com/blog/infographic-ubuntu-from-2004-to-20-04-lts)])  | 697 (2019-12-09) |
+| Brand-name commercial application vendors using the format | [Adobe](https://github.com/adobe/cryptr), [IBM](https://www.ibm.com/us-en/marketplace/ibm-db2-direct-and-developer-editions), [KDAB](https://github.com/KDAB/hotspot/releases), [Microsoft](https://github.com/PowerShell/PowerShell/releases), [Prusa](https://prusacontrol.org/), [Ultimaker](https://ultimaker.com/en/products/ultimaker-cura), ... | [Microsoft](https://snapcraft.io/azure-cli), [Spotify](https://snapcraft.io/spotify), [Slack](https://snapcraft.io/slack), [JetBrains](https://snapcraft.io/search?category=&q=jetbrains), [Skype](https://snapcraft.io/skype), [nodesource](https://snapcraft.io/node), ...                                   | [Xamarin](https://download.mono-project.com/repo/monodevelop.flatpakref), Codethink, Igalia, ... |
+| Built into third-party application development tools | electron-builder   | electron-builder, GNOME Builder  | GNOME Builder   |
+
 
 ### Usability
+
 **AppImage**
 Download from site, then drag-and-drop a single file in the file manager to desired installation location.
 
 ![drag-and-drop](https://user-images.githubusercontent.com/2480569/44744383-926a9200-aaf4-11e8-887e-3efba3170581.gif)
 
 **Snap**
+
+Install via distribution app store (supported out of the box on Ubuntu, Zorin OS, KDE Neon, ..) or via CLI:
+
 ```
-$ sudo snap install gimp
+$ snap install gimp
 ```   
 
 **Flatpak**
-Search for then click install in EndlessOS' version of GNOME Software, or use the CLI:
+
+Install via distribution app store (supported out of the box on Fedora, EndlessOS, ..) or via CLI:
+
 ```
 $ flatpak install --user flathub org.gimp.GIMP
 ```                                      
@@ -137,17 +154,9 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 ### Project Codebase
 
-| **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
-| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Contributors do not need to sign a CLA | ✅  Yes                                      | :x: No                       | ✅  Yes                                      |
-
-### Adoption
-
-| **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
-| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Number of available GUI or CLI applications (non-web) | 862 as of 10.05.2019 [[1](https://appimage.github.io)]<br>_(Older figures at [AppImages Wiki](https://github.com/AppImage/AppImageKit/wiki/AppImages))_ | +6400 as of 6-08-2020[[1](https://ubuntu.com/blog/infographic-ubuntu-from-2004-to-20-04-lts)]  | 697 apps on Flathub as of 2019-12-09 |
-| Brand-name commercial application vendors using the format | [Adobe](https://github.com/adobe/cryptr), [IBM](https://www.ibm.com/us-en/marketplace/ibm-db2-direct-and-developer-editions), [KDAB](https://github.com/KDAB/hotspot/releases), [Microsoft](https://github.com/PowerShell/PowerShell/releases), [Prusa](https://prusacontrol.org/), [Ultimaker](https://ultimaker.com/en/products/ultimaker-cura), ... | [Microsoft](https://snapcraft.io/azure-cli), [Spotify](https://snapcraft.io/spotify), [Slack](https://snapcraft.io/slack), [JetBrains](https://snapcraft.io/search?category=&q=jetbrains), [Skype](https://snapcraft.io/skype), [nodesource](https://snapcraft.io/node), ...                                   | [Xamarin](https://download.mono-project.com/repo/monodevelop.flatpakref) |
-| Built into third-party application development tools | electron-builder                         | electron-builder                                      | GNOME Builder                            |
+| **Feature**                              | **AppImage**                 | **Snap**                           | **Flatpak**    |
+| ---------------------------------------- | ---------------------------- | ---------------------------------- | -------------- |
+| Contributors do not need to sign a CLA   | ✅  Yes                      | :x: No                             | ✅  Yes        |
 | Developed since                          | 2004 (then called [klik](https://www.linux.com/news/one-click-installation-klik)) | 2010 (predecessor called Click Packages) | 2013 (predecessors called [Glick](https://people.gnome.org/~alexl/glick/) [Glick2](https://people.gnome.org/~alexl/glick2/), and [xdg-app](https://github.com/alexlarsson/xdg-app)) |
 
 ## RISC OS, NeXTStep, Mac OS X, macOS, iOS
