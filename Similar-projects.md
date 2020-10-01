@@ -128,7 +128,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 | Not linked to any dominant company’s business case | ✅  Yes                                      | :x: No (central to Canonical’s business) | :x: No                                       |
 | Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | ✅  Yes                                      | :x: No                                       | :x: No                                       |
 | Made to empower application developers and end users | ✅  Yes                                      | ✅  Yes [[1](https://snapcraft.io/)] | ✅  Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
-| Working to unify the Desktop Linux Platform rather than continuing to split the user base into different distribution ecosystems | ✅  Yes (by [pointing out the core issues](https://github.com/AppImage/AppImageKit/wiki/Desktop-Linux-Platform-Issues) that need to be solved together) | :x: No (effectively placing another distribution's base snap over the underlying distribution) | :x: No (effectively placing a Yocto distribution over whatever underlying distribution) |
+| Working to unify the Desktop Linux Platform rather than continuing to split the user base into different distribution ecosystems | ✅  Yes (by [pointing out the core issues](https://gitlab.com/probono/platformissues) that need to be solved together) | :x: No (effectively placing another distribution's base snap over the underlying distribution) | :x: No (effectively placing a Yocto distribution over whatever underlying distribution) |
 
 ### Application Size
 
