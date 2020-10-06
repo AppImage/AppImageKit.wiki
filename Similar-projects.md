@@ -70,7 +70,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Not required. Optional to the packager. | ✅  Yes                                      | ✅  Yes (if snap was built and approved to use 'classic' confinement) [[1](https://docs.snapcraft.io/reference/confinement)] [[2](https://youtu.be/WQ9LSZ7_6QM?t=1h10m52s)]                                      | :x: No                                       |
+| Can run without sandboxing | ✅  Yes (Not required. Optional to the packager.)                                     | ✅  Yes (if snap was built and approved to use 'classic' confinement) [[1](https://docs.snapcraft.io/reference/confinement)] [[2](https://youtu.be/WQ9LSZ7_6QM?t=1h10m52s)]                                      | :x: No (Limiting application access's by design)                                      |
 | Can be used with different sandboxes   | ✅  Yes (e.g. [Firejail](https://github.com/netblue30/firejail) [[1](https://firejail.wordpress.com/documentation-2/appimage-support/)], AppArmor [[2](https://github.com/netblue30/firejail/commit/1738bbf7181d6c3b6d9f82bfa5b3f6d21ad503c3)], [Bubblewrap](https://github.com/projectatomic/bubblewrap)) | :x: No (is tightly coupled to [AppArmor](https://en.wikipedia.org/wiki/AppArmor))       | :x: No (is tightly coupled to [Bubblewrap](https://github.com/projectatomic/bubblewrap)) |
 
 ### Application Installation / Execution
