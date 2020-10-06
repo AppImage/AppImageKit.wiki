@@ -70,7 +70,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Can run without sandboxing      | ✅  Yes                                      | ✅  Yes (if snap was built and approved to use 'classic' confinement) [[1](https://docs.snapcraft.io/reference/confinement)] [[2](https://youtu.be/WQ9LSZ7_6QM?t=1h10m52s)]                                      | :x: No                                       |
+| Not required. Optional to the packager. | ✅  Yes                                      | ✅  Yes (if snap was built and approved to use 'classic' confinement) [[1](https://docs.snapcraft.io/reference/confinement)] [[2](https://youtu.be/WQ9LSZ7_6QM?t=1h10m52s)]                                      | :x: No                                       |
 | Can be used with different sandboxes   | ✅  Yes (e.g. [Firejail](https://github.com/netblue30/firejail) [[1](https://firejail.wordpress.com/documentation-2/appimage-support/)], AppArmor [[2](https://github.com/netblue30/firejail/commit/1738bbf7181d6c3b6d9f82bfa5b3f6d21ad503c3)], [Bubblewrap](https://github.com/projectatomic/bubblewrap)) | :x: No (is tightly coupled to [AppArmor](https://en.wikipedia.org/wiki/AppArmor))       | :x: No (is tightly coupled to [Bubblewrap](https://github.com/projectatomic/bubblewrap)) |
 
 ### Application Installation / Execution
@@ -124,9 +124,9 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Independent from any particular distribution maker | ✅  Yes (a community project)                | :x: No (a Canonical initiative) | :x: No (a Red Hat initiative) |
+| Independent from any particular distribution maker | ✅  Yes (a community project)                | :x: No (a Canonical initiative) | ✅  Yes (a community project) |
 | Not linked to any dominant company’s business case | ✅  Yes                                      | :x: No (central to Canonical’s business) | :x: No                                       |
-| Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | ✅  Yes                                      | :x: No                                       | :x: No                                       |
+| Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | ✅  Yes                                      | :x: No                                       | ✅  Yes ([Everyone can host his / her own repo](https://docs.flatpak.org/en/latest/hosting-a-repository.html))    |
 | Made to empower application developers and end users | ✅  Yes                                      | ✅  Yes [[1](https://snapcraft.io/)] | ✅  Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
 | Working to unify the Desktop Linux Platform rather than continuing to split the user base into different distribution ecosystems | ✅  Yes (by [pointing out the core issues](https://gitlab.com/probono/platformissues) that need to be solved together) | :x: No (effectively placing another distribution's base snap over the underlying distribution) | :x: No (effectively placing a Yocto distribution over whatever underlying distribution) |
 
