@@ -124,7 +124,7 @@ $ flatpak install --user flathub org.gimp.GIMP
 
 | **Feature**                              | **AppImage**                             | **Snap**                                 | **Flatpak**                              |
 | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
-| Independent from any particular distribution maker | ✅  Yes (a community project)                | :x: No (a Canonical initiative) | ✅  Yes (a community project) |
+| Independent from any particular distribution maker | ✅  Yes (a community project)                | :x: No (a Canonical initiative) | ✅  Yes ([a community project](https://flatpak.org/about/)) |
 | Not linked to any dominant company’s business case | ✅  Yes                                      | :x: No (central to Canonical’s business) | :x: No                                       |
 | Made to decrease distributions’ influence on the desktop Linux ecosystem as central gatekeepers | ✅  Yes                                      | :x: No                                       | ✅  Yes ([Everyone can host his / her own repo](https://docs.flatpak.org/en/latest/hosting-a-repository.html))    |
 | Made to empower application developers and end users | ✅  Yes                                      | ✅  Yes [[1](https://snapcraft.io/)] | ✅  Yes [[1](http://docs.flatpak.org/en/latest/introduction.html)]                                      |
