@@ -8,7 +8,7 @@ Already publishing official AppImage
 | Illustrator  | [Inkscape](https://inkscape.org/de/release/inkscape-master/gnulinux/appimage/dl/)  | LGM 2019 |
 | InDesign  | [Scribus](https://gitlab.com/scribus/scribus/pipelines)  | LGM 2019 |
 | Painter  | [Krita](https://krita.org/en/download/krita-desktop/)  | LGM 2019 |
-| Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/)  |   |
+| Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/), [Shotcut](https://shotcut.org/) |   |
 | PhotoFiltre | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
 | [XnView MP](https://www.xnview.com/en/xnviewmp/) | (TBA) | |
 | FontLab, Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | LGM 2019 |
