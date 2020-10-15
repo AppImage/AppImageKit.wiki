@@ -10,7 +10,6 @@ Already publishing official AppImage
 | Painter  | [Krita](https://krita.org/en/download/krita-desktop/)  | LGM 2019 |
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/), [Shotcut](https://shotcut.org/) |   |
 | PhotoFiltre | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
-| [XnView MP](https://www.xnview.com/en/xnviewmp/) | (TBA) | |
 | FontLab, Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | LGM 2019 |
 | GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
