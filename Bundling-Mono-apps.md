@@ -2,6 +2,13 @@
 
 [.NET Core AppImage example](https://github.com/ppy/osu-deploy/blob/697a49e9602502a2b7a899c0dff5383f6512d5d2/Program.cs#L207-L243) - Example of how to deploy .NET Core (Mono) applications as an AppImage using `dotnet publish -f netcoreapp3.1 -r linux-x64` from within a `.cs` program.
 
+
+Especially check out `/p:PublishSingleFile=true`:
+
+```
+dotnet publish -r linux-x64 /p:PublishSingleFile=true
+```
+
 # Using mkbundle.exe
 
 The official way to produce portable bundles of Mono/Ximian applications seems to be `mkbundle.exe`, a tool that comes with Mono that converts "[assemblies](https://msdn.microsoft.com/en-us/library/ms973231.aspx)" (non-native exe and dll files) to native Linux executables. The result can then be put into an AppImage, along with resources such as shared libraries (including Mono ones), icons, and such.
