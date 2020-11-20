@@ -42,6 +42,7 @@ sudo apt install libfuse2:armhf
 
 For example, on __Clear Linux OS__:
 
+_This may be a bug, please see https://github.com/clearlinux/distribution/issues/273_
 ```
 sudo su
 mkdir -p /etc/modules-load.d/
@@ -49,7 +50,14 @@ echo "fuse" > /etc/modules-load.d/fuse.conf
 reboot
 ```
 
-This may be a bug, please see https://github.com/clearlinux/distribution/issues/273.
+For example, on __Arch Linux__:
+
+_If you are seeing "fusermount: mount failed: Operation not permitted"_
+ 
+```
+sudo chmod u+s `which fusermount`
+```
+
 
 __Chrome OS, Chromium OS, Crostini__:
 
