@@ -1,5 +1,7 @@
 # Overview
 
+**Please consider using [linuxdeploy-plugin-gtk](https://github.com/linuxdeploy/linuxdeploy-plugin-gtk)** (this Wiki tends to be out of date).
+
 - [Bundle from a RPM package (Transmission)](#bundle-from-a-rpm-package-transmission)
 - [Standalone AppRun (Pitivi)](#standalone-apprun-pitivi)
 - [Fully automated deployment from sources with GitHub Actions (CPU-X)](#fully-automated-deployment-from-sources-with-github-actions-cpu-x)
@@ -144,33 +146,22 @@ First of all, sources are build as usual; it this case, CMake and Ninja build sy
 
 Note the `DESTDIR="$DST_DIR" ninja -C build install` at the end of the script: it installs files in **AppDir**.
 
-#### Bundle AppDir
+#### Build AppImage
 
-Use [linuxdeploy](https://github.com/linuxdeploy/linuxdeploy) to turn your AppDir into an **AppImage**, as in done in [build_appimage.sh](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/build_appimage.sh).
+Use [linuxdeploy](https://github.com/linuxdeploy/linuxdeploy) to turn your AppDir into an **AppImage**, together with [linuxdeploy-plugin-gtk](https://github.com/linuxdeploy/linuxdeploy-plugin-gtk). This part is done in [build_appimage.sh](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/build_appimage.sh) script.  
+The default AppRun script do the job. Consider [writing new plugins to linuxdeploy](https://github.com/linuxdeploy/misc-plugins) to add features to your AppImage.
  
-You may want to add some extra files in `APPDIR` required by your app (that is what the `safeCopy` function does).
-
-Note the `glib-compile-schemas "$APPDIR/usr/share/glib-2.0/schemas"` line: GLib requires compiled (and up to date) schemas to work properly.
-
 As you can see, set the `UPDATE_INFORMATION` variable to allow users to update the AppImage later.
-
-#### Add AppRun
-
-At last but not least, an **AppRun** script is required to export environment variables. Take care of this part, because you will have issues if you try to access a file outside AppImage (e.g. your application tries to read data on host file system instead of the AppDir). You can find an example of AppRun file [here](https://raw.githubusercontent.com/X0rg/CPU-X/master/scripts/run_appimage.sh).
-
-Check for **Environment variables** section on [GTK+ official documentation](https://developer.gnome.org/gtk3/stable/gtk-running.html).
-
-Notables points for the AppRun script:
-- set `GTK_THEME` to Adwaita: user theme can be broken if GTK version on user machine is newer than build machine;
-- generate GTK IM modules and GDK pixbuf modules files, because these files use absolute paths so they are known only at run time.
 
 #### Debug AppImage
 
-Put `set -x` at the top of your AppRun script to trace commands.
+Export some environments variables:
+- `VERBOSE=1`
+- `DEBUG=1`
 
 Also you can start your binary with GDB to understand why the application crashes (remember to build your application with debug symbols). Look the backtrace on crash (type `bt` in GDB), it can be useful to understand the root cause of a problem.
 
 ##### Limitations
 
 1. You can not use `pkexec` from AppImage, because the root user is not allowed to access to the FUSE mount point (but it works if you extract the AppImage with `--appimage-extract` and you run the extracted AppRun file).
-2. GTK crashes when Wayland backend is used, hence the `GDK_BACKEND=x11` in AppRun.
+2. GTK crashes when Wayland backend is used, hence the `GDK_BACKEND=x11` in linuxdeploy-plugin-gtk.
