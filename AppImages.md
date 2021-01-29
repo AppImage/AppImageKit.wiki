@@ -156,7 +156,7 @@ This section lists AppImages available for download from upstream projects or ve
  * **nbb** [Releases](https://files.kuudere.moe/nbb/linux/) (thanks pikdum)
  * **Neon Wallet** wallet for the NEO blockchain [Releases](https://github.com/CityOfZion/neon-wallet/releases) (thanks Ejhfast)
  * **Neovim** [Releases](https://github.com/neovim/neovim/releases) (thanks AdnoC)
- * **Nextcloud Client** [Beta](https://download.nextcloud.com/desktop/prereleases/Linux/) ([discussion](https://help.nextcloud.com/t/nextcloud-desktop-client-appimage/13307)) (thanks rullzer)
+ * **Nextcloud Client** [Releases](https://download.nextcloud.com/desktop/releases/Linux/) [Beta](https://download.nextcloud.com/desktop/prereleases/Linux/) ([discussion](https://help.nextcloud.com/t/nextcloud-desktop-client-appimage/13307)) (thanks rullzer)
  * **nfeh** [Releases](https://github.com/fa7ad/nfeh/releases) (thanks fa7ad)
  * **Nootka** [Releases](http://nootka.sourceforge.net/index.php?L=en&C=down) (thanks seelook)
  * **notes** [Continuous builds](https://travis-ci.org/nuttyartist/notes/) (thanks nuttyartist)
