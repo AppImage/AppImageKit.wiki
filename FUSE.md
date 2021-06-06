@@ -123,4 +123,4 @@ If you want to decide whether to use the AppImage directly or extracted dependin
 
 ## More troubleshooting information
 
-https://docs.appimage.org/user-guide/run-appimages.html?#troubleshooting
+https://docs.appimage.org/user-guide/troubleshooting/fuse.html
