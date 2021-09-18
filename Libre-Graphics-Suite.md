@@ -32,5 +32,6 @@ Other substitutes
 
 | Commercial/Freeware Proprietary | Substitute | Comment |
 | ------------- | ------------- | ------------- |
+| AfterEffects | [Natron](https://natrongithub.github.io/) |  |
 | Font Folio, Typekit | [Libre Font Foundries](https://gitlab.com/raphaelbastide/libre-foundries) |  |
 | SmartGit | [Guitar](https://github.com/soramimi/Guitar/releases), [GitQlient](https://github.com/francescmm/GitQlient/releases) |  |
