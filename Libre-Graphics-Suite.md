@@ -28,6 +28,7 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
 | Suitcase | [Fontmatrix](https://github.com/fontmatrix/fontmatrix) | |
 | tbd | OBS Studio | [Not interested despite large efforts](https://github.com/obsproject/obs-studio/pull/2868) |
+
 Other substitutes
 
 | Commercial/Freeware Proprietary | Substitute | Comment |
