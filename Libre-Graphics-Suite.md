@@ -12,6 +12,7 @@ Already publishing official AppImage
 | PhotoFiltre | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
 | FontLab, Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | LGM 2019 |
 | GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
+| Audition  | [Audacity](https://github.com/audacity/audacity/releases)  |  |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
 | Lightroom | [RawTherapee](https://rawtherapee.com/) | |
 | Quite Imposing | [Laidout](https://github.com/Laidout/laidout/releases/tag/continuous) | LGM 2019 |
@@ -25,9 +26,8 @@ Not publishing official AppImage yet (but 3rd-party AppImage available)
 | ------------- | ------------- | ------------- |
 | Photoshop  | [GIMP](https://appimage.github.io/GIMP/)  | LGM 2019 |
 | Dimension  | [Blender](https://store.kde.org/p/1169218/)  | LGM 2019 |
-| Audition  | [Audacity](https://github.com/probonopd/audacity/releases)  |  |
 | Suitcase | [Fontmatrix](https://github.com/fontmatrix/fontmatrix) | |
-| tbd | OBS Studio | [Not interested despite large efforts](https://github.com/obsproject/obs-studio/pull/2868) |
+| tbd | [OBS Studio](https://github.com/appimagecrafters/obs-studio/) | [Not interested despite large efforts](https://github.com/obsproject/obs-studio/pull/2868) |
 
 Other substitutes
 
