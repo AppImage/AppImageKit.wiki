@@ -1,13 +1,8 @@
 # QStandardPaths issue
 
-[`QStringList QStandardPaths::standardLocations(QStandardPaths::AppDataLocation);`](http://doc.qt.io/qt-5/qstandardpaths.html)
+If an application is relying on [`QStringList QStandardPaths::standardLocations(QStandardPaths::AppDataLocation);`](http://doc.qt.io/qt-5/qstandardpaths.html)  the `XDG_DATA_DIRS` environment variable must be exported to `.../share/` in the AppDir by AppRun.
 
-According to the [Qt documentation](http://doc.qt.io/qt-5/qstandardpaths.html), this resolves to `"~/.local/share/<APPNAME>", "/usr/local/share/<APPNAME>", "/usr/share/<APPNAME>"` but clearly `/usr` is not where these things are located in an AppImage.
-
-__Note:__ The proper solution would be to make QStandardPaths respect the `XDG_DATA_DIRS` environment variable. Has this been done? Apparently yes. https://code.woboq.org/qt5/qtbase/src/corelib/io/qstandardpaths_unix.cpp.html
-So export `XDG_DATA_DIRS` to `.../share/` in the AppDir.
-
-As a fallback, you could use[ `QString QCoreApplication::applicationDirPath()`](http://doc.qt.io/qt-5/qcoreapplication.html#applicationDirPath) instead and construct a _relative_ path to `../share/kaidan/images/` from there.
+As a fallback, you can use [`QString QCoreApplication::applicationDirPath()`](http://doc.qt.io/qt-5/qcoreapplication.html#applicationDirPath) instead and construct a _relative_ path to `../share/kaidan/images/` from there.
 
 For an example, see:
 https://github.com/KaidanIM/Kaidan/commit/da38011b55a1aa5d17764647ecd699deb4be437f
