@@ -1,6 +1,6 @@
 # QStandardPaths issue
 
-If an application is relying on [`QStringList QStandardPaths::standardLocations(QStandardPaths::AppDataLocation);`](http://doc.qt.io/qt-5/qstandardpaths.html)  the `XDG_DATA_DIRS` environment variable must be exported to `.../share/` in the AppDir by AppRun. (Note that `linuxdeployqt` does not use an AppRun file, just a symlink, and as a result this does not work there.)
+If an application is relying on [`QStringList QStandardPaths::standardLocations(QStandardPaths::AppDataLocation);`](http://doc.qt.io/qt-5/qstandardpaths.html)  the `XDG_DATA_DIRS` environment variable must be exported to `.../share/` in the AppDir by AppRun. (Note that `linuxdeployqt` does not use an `AppRun` file, just a symlink, and as a result this does not work there.)
 
 As a fallback, you can use [`QString QCoreApplication::applicationDirPath()`](http://doc.qt.io/qt-5/qcoreapplication.html#applicationDirPath) instead and construct a _relative_ path to `../share/kaidan/images/` from there.
 
