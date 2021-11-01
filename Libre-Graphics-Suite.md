@@ -11,7 +11,7 @@ Already publishing official AppImage
 | Premiere, Final Cut Pro | [Kdenlive](https://kdenlive.org/en/download/), [Shotcut](https://shotcut.org/) |   |
 | PhotoFiltre | [PhotoFlare](https://appimage.github.io/PhotoFlare/)  | LGM 2019 |
 | FontLab, Fontographer, Glyphs.app | [FontForge](https://appimage.github.io/FontForge/), [Birdfont](https://github.com/johanmattssonm/birdfont/) | LGM 2019 |
-| GarageBand, Logic Pro | [LMMS](https://github.com/LMMS/lmms/releases) | |
+| GarageBand | [LMMS](https://github.com/LMMS/lmms/releases) | |
 | Audition  | [Audacity](https://github.com/audacity/audacity/releases)  |  |
 | Animate | [Synfig Studio](https://www.synfig.org/download-stable/), [OpenToonz]( https://github.com/morevnaproject/opentoonz/releases) | |
 | Lightroom | [RawTherapee](https://rawtherapee.com/) | |
@@ -33,6 +33,7 @@ Other substitutes
 
 | Commercial/Freeware Proprietary | Substitute | Comment |
 | ------------- | ------------- | ------------- |
+| Logic Pro | [Ardour](https://ardour.org/) | |
 | AfterEffects | [Natron](https://natrongithub.github.io/) |  |
 | Font Folio, Typekit | [Libre Font Foundries](https://gitlab.com/raphaelbastide/libre-foundries) |  |
 | SmartGit | [Guitar](https://github.com/soramimi/Guitar/releases), [GitQlient](https://github.com/francescmm/GitQlient/releases) |  |
