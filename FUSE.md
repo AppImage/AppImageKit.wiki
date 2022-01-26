@@ -116,6 +116,8 @@ Instead, just use the `--appimage-extract-and-run` parameter to the AppImage in 
 ./appimagetool-*.AppImage --appimage-extract-and-run ...
 [...]
 ```
+You can also make `appimagetool` do this [using `export APPIMAGE_EXTRACT_AND_RUN=1`](https://github.com/AppImage/AppImageKit/issues/912#issuecomment-528669441)
+
 
 Note: `appimagetool-*.AppImage` can be extracted starting with [release version 9](https://github.com/AppImage/AppImageKit/releases/tag/9)
 
