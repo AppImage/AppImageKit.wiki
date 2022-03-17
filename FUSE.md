@@ -18,7 +18,7 @@ sudo usermod -a -G fuse $user
 For example, on __openSUSE__:
 
 ```
-sudo zypper install fuse
+sudo zypper install fuse libfuse2
 ```
 
 In order to use `fusermount` on OpenSUSE with the default (?) "secure" file permission settings (see `/etc/permissions.secure`), your login needs to be part of the `trusted` group. To add yourself, run
