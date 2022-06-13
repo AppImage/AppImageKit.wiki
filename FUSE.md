@@ -35,6 +35,12 @@ sudo usermod -a -G trusted `whoami`
 ```
 Then log out and log in for the change to take effect.
 
+For example, on __Fedora__:
+
+```
+dnf install fuse
+```
+
 For example, on __CentOS/RHEL__:
 
 ```
