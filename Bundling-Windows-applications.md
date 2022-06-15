@@ -21,7 +21,7 @@ User story: _"I as the user want to download an AppImage that lets me run a Wind
 
 ## 1. Create a version of WINE that runs from within an AppImage
 
-For 64-bit WINE on 64-bit Linux this is relatively straightforward. Here is an example, made by a third party, without our help: [http://www.wildmediaserver.com/download.php](https://www.ps3cfw.com/cool.php?item=21762492) (not developed by us) offers Linux versions which are basically Windows versions that bundle a minimal WINE subset.
+For 64-bit WINE on 64-bit Linux this is relatively straightforward. Here is an example, made by a third party, without our help: [http://www.wildmediaserver.com/download.php](http://www.wildmediaserver.com/download.php) (not developed by us) offers Linux versions which are basically Windows versions that bundle a minimal WINE subset.
 
 But this approach will only be able to run 64-bit Windows executables, which are not always available, especially for legacy software that is often the reason for using WINE. Hence we will focus on 2.
 
