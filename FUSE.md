@@ -140,3 +140,5 @@ If you want to decide whether to use the AppImage directly or extracted dependin
 ## More troubleshooting information
 
 https://docs.appimage.org/user-guide/troubleshooting/fuse.html
+
+On https://copy.sh/v86/?profile=archlinux , you have to get the .so files from .deb files.
