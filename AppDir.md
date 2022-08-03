@@ -31,7 +31,7 @@ The desktop files must follow the name `[your_app].desktop`. A desktop file at t
 
 The desktop file format is a freedesktop.org project to provide a common standard for desktop environments to list and start applications from graphical menus.
 
-A full reference of entries is available [here](https://standards.freedesktop.org/desktop-entry-spec/latest/ar01s06.html).
+A full reference of entries is available [here](https://specifications.freedesktop.org/desktop-entry-spec/latest/ar01s06.html).
 
 ### Example desktop file
 
