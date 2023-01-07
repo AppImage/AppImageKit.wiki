@@ -6,11 +6,11 @@ Many distributions have a working FUSE setup out-of-the-box. However if it is no
 
 For example, on __Ubuntu (>= 22.04)__:  
 
-_**Warning: Do not install the `fuse` package as of 22.04 or you may break your system**_  
 ```
 sudo add-apt-repository universe
 sudo apt install libfuse2
 ```
+_**Warning: While `libfuse2` is OK, do not install the `fuse` package as of 22.04 or you may break your system**_  
 
 For example, on __Ubuntu (<= 21.10)__:
 
