@@ -5,6 +5,7 @@
     - [ ] Build patchelf statically as part of the build pipeline
     - [ ] Release AppImages for architectures amd64, i386, armhf, aarch64
     - [ ] Maintain old CLI (i.e., no fancy changes for now!)
+1. Set up https://api.appimage.org/releases
 1. Review type2-runtime repository and bring it into a state which allows for development and releases by distributions, too
 2. Make new appimagetool download suitable type-2 runtime automatically from GitHub releases during runtime (unless user specifies custom binary)
 3. Move `AppRun.c` to pkg2appimage and add a big fat warning "Please do not use this outside of pkg2appimage" to the source code (deadline: December 2023)
