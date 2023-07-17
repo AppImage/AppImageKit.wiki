@@ -1,10 +1,10 @@
 1. Create new repository https://github.com/AppImage/appimagetool
-    - [ ] Copy appimagetool code from AppImageKit (w/o runtime, AppRun)
-    - [ ] Implement static building of main binary on Alpine Linux for releases
-    - [ ] Build mksquashfs statically as part of the build pipeline
-    - [ ] Build patchelf statically as part of the build pipeline
-    - [ ] Release AppImages for architectures amd64, i386, armhf, aarch64
-    - [ ] Maintain old CLI (i.e., no fancy changes for now!)
+    - [x] Copy appimagetool code from AppImageKit (w/o runtime, AppRun)
+    - [x] Implement static building of main binary on Alpine Linux for releases
+    - [x] Build mksquashfs statically as part of the build pipeline
+    - [ ] Build desktop-file-utils statically as part of the build pipeline
+    - [x] Release AppImages for architectures amd64, i386, armhf, aarch64
+    - [x] Maintain old CLI (i.e., no fancy changes for now!)
 1. Set up https://api.appimage.org/releases
 1. Review type2-runtime repository and bring it into a state which allows for development and releases by distributions, too
 2. Make new appimagetool download suitable type-2 runtime automatically from GitHub releases during runtime (unless user specifies custom binary)
