@@ -38,7 +38,7 @@ Then log out and log in for the change to take effect.
 For example, on __Fedora__:
 
 ```
-dnf install fuse
+dnf install fuse fuse-libs
 ```
 
 For example, on __CentOS/RHEL__:
