@@ -4,6 +4,15 @@ AppImages require FUSE version 2 to run. [Filesystem in Userspace (FUSE)](https:
 
 Many distributions have a working FUSE setup out-of-the-box. However if it is not working for you, you may need to install and configure FUSE manually.
 
+For example, on __Ubuntu (>= 24.04)__:  
+
+```
+sudo add-apt-repository universe
+sudo apt install libfuse2t64
+```
+
+Note: In Ubuntu 24.04, the `libfuse2` package was [renamed](https://changelogs.ubuntu.com/changelogs/pool/universe/f/fuse/fuse_2.9.9-8.1build1/changelog) to `libfuse2t64`.
+
 For example, on __Ubuntu (>= 22.04)__:  
 
 ```
