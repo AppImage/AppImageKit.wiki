@@ -19,7 +19,7 @@ For example, on __Ubuntu (>= 22.04)__:
 sudo add-apt-repository universe
 sudo apt install libfuse2
 ```
-_**Warning: While `libfuse2` is OK, do not install the `fuse` package as of 22.04 or you may break your system**_  
+_**Warning: While `libfuse2` is OK, do not install the `fuse` package as of 22.04 or you may break your system**_. If the fuse package did break your system, you can recover as described [here](https://github.com/orgs/AppImage/discussions/1339).
 
 For example, on __Ubuntu (<= 21.10)__:
 
