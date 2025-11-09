@@ -1,10 +1,10 @@
-AppImages require FUSE version 2 to run. [Filesystem in Userspace (FUSE)](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) is a system that lets non-root users mount filesystems.
+Some AppImages require FUSE version 2 to run. Newer AppImages have FUSE version 3 built in. [Filesystem in Userspace (FUSE)](https://en.wikipedia.org/wiki/Filesystem_in_Userspace) is a system that lets non-root users mount filesystems.
 
 ## Install FUSE
 
 Many distributions have a working FUSE setup out-of-the-box. However if it is not working for you, you may need to install and configure FUSE manually.
 
-For example, on __Ubuntu (>= 24.04)__:  
+For example, on __Debian (>= 13) and Ubuntu (>= 24.04)__:  
 
 ```
 sudo add-apt-repository universe
