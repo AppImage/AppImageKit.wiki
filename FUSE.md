@@ -4,6 +4,8 @@ Some AppImages require FUSE version 2 to run. Newer AppImages have FUSE version 
 
 Many distributions have a working FUSE setup out-of-the-box. However if it is not working for you, you may need to install and configure FUSE manually.
 
+Recent AppImages should no longer require libfuse to be installed in the system, but older ones still might. If this is the case, you need to ensure that libfuse version 2 gets installed on the system.
+
 For example, on __Debian (>= 13) and Ubuntu (>= 24.04)__:  
 
 ```
